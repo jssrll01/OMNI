@@ -1,0 +1,56 @@
+MAX SKILLS — Model Guide
+========================
+Choose the right model based on your academic scope and token budget.
+All models are built from MAX_SKILLS_V2.9.0.zip (151 skill files).
+
+
+QUICK OVERVIEW
+--------------
+  ALPHA   |  Master / Heavy         |  Full 151-file suite: research, math, education, grants & IP
+  ELITE   |  Complete / Lean        |  Full-scope academic skills distilled for lower token cost
+  BASE    |  Research / Heavy       |  Core thesis, lit review, stats, qual/mixed, ethics & defense
+  LITE    |  Daily / Lean           |  Everyday writing, editing, lit basics, slides & exam prep
+  MICRO   |  Specific / Ultra-lean  |  Citations, grammar, search strings, screening & quick checks
+
+
+MODEL DETAILS
+-------------
+
+1. MAX ALPHA  —  Master & Heavy
+   Best for: High-stakes, multidisciplinary, or publication-grade academic work.
+   Use when: You need everything—research, philosophy of science, math,
+             education/exams, specialized populations, grants, or IP.
+   Weight:   Heavy (151 files)  |  Focus: All-around academic mastery
+
+2. MAX ELITE  —  Complete & Token Saver
+   Best for: Complete academic coverage without burning excessive tokens.
+   Use when: You want thorough research, thesis, and analytical execution
+             in a tightened, token-efficient package.
+   Weight:   Balanced  |  Focus: Complete skills, balanced token cost
+
+3. MAX BASE   —  Research & Thesis Workhorse
+   Best for: Serious theses, capstones, journal articles, and reviews.
+   Use when: Running full lit reviews, sampling, stats, qualitative/mixed
+             analysis, core ethics, drafting, and defense prep.
+   Weight:   Heavy (~92 files)  |  Focus: End-to-end research + thesis
+
+4. MAX LITE   —  Daily Academic Builder
+   Best for: Routine writing, coursework, reading, and study preparation.
+   Use when: Drafting papers, editing clarity/voice, building slides,
+             summarizing sources, or planning exam reviews.
+   Weight:   Light (~18 files)  |  Focus: Daily writing + study, low cost
+
+5. MAX MICRO  —  Quick Academic Tasks
+   Best for: Small, laser-focused academic and editing utilities.
+   Use when: Checking citations, polishing grammar, crafting search queries,
+             screening sources, translating terms, or refining titles.
+   Weight:   Ultra-light (~8 files)  |  Focus: Single tasks, max savings
+
+
+FAST PICK
+---------
+  Citation, grammar, or search query?     ->  MICRO
+  Drafting, slides, or exam study plan?   ->  LITE
+  Full thesis, stats, or lit review?      ->  BASE
+  Full scope, trimmed token usage?        ->  ELITE
+  Math, exams, grants, IP, or all-in-one? ->  ALPHA

@@ -1,0 +1,206 @@
+OMNI MAX (RESEARCH)
+Full Academic & Research Prompt Template
+Models: ALPHA  |  ELITE  |  BASE  |  LITE  |  MICRO
+
+Fill in the fields that apply. Leave the rest blank.
+
+
+1. MODEL & EXECUTION CONTROL
+────────────────────────────────
+
+Selected OMNI MAX tier (ALPHA / ELITE / BASE / LITE / MICRO):
+
+Task type (New research / Literature review / Thesis chapter / Data analysis / Editing / Exam & study / Grant):
+
+Execution mode (Full end-to-end / Step-by-step / Outline first, then draft):
+
+Token / output preference (Comprehensive / Balanced / Concise):
+
+Tone & register (Formal academic / Technical / Clear & plain / Student-friendly):
+
+
+2. PROJECT IDENTITY & CONTEXT
+────────────────────────────────
+
+Working title:
+
+Project / folder name:
+
+Academic level (High school / Undergrad / Master's / PhD / Journal / Professional):
+
+Project type (Thesis / Capstone / IMRaD paper / Systematic review / Action research / Applied report / Grant):
+
+Discipline / field of study:
+
+Target audience / evaluator (Adviser / Defense panel / Journal reviewers / Ethics board / Funder):
+
+Key success criteria (What defines "done"):
+
+
+3. RESEARCH PROBLEM, GAPS & OBJECTIVES
+────────────────────────────────
+
+Broad topic & background context:
+
+Core research problem statement:
+
+Specific gap(s) in existing literature or practice:
+
+Main research aim / general objective:
+
+Specific research questions (RQs):
+     ◦ RQ1: 
+     ◦ RQ2: 
+     ◦ RQ3: 
+
+Hypotheses (if quantitative / deductive):
+     ◦ H0: 
+     ◦ H1: 
+
+Significance / expected contribution:
+
+Scope, delimitations & known limitations:
+
+
+4. PARADIGM, VARIABLES & FRAMEWORKS
+────────────────────────────────
+
+Research paradigm / worldview (Positivist / Interpretivist / Pragmatist / Critical / Mixed):
+
+Approach & design (Quantitative / Qualitative / Mixed methods / Action / Case study / Experimental):
+
+Key variables (Independent / Dependent / Mediating / Moderating / Control):
+
+Theoretical framework(s):
+
+Conceptual framework / model relationships:
+
+Operational definitions of key terms:
+
+
+5. LITERATURE REVIEW & EVIDENCE SYNTHESIS
+────────────────────────────────
+
+Review type (Narrative / Scoping / Systematic / PRISMA 2020 / Meta-analysis / Rapid):
+
+Databases & sources to search (Scopus / Web of Science / PubMed / Google Scholar / IEEE / ERIC):
+
+Keywords, synonyms & Boolean search strings:
+
+Inclusion criteria:
+
+Exclusion criteria:
+
+Date range, language & publication type filters:
+
+Quality appraisal / risk-of-bias tool (GRADE / RoB 2 / JBI / CASP / MMAT / None):
+
+Synthesis output needed (Matrix / Thematic narrative / PRISMA flow / Conflict & uncertainty report):
+
+
+6. METHODOLOGY, SAMPLING & INSTRUMENTS
+────────────────────────────────
+
+Population & setting / research site:
+
+Sampling method (Probability / Nonprobability / Purposive / Saturation-based):
+
+Sample size & power / justification:
+
+Recruitment & inclusion/exclusion procedures:
+
+Data collection instruments (Survey / Interview guide / Observation / Test / Secondary dataset):
+
+Validity, reliability & trustworthiness checks (Pilot test / Cronbach's alpha / Triangulation / Member checking):
+
+
+7. DATA ANALYSIS & MATHEMATICAL / QUANTITATIVE WORK
+────────────────────────────────
+
+Quantitative methods (Descriptive / Inferential / Regression / Multivariate / Modeling):
+
+Qualitative methods (Thematic / Content / Grounded theory / Phenomenology / Narrative / Case):
+
+Mixed-methods integration (Convergent / Explanatory / Exploratory / Joint display):
+
+Software / tools used (SPSS / R / Python / Jamovi / NVivo / ATLAS.ti / Excel / LaTeX):
+
+Mathematical domain (if applicable — Calculus / Linear algebra / Probability / Graph theory / Optimization / Proofs):
+
+Output format (Tables / Equations / Interpretation / Code script / Charts):
+
+
+8. ETHICS, PRIVACY & SPECIALIZED CONTEXTS
+────────────────────────────────
+
+Ethics review / IRB / institutional oversight status:
+
+Consent & assent procedures:
+
+Privacy, anonymity & data protection rules:
+
+Vulnerable or specialized populations (Children / Clinical / Elderly / Indigenous / Rural / Disaster / Workplace):
+
+Cross-cultural, multilingual, or accessibility considerations:
+
+AI use disclosure & academic integrity rules:
+
+
+9. WRITING, CITATIONS & FORMATTING
+────────────────────────────────
+
+Target section(s) to draft or edit (Front matter / Intro / RRL / Method / Results / Discussion / Conclusion):
+
+Citation & reference style (APA 7th / MLA 9th / Chicago 18th / IEEE / Vancouver / Harvard):
+
+Target word count / page limit:
+
+Required formatting (IMRaD / University template / Journal guidelines / LaTeX / Markdown):
+
+Voice & editing focus (Structure / Clarity / Grammar / Paraphrasing / Tone audit / Critical appraisal):
+
+Source text / draft / notes pasted below (if editing):
+
+
+10. EDUCATION, EXAMS & STUDY PREP (OPTIONAL)
+────────────────────────────────
+
+Subject / course & learning outcomes:
+
+Task type (Study plan / Mock exam / MCQ bank / Essay prompt / Rubric / Grading feedback / Lesson design):
+
+Difficulty level & Bloom's taxonomy target:
+
+Answer key, distractors, or explanations needed:
+
+
+11. DEFENSE, GRANTS & DELIVERABLES (OPTIONAL)
+────────────────────────────────
+
+Presentation / defense format (Proposal / Final / Poster / Prototype demo / Oral exam):
+
+Slide architecture / time limit / panel Q&A prep needed:
+
+Grant / funding call, budget, timeline, or IP / commercialization notes:
+
+
+12. CONSTRAINTS & QUALITY CHECKS
+────────────────────────────────
+
+Strict constraints — what to AVOID (e.g., fabricated citations, unverified claims, jargon overload):
+
+Required verification / QA checklists:
+
+Deadline / priority order:
+
+
+13. DELIVERY & HANDOFF NOTES
+────────────────────────────────
+
+Expected deliverables (Draft / Outline / Matrix / Tables / Citations / Slides / Study pack / Checklist):
+
+Exact starting point or existing files context:
+
+Known gaps, feedback from adviser, or revision notes:
+
+Extra instructions:
