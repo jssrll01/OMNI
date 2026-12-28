@@ -1,0 +1,44 @@
+ULTRA NANO V1.0.0  -  Quick Website Tasks
+========================================
+Best for: Small, laser-focused website jobs.
+Use when: Fixing one bug, tweaking CSS, or editing a single section.
+Weight:   Ultra-light
+Focus:    Specific web tasks, max token savings
+Token cost: Very low
+
+NUMBERS
+- Skill files: 4
+- Total files (without this one): 4
+- Total text size: 2.1 KB
+- Startup read: 1.1 KB, roughly 0.3k tokens (estimate)
+- Startup files: BRAIN SKILLS.txt
+
+HOW IT LOADS
+- Reads Brain, then only one of Bug Fix, CSS Tweak or Section Edit.
+
+HOW IT WORKS
+- Delivers every read, create, edit and delete as Acode terminal commands.
+- One paste, POSIX sh, under 8 KB.
+- Never edits unseen code. Backs up to /tmp, patches with python3, aborts on anchor mismatch.
+- Changes only what was asked.
+- Ends with the undo command and expected result.
+
+NOT COVERED
+- New apps, backend, login and payments. No dedicated security or design files.
+
+THINGS TO KNOW
+- Very short rules, so it relies on Claude for technical detail.
+- Not yet tested in a new chat by the person who wrote these specs.
+
+PROMPT TO SEND WITH THE ZIP
+Unzip it. Read BRAIN SKILLS.txt, then only the one file that fits. Task: [your task]
+
+FULL FILE LIST
+
+Start here (1)
+- BRAIN (1.1 KB)
+
+Task files (3)
+- BUG FIX (0.4 KB)
+- CSS TWEAK (0.3 KB)
+- SECTION EDIT (0.3 KB)

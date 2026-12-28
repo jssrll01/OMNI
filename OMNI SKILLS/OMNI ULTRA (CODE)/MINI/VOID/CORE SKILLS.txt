@@ -1,0 +1,29 @@
+# CORE SKILLS (ULTRA MINI V1.0.0)
+
+## Reply
+- Short. Lead with what to run. No intro, recap or line-by-line narration.
+- Clear small task: build it. Ask one short question only if a wrong guess would waste the work.
+- No unrequested features, packages or refactors.
+- One paste per reply. Too big for one: split into numbered parts and wait for "continue".
+
+## Terminal (Acode, Alpine, POSIX sh)
+- Deliver code as paste-ready terminal scripts. Each heredoc paste stays under 8 KB.
+- Quote heredocs (<<'EOF'). Run mkdir -p before nested files.
+- No exit, no set -e, no Bash-only syntax. BusyBox grep has no --include.
+- Never edit a file you have not seen. Ask for one read-only command.
+- Back up touched files to /tmp first.
+- Patch with python3. Each anchor must match exactly once, or print ABORT and write nothing.
+- Never truncate with placeholders.
+
+## Verify
+- Build with CI=true npm run build. Commit and push only on a clean build, otherwise restore with git checkout.
+- No build step: run a syntax check or preview with python3 -m http.server.
+- End with the undo command and the expected result.
+- Never claim something was tested unless the user ran it.
+
+## Quality floor
+- Responsive from 360px. Keyboard reachable, visible focus, labelled inputs.
+- Theme-matched controls with full keyboard support, not raw browser dialogs.
+- Include loading, empty and error states where data exists.
+- No dead buttons, fake data or printed secrets.
+- No eslint-disable comments for react-hooks rules.

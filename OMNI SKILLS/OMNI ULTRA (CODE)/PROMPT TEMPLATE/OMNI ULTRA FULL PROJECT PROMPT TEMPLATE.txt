@@ -1,0 +1,219 @@
+OMNI ULTRA (CODE)
+Full Project Brief & Specification Template
+Models: PRIME  |  APEX  |  CORE  |  MINI  |  NANO
+
+Fill in the fields that apply. Leave the rest blank.
+
+
+1. MODEL & EXECUTION CONTROL
+────────────────────────────────
+
+Selected OMNI ULTRA tier (PRIME / APEX / CORE / MINI / NANO):
+
+Task type (New build / Refactor / Feature addition / Bug fix / Migration):
+
+Execution mode (Full end-to-end / Step-by-step / Plan first, then code):
+
+Token / output preference (Comprehensive / Balanced / Concise):
+
+Code style & comment level (Minimal comments / Inline docs / Full JSDoc/TSDoc):
+
+
+2. PROJECT IDENTITY & OVERVIEW
+────────────────────────────────
+
+Project name:
+
+Project folder name:
+
+Project type (Web app / Mobile APK / Full-stack system / API / CLI / Tool):
+
+One-line summary:
+
+Main purpose / core problem it solves:
+
+Target users & primary roles:
+
+Key success criteria (What defines "done"):
+
+
+3. TECH STACK, RUNTIME & ARCHITECTURE
+────────────────────────────────
+
+Architecture pattern (Monolith / Modular / Serverless / Jamstack / MVC / Clean):
+
+Frontend framework & version:
+
+Language (TypeScript / JavaScript / Python / Dart / Kotlin / etc.):
+
+Styling solution (Tailwind / CSS Modules / Styled Components / Plain CSS):
+
+State management (Context / Zustand / Redux / Signals / None):
+
+Backend / runtime / serverless:
+
+Database & ORM / client (Supabase / Firebase / PostgreSQL / SQLite / LocalStorage):
+
+File / media storage:
+
+Authentication & session handling:
+
+Third-party APIs / SDKs / integrations:
+
+Package manager (npm / pnpm / yarn / bun):
+
+Mobile / APK wrapper (if applicable — Capacitor / Expo / Flutter / Android Studio):
+
+
+4. FOLDER & FILE STRUCTURE
+────────────────────────────────
+
+Preferred root layout (e.g., src/, app/, components/, lib/, api/):
+
+Single-file mandate or multi-file project:
+
+Naming conventions (kebab-case / camelCase / PascalCase):
+
+Files or folders that must NOT be changed:
+
+
+5. DATA MODEL & STORAGE SCHEMA
+────────────────────────────────
+
+Core entities / tables / collections:
+
+Key fields, types & relationships:
+
+Seed / mock data needed for testing:
+
+Offline / caching / sync requirements:
+
+Backup / export / import formats (JSON / CSV / PDF):
+
+
+6. PAGES, ROUTES & USER FLOWS
+────────────────────────────────
+
+Public pages / routes:
+
+Authenticated / protected pages / routes:
+
+Admin / moderator views:
+
+Primary user journey (Step 1 -> Step 2 -> Goal):
+
+Error, empty & loading states required:
+
+
+7. FEATURES & FUNCTIONAL REQUIREMENTS
+────────────────────────────────
+
+Core features (Must have — MVP):
+     ◦ 
+     ◦ 
+     ◦ 
+
+Secondary features (Should have):
+     ◦ 
+     ◦ 
+
+Optional / future features (Nice to have):
+     ◦ 
+
+Search, filtering, sorting & pagination rules:
+
+Notifications / emails / webhooks / realtime updates:
+
+
+8. API & INTEGRATION CONTRACTS
+────────────────────────────────
+
+Endpoints / server actions needed (Method + Route + Purpose):
+
+Request / response payload expectations:
+
+Error handling format & HTTP status behavior:
+
+Rate limiting, retries & fallback behavior:
+
+
+9. UI, UX, DESIGN SYSTEM & MOTION
+────────────────────────────────
+
+Theme mode (Dark / Light / System toggle):
+
+Color palette / primary & accent colors:
+
+Visual style & mood (Minimal / Glassmorphic / Brutalist / Editorial / Corporate):
+
+Typography (Headings font / Body font / Mono font):
+
+Icon library (Lucide / Heroicons / Material / Custom SVG):
+
+Layout & spacing density (Compact / Comfortable / Spacious):
+
+Responsive breakpoints & mobile priority (Mobile-first / Desktop-first):
+
+Motion & micro-interaction feel (None / Subtle / Fluid / Snappy):
+
+Accessibility targets (Keyboard nav / Contrast / ARIA / Screen reader):
+
+Design references / inspiration links:
+
+
+10. SECURITY, PRIVACY & CONSTRAINTS
+────────────────────────────────
+
+Sensitive data & user roles to protect:
+
+Authorization rules (RBAC / RLS / Server-side ownership checks):
+
+Input validation & sanitization (Zod / Joi / Manual / Prepared queries):
+
+Security protections (CORS / CSRF / XSS / Secret handling):
+
+Performance budgets / bundle size / target devices:
+
+Strict constraints — what to AVOID:
+
+
+11. TESTING, QA & VERIFICATION
+────────────────────────────────
+
+Verification scope (Unit / Integration / E2E / Manual checklist):
+
+Critical edge cases to handle & test:
+
+Browser / OS / Android device targets:
+
+Linting, formatting & type-check commands:
+
+
+12. DEPLOYMENT, GIT & ENVIRONMENT
+────────────────────────────────
+
+Git repository URL:
+
+Target branch name:
+
+Commit / PR convention:
+
+Hosting / deploy target (Vercel / Netlify / Cloudflare / VPS / APK build):
+
+Build command & output directory:
+
+Environment variables needed (names only — NEVER paste real secrets):
+
+CI/CD or release notes requirements:
+
+
+13. DELIVERY & HANDOFF NOTES
+────────────────────────────────
+
+Expected deliverables (Code / Setup guide / README / SQL schema / .env.example):
+
+Exact starting point or existing code context:
+
+Known blockers, bugs, or legacy notes:
+
+Extra instructions:

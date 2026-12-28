@@ -1,0 +1,50 @@
+ULTRA SKILLS — Model Guide
+==========================
+Choose the right model based on your task size and token budget.
+
+
+QUICK OVERVIEW
+--------------
+  PRIME   |  Master / Heavy       |  Full systems, architecture, complex builds
+  APEX    |  Complete / Lean      |  End-to-end tasks with minimal token usage
+  CORE    |  Web + APK / Heavy    |  Full-stack web apps & mobile APK projects
+  MINI    |  Web / Lean           |  Everyday web dev, fast and token-efficient
+  NANO    |  Specific / Ultra-lean|  Single website tweaks, quick fixes, tiny tasks
+
+
+MODEL DETAILS
+-------------
+
+1. ULTRA PRIME  —  Master & Heavy
+   Best for: Large, complex, high-stakes projects.
+   Use when: You need deep planning, architecture, or full production quality.
+   Weight:   Heavy  |  Focus: All-around mastery
+
+2. ULTRA APEX   —  Complete & Token Saver
+   Best for: Getting full, complete results without wasting tokens.
+   Use when: You want thorough execution in a tight, efficient format.
+   Weight:   Balanced  |  Focus: Complete skills, high token cost
+
+3. ULTRA CORE   —  Web & APK Workhorse
+   Best for: Serious web development and Android APK development.
+   Use when: Building full features, APIs, UI systems, or mobile apps.
+   Weight:   Heavy  |  Focus: Web dev + APK dev
+
+4. ULTRA MINI   —  Daily Web Builder
+   Best for: Routine web development at low token cost.
+   Use when: Creating pages, components, styles, or quick refactors.
+   Weight:   Light  |  Focus: Web dev, low token cost
+
+5. ULTRA NANO   —  Quick Website Tasks
+   Best for: Small, laser-focused website jobs.
+   Use when: Fixing one bug, tweaking CSS, or editing a single section.
+   Weight:   Ultra-light  |  Focus: Specific web tasks, max token savings
+
+
+FAST PICK
+---------
+  Small fix on a website?      ->  NANO
+  Building web UI or pages?    ->  MINI
+  Full web app or APK build?   ->  CORE
+  Need it complete, low cost?  ->  APEX
+  Master-level, heavy build?   ->  PRIME

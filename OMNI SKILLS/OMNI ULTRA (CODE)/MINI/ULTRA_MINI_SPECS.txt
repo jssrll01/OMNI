@@ -1,0 +1,63 @@
+ULTRA MINI V1.0.0  -  Daily Web Builder
+========================================
+Best for: Routine web development at low token cost.
+Use when: Creating pages, components, styles or quick refactors.
+Weight:   Light
+Focus:    Web dev, low token cost
+Token cost: Low
+
+NUMBERS
+- Skill files: 15
+- Total files (without this one): 16
+- Total text size: 75.0 KB
+- Startup read: 3.4 KB, roughly 0.9k tokens (estimate)
+- Startup files: README.md, BRAIN SKILLS.txt, CORE SKILLS.txt
+
+HOW IT LOADS
+- Reads README, Brain and Core once per chat.
+- Then at most 2 task files, a third only if needed.
+
+HOW IT WORKS
+- Delivers code as Acode (Alpine Linux, POSIX sh) terminal commands.
+- One paste per reply, each heredoc paste under 8 KB.
+- Never edits unseen files. Backs up to /tmp, patches with python3, aborts on anchor mismatch.
+- Builds with CI=true npm run build and pushes only when clean.
+- Short replies that lead with what to run.
+
+NOT COVERED
+- Backend, database, accounts, payments, APK work and security reviews.
+
+THINGS TO KNOW
+- Design and Debugging are condensed, so they hold less detail than the heavy packs.
+- Not yet tested in a new chat by the person who wrote these specs.
+
+PROMPT TO SEND WITH THE ZIP
+Unzip the pack. Read README.md, BRAIN SKILLS.txt and CORE SKILLS.txt, then only the files your task map needs. Task: [your task]
+
+FULL FILE LIST
+
+Start here (2)
+- BRAIN (1.2 KB)
+- CORE (1.5 KB)
+
+Design and UI (5)
+- DARK MODE (4.1 KB)
+- DESIGN (1.4 KB)
+- FORMS UX (5.9 KB)
+- ICONOGRAPHY (3.3 KB)
+- UX WRITING (3.5 KB)
+
+Web code and frameworks (6)
+- CSS ARCHITECTURE (7.6 KB)
+- HTML SEMANTICS (7.9 KB)
+- JAVASCRIPT DEEP (9.4 KB)
+- REACT PATTERNS (6.8 KB)
+- TAILWIND (7.2 KB)
+- VITE (6.1 KB)
+
+Testing, tooling and maintenance (2)
+- DEBUGGING (0.9 KB)
+- SAFE REFACTORING (7.3 KB)
+
+Other files
+- README.md (0.7 KB)
