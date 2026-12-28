@@ -1,0 +1,875 @@
+//LAYOUT
+ - Layout Standard
+ - Layout Architecture
+ - Layout Principles
+ - Layout Guidelines
+ - Layout Consistency
+ - Layout System
+ - Layout Composition
+ - Layout Hierarchy
+ - Layout Structure
+ - Layout Planning
+ - Layout Strategy
+ - Layout Optimization
+ - Layout Responsiveness
+ - Layout Adaptability
+ - Layout Flexibility
+ - Layout Scalability
+ - Layout Balance
+ - Visual Balance
+ - Visual Hierarchy
+ - Information Hierarchy
+ - Content Hierarchy
+ - Content Organization
+ - Content Distribution
+ - Content Density
+ - Content Prioritization
+ - Content Grouping
+ - Content Alignment
+ - Element Alignment
+ - Horizontal Alignment
+ - Vertical Alignment
+ - Center Alignment
+ - Edge Alignment
+ - Baseline Alignment
+ - Optical Alignment
+ - Spacing System
+ - Spacing Scale
+ - Consistent Spacing
+ - Padding System
+ - Margin System
+ - Gap System
+ - Whitespace Management
+ - Negative Space
+ - Proximity
+ - Visual Rhythm
+ - Grid System
+ - Column Grid
+ - Modular Grid
+ - Baseline Grid
+ - CSS Grid Layout
+ - Flexbox Layout
+ - Container System
+ - Container Width
+ - Max-Width Rules
+ - Min-Width Rules
+ - Fluid Containers
+ - Fixed Containers
+ - Nested Containers
+ - Layout Constraints
+ - Layout Boundaries
+ - Aspect Ratio Management
+ - Width Distribution
+ - Height Distribution
+ - Proportional Sizing
+ - Relative Sizing
+ - Fixed Sizing
+ - Dynamic Sizing
+ - Intrinsic Sizing
+ - Auto Layout
+ - Adaptive Layout
+ - Responsive Layout
+ - Fluid Layout
+ - Fixed Layout
+ - Hybrid Layout
+ - Asymmetric Layout
+ - Symmetric Layout
+ - Modular Layout
+ - Editorial Layout
+ - Card-Based Layout
+ - Dashboard Layout
+ - Application Layout
+ - Landing Page Layout
+ - Portfolio Layout
+ - Magazine Layout
+ - Split-Screen Layout
+ - Full-Screen Layout
+ - Multi-Column Layout
+ - Single-Column Layout
+ - Multi-Panel Layout
+ - Sidebar Layout
+ - Header Layout
+ - Footer Layout
+ - Navigation Layout
+ - Content Layout
+ - Hero Section Layout
+ - Section-Based Layout
+ - Nested Layout
+ - Layered Layout
+ - Overlapping Layout
+ - Floating Layout
+ - Masonry Layout
+ - Bento Grid Layout
+ - Staggered Grid Layout
+ - Asymmetric Grid Layout
+ - Split Grid Layout
+ - Holy Grail Layout
+ - Z-Pattern Layout
+ - F-Pattern Layout
+ - Centered Layout
+ - Full-Bleed Layout
+ - Edge-to-Edge Layout
+ - Scrolling Layout
+ - Sticky Layout
+ - Fixed Position Layout
+ - Absolute Position Layout
+ - Relative Position Layout
+ - Static Position Layout
+ - Sticky Header Layout
+ - Sticky Sidebar Layout
+ - Sticky Footer Layout
+ - Scroll Container Layout
+ - Nested Scroll Layout
+ - Overflow Management
+ - Scroll Behavior
+ - Scroll Boundaries
+ - Safe Area Management
+ - Viewport Management
+ - Viewport Height Handling
+ - Viewport Width Handling
+ - Dynamic Viewport Units
+ - Mobile Layout
+ - Tablet Layout
+ - Desktop Layout
+ - Large-Screen Layout
+ - Small-Screen Layout
+ - Mobile-First Layout
+ - Desktop-First Layout
+ - Breakpoint Architecture
+ - Breakpoint Strategy
+ - Responsive Grid
+ - Responsive Containers
+ - Responsive Navigation
+ - Responsive Sidebar
+ - Responsive Header
+ - Responsive Footer
+ - Responsive Cards
+ - Responsive Tables
+ - Responsive Images
+ - Responsive Typography
+ - Responsive Spacing
+ - Responsive Components
+ - Orientation Adaptation
+ - Portrait Layout
+ - Landscape Layout
+ - Touch-Friendly Layout
+ - One-Handed Layout
+ - Thumb-Zone Layout
+ - Safe-Area Insets
+ - Foldable Device Layout
+ - Content Reflow
+ - Element Reordering
+ - Element Visibility Rules
+ - Conditional Layout
+ - Dynamic Layout
+ - Expandable Layout
+ - Collapsible Layout
+ - Empty Space Management
+ - Visual Weight Distribution
+ - Focal Point Placement
+ - Reading Flow
+ - Scanning Flow
+ - Visual Flow
+ - Section Separation
+ - Surface Separation
+ - Layer Separation
+ - Z-Index Architecture
+ - Stacking Context Management
+ - Overlap Management
+ - Component Placement
+ - Component Distribution
+ - Component Grouping
+ - Component Spacing
+ - Component Consistency
+ - Reusable Layout Components
+ - Layout Tokens
+ - Layout Variables
+ - Layout Documentation
+ - Layout-to-Code Accuracy
+ - Pixel-Level Layout Inspection
+ - Layout Stability
+ - Cumulative Layout Shift Prevention
+ - Layout Performance
+ - Layout Rendering Optimization
+ - Cross-Browser Layout Consistency
+ - Cross-Device Layout Consistency
+ - Accessibility-Aware Layout
+ - Keyboard Navigation Layout
+ - Screen Reader Structure
+ - Anti-Broken Layout Quality Gate
+ - No Unnecessary Containers
+ - No Random Spacing
+ - No Inconsistent Alignment
+ - No Unbalanced Composition
+ - No Unnecessary Empty Space
+ - No Excessive Content Density
+ - No Broken Grid Structure
+ - No Uncontrolled Element Overlap
+ - No Horizontal Overflow
+ - No Vertical Overflow
+ - No Clipped Content
+ - No Broken Responsive Behavior
+ - No Inconsistent Breakpoints
+ - No Unnecessary Fixed Dimensions
+ - No Unnecessary Absolute Positioning
+ - No Unexpected Layout Shifts
+ - No Inconsistent Component Placement
+ - No Poor Viewport Adaptation
+ - No Broken Scroll Behavior
+ - Final Layout Quality Inspection
+
+//Layout Standard: Claude builds crisp, balanced, flagship-grade spatial structure
+ - Every screen must look engineered on an invisible mathematical grid—never scattered, cramped, or stretched awkwardly.
+ - Compete visually with top-tier modern products (Linear, Stripe, Vercel, Apple) on both `360px` mobile and `1440px+` desktop.
+
+//Layout Architecture: Claude structures shells cleanly from outer frame to inner leaf
+ - Separate persistent app shells (header, sidebar, bottom nav) from scrollable content regions and modular section blocks.
+
+//Layout Principles: Claude enforces clarity, rhythm, and restraint
+ - Structure must guide attention effortlessly without needing heavy borders or loud colors to explain grouping.
+
+//Layout Guidelines: Claude follows predictable placement conventions
+ - Keep navigation, search, primary CTAs, and back controls in standard locations users expect immediately.
+
+//Layout Consistency: Claude aligns every screen to the same structural skeleton
+ - Share identical container widths, header heights, side padding, and section gaps across every page and route.
+
+//Layout System: Claude builds reusable layout primitives instead of one-off CSS
+ - Standardize `Container`, `Stack`, `Cluster`, `Grid`, `SidebarShell`, and `SplitView` patterns across the project.
+
+//Layout Composition: Claude frames content with intentional visual proportion
+ - Anchor every viewport around a clear primary zone supported by calm whitespace and secondary context.
+
+//Layout Hierarchy: Claude arranges zones in order of importance
+ - Place primary identity and actions top/first; supporting details, metadata, and secondary links below or aside.
+
+//Layout Structure: Claude uses semantic HTML5 layout landmarks
+ - Wrap pages strictly in `<header>`, `<nav>`, `<main>`, `<aside>`, `<section>`, and `<footer>`.
+
+//Layout Planning: Claude maps the structural skeleton before styling details
+ - Decide mobile column stack, desktop grid splits, and scroll areas before writing decorative styles.
+
+//Layout Strategy: Claude picks the simplest layout model that solves the task
+ - Never over-engineer nested grids when a clean Flexbox stack or single-column wrapper does the job better.
+
+//Layout Optimization: Claude eliminates redundant wrapper divs and dead zones
+ - Keep DOM depth shallow and make every vertical viewport band feel purposeful.
+
+//Layout Responsiveness: Claude fluidly adapts across every screen width
+ - Zero horizontal overflow, zero clipped text, and zero awkward orphan columns from `360px` to `1920px`.
+
+//Layout Adaptability: Claude shifts interaction patterns across device classes
+ - Transform desktop sidebars and multi-column tables into mobile drawers, bottom navs, and stacked cards.
+
+//Layout Flexibility: Claude builds resilient containers for real dynamic data
+ - Never break when a title wraps to 2 lines, a username is long, or a card has extra tags.
+
+//Layout Scalability: Claude designs layouts that hold up as data grows
+ - A 2-item list and a 200-item list must both look balanced and navigable.
+
+//Layout Balance: Claude distributes visual weight evenly across rows and columns
+ - Avoid stuffing heavy charts/forms on one side while leaving the opposite half bare and awkward.
+
+//Visual Balance: Claude pairs dense blocks with open breathing room
+ - Offset bold headlines, dark buttons, and media with clean light surfaces and generous margins.
+
+//Visual Hierarchy: Claude separates layout zones through scale, position, and space
+ - Make users grasp page structure in under 2 seconds without reading every label.
+
+//Information Hierarchy: Claude surfaces key summaries above granular detail
+ - KPIs and primary statuses sit above filter bars, tables, and secondary logs.
+
+//Content Hierarchy: Claude orders copy from headline -> context -> action -> detail
+ - Keep primary tasks immediately visible above the fold on both mobile and desktop.
+
+//Content Organization: Claude groups related fields and controls cleanly
+ - Use clear section headers and subtle dividers instead of dumping 20 fields in one flat wall.
+
+//Content Distribution: Claude spaces sibling items evenly across tracks
+ - Use equal-width CSS Grid columns and uniform gaps so rows feel intentional and rhythmic.
+
+//Content Density: Claude calibrates compactness to the screen's purpose
+ - Keep consumer/marketing screens airy; allow admin dashboards/tables to be crisp and high-signal without feeling cramped.
+
+//Content Prioritization: Claude removes low-value clutter above the fold
+ - Keep only what users need immediately visible; tuck secondary tools into drawers, tabs, or expandables.
+
+//Content Grouping: Claude uses whitespace and subtle containers to show relationships
+ - Related controls belong tightly together; unrelated sections get clear vertical breaks.
+
+//Content Alignment: Claude keeps text edges clean and scannable
+ - Left-align body text, labels, and lists; center-align only short hero titles, badges, and empty states.
+
+//Element Alignment: Claude snaps controls to crisp horizontal and vertical axes
+ - Never leave adjacent inputs, icons, or buttons offset by 2px–6px.
+
+//Horizontal Alignment: Claude locks shared start/end edges across stacked sections
+ - Align header logo, hero title, card grid edges, and footer content along the same vertical margin guide.
+
+//Vertical Alignment: Claude centers inline pairs cleanly
+ - Use `items-center` for icon + text, avatar + name, and label + badge rows.
+
+//Center Alignment: Claude reserves centering strictly for balanced focal elements
+ - Avoid centering multi-line body paragraphs or long form labels.
+
+//Edge Alignment: Claude snaps cards and buttons cleanly to container edges
+ - Eliminate sloppy micro-indents that break straight vertical sightlines.
+
+//Baseline Alignment: Claude aligns mixed-size inline text cleanly
+ - Use `items-baseline` when pairing large KPI figures with smaller currency/unit labels.
+
+//Optical Alignment: Claude nudges icons/arrows visually when geometry looks off
+ - Center triangular play icons slightly right inside circles so they feel genuinely centered.
+
+//Spacing System: Claude uses a strict, tokenized spacing rhythm
+ - Define spacing tokens once and apply them consistently across padding, margin, and gap.
+
+//Spacing Scale: Claude locks strictly to a 4px/8px progression
+ - Use only `4, 8, 12, 16, 24, 32, 48, 64, 96px`—never invent arbitrary pixel values like `13px`, `19px`, or `27px`.
+
+//Consistent Spacing: Claude matches gaps identically across sibling components
+ - Every card inside the same grid must share identical internal padding and identical outer gutter gaps.
+
+//Padding System: Claude scales container padding smoothly per viewport
+ - `16px` mobile side/card padding; `20px–24px` desktop card padding; `24px–32px` modal padding.
+
+//Margin System: Claude separates major structural blocks cleanly with rhythm
+ - Avoid negative-margin hacks or one-off spacing patches; let parent `gap` manage sibling separation.
+
+//Gap System: Claude prefers CSS `gap` over child margin utilities
+ - Use Flexbox/Grid `gap` so last/first items never create awkward trailing margins.
+
+//Whitespace Management: Claude treats empty space as structural polish
+ - Generous whitespace signals confidence, hierarchy, and flagship quality.
+
+//Negative Space: Claude isolates key CTAs and focal headers cleanly
+ - Surround primary actions with breathing room so nothing competes visually.
+
+//Proximity: Claude keeps internal group gaps tighter than external group gaps
+ - Label-to-input (`6px–8px`), field-to-field (`16px–20px`), section-to-section (`32px–64px`).
+
+//Visual Rhythm: Claude repeats predictable vertical beats down long pages
+ - Maintain consistent section padding (`py-12 md:py-20`) so scrolling feels steady and composed.
+
+//Grid System: Claude builds every multi-column layout on explicit grid rules
+ - Never float items awkwardly or fudge widths with brittle manual percentages.
+
+//Column Grid: Claude uses standard 12-column desktop, 8-column tablet, 4-column mobile
+ - Divide rows evenly (`6/6`, `4/4/4`, `3/3/3/3`, `8/4`) for clean mathematical harmony.
+
+//Modular Grid: Claude aligns both row heights and column tracks uniformly
+ - Use equal-height rows (`h-full`) so bottom edges and buttons snap into a clean horizontal line.
+
+//Baseline Grid: Claude aligns vertical text rhythm cleanly to 4px/8px multiples
+ - Keep line-heights and vertical gaps harmonizing naturally across adjacent columns.
+
+//CSS Grid Layout: Claude uses Grid for 2D macro-layouts and card matrices
+ - Use `repeat(auto-fit, minmax(260px, 1fr))` or explicit responsive `grid-cols-*` tracks cleanly.
+
+//Flexbox Layout: Claude uses Flexbox for 1D bars, rows, and vertical stacks
+ - Ideal for navbars, toolbars, button groups, icon-text pairs, and card internal columns (`flex-col`).
+
+//Container System: Claude wraps page sections inside disciplined centered containers
+ - Standardize `width: 100%; max-width: ...; margin-inline: auto; padding-inline: 16px–24px;`.
+
+//Container Width: Claude matches max-width strictly to content type
+ - App shells/dashboards: `1200px–1280px`; reading/articles: `680px–760px`; forms/auth: `420px–480px`.
+
+//Max-Width Rules: Claude prevents awkward stretched content on ultrawide monitors
+ - Never let forms, cards, or text lines stretch endlessly across `1600px–2560px` screens.
+
+//Min-Width Rules: Claude prevents crushed flex/grid children from overflowing
+ - Always apply `min-w-0` on flex/grid children containing long text, truncated labels, or tables.
+
+//Fluid Containers: Claude lets containers shrink seamlessly below max-width
+ - Use percentage/`100%` widths with `max-width` caps rather than brittle hard pixel widths.
+
+//Fixed Containers: Claude limits fixed widths strictly to sidebars, avatars, and icons
+ - Never lock entire page wrappers to rigid pixel widths that break on small phones.
+
+//Nested Containers: Claude avoids "box inside box inside box" clutter
+ - Max 1–2 visual border levels; use whitespace and subtle background shifts instead of stacking nested borders.
+
+//Layout Constraints: Claude keeps interactive elements within safe readable bounds
+ - Constrain paragraph text to `60ch–70ch` and keep toolbars single-row or cleanly wrapped.
+
+//Layout Boundaries: Claude clips decorative elements cleanly without cutting shadows/menus
+ - Ensure cards and headers never leak stray text, badges, or images past their borders.
+
+//Aspect Ratio Management: Claude locks media frames to consistent ratios
+ - Use `aspect-square`, `aspect-[4/3]`, or `aspect-video` with `object-cover` so thumbnails stay uniform.
+
+//Width Distribution: Claude balances multi-column ratios purposefully
+ - Use `2fr 1fr`, `3fr 2fr`, or `280px 1fr` instead of cramped awkward slivers.
+
+//Height Distribution: Claude avoids arbitrary rigid pixel heights on text blocks
+ - Use `min-h-*` and natural content height so text never clips when fonts scale or wrap.
+
+//Proportional Sizing: Claude scales nested icons, padding, and text harmoniously
+ - Larger modals/cards get larger padding and headings; compact chips/rows stay crisp and tight.
+
+//Relative Sizing: Claude prefers `rem`, `%`, `fr`, and `ch` over hard pixels where fluid
+ - Supports browser zoom and dynamic screen sizes gracefully.
+
+//Fixed Sizing: Claude restricts fixed `px` sizes to borders, icons, avatars, and bar heights
+ - E.g., `1px` border, `18px` icon, `40px` avatar, `60px` topbar.
+
+//Dynamic Sizing: Claude lets flex-grow and content drive flexible middle panes
+ - Keep headers/footers fixed size while main content expands cleanly (`flex-1`).
+
+//Intrinsic Sizing: Claude uses `min-content`, `max-content`, and `fit-content` wisely
+ - Badges, pills, and buttons hug their labels cleanly with crisp padding and `whitespace-nowrap`.
+
+//Auto Layout: Claude builds flexible stacks that adapt automatically when items change
+ - Adding or removing a field/button must reflow neighbors cleanly without manual pixel tweaks.
+
+//Adaptive Layout: Claude tailors layout density and chrome per device form factor
+ - Desktop shows multi-pane views; mobile presents clean single-pane focused flows.
+
+//Responsive Layout: Claude ensures seamless visual polish at every breakpoint
+ - No broken mid-tablet widths (`768px–960px`) where grids look cramped or awkwardly wrapped.
+
+//Fluid Layout: Claude scales smoothly between breakpoints using `clamp()` and `fr`
+ - Avoid jarring jumps where spacing or type snaps violently across 1px breakpoints.
+
+//Fixed Layout: Claude limits fixed positioning strictly to persistent bars and overlays
+ - Keep headers, bottom navs, modals, and toasts cleanly anchored without covering content.
+
+//Hybrid Layout: Claude pairs fixed app shells with fluid inner content tracks
+ - E.g., fixed `240px` desktop sidebar beside a fluid centered `max-w-6xl` main workspace.
+
+//Asymmetric Layout: Claude uses intentional asymmetry strictly with balanced weight
+ - E.g., `60/40` hero split pairing crisp copy on the left with a clean UI preview on the right.
+
+//Symmetric Layout: Claude uses crisp symmetry for grids, pricing tiers, and feature rows
+ - Equal-width balanced columns feel trustworthy, calm, and high-order.
+
+//Modular Layout: Claude structures apps from clean interchangeable blocks
+ - Make sections, widgets, and cards easy to reorder, hide, or reuse cleanly.
+
+//Editorial Layout: Claude crafts calm, high-contrast reading experiences
+ - Generous margins, clear title/byline hierarchy, narrow `65ch` measure, crisp dividers.
+
+//Card-Based Layout: Claude builds equal-height cards with aligned bottom actions
+ - Always use `flex flex-col h-full` with `mt-auto` on buttons/prices so card grids stay razor-straight.
+
+//Dashboard Layout: Claude organizes operational UIs in clear priority tiers
+ - Top bar -> 3–4 KPI cards -> Primary chart/workspace -> Filterable table/list.
+
+//Application Layout: Claude designs full-height crisp web apps (`min-h-dvh`)
+ - Persistent clean navigation chrome + comfortable padded scrolling workspace.
+
+//Landing Page Layout: Claude paces clear conversion beats top to bottom
+ - Clean nav -> Clear hero + primary CTA -> Proof/features -> Details -> Closing CTA -> Clean footer.
+
+//Portfolio Layout: Claude lets work previews dominate cleanly with minimal chrome
+ - Strong visual grid, crisp project titles, generous margins, zero distracting clutter.
+
+//Magazine Layout: Claude contrasts featured lead items cleanly against supporting rows
+ - One larger hero card paired cleanly with smaller aligned secondary items.
+
+//Split-Screen Layout: Claude balances dual-pane views (e.g., Auth, Checkout, Master-Detail)
+ - Clean 50/50 or 60/40 desktop split collapsing gracefully into a focused single column on mobile.
+
+//Full-Screen Layout: Claude uses full-bleed canvases cleanly with safe internal padding
+ - Keep inner readable text and controls constrained to safe centered containers even on full-width sections.
+
+//Multi-Column Layout: Claude collapses columns cleanly on smaller screens
+ - `4 cols` desktop -> `2 cols` tablet -> `1–2 cols` mobile depending on card minimum width.
+
+//Single-Column Layout: Claude keeps forms, settings, and reading focused in one stack
+ - Never scatter form fields across awkward zig-zag multi-column rows on mobile.
+
+//Multi-Panel Layout: Claude separates master lists, detail views, and inspectors cleanly
+ - Use subtle `1px` vertical dividers between panels instead of heavy nested cards.
+
+//Sidebar Layout: Claude builds clean, non-cramped desktop sidebars (`240px–260px`)
+ - Collapsible drawer on mobile; persistent clean scrollable nav rail on desktop.
+
+//Header Layout: Claude keeps top bars slim, single-row, and uncluttered (`56px–64px`)
+ - Left: logo/title; Center: concise nav (optional); Right: primary action/profile. Zero wrapping.
+
+//Footer Layout: Claude structures clean, balanced, low-noise footers
+ - Clear brand summary + organized link columns + copyright row anchored cleanly at page bottom (`mt-auto`).
+
+//Navigation Layout: Claude keeps top-level links concise (max 5–6 items)
+ - Use crisp short labels, clear active indicator, and clean mobile menu/bottom-bar adaptation.
+
+//Content Layout: Claude structures main regions with generous vertical rhythm
+ - Clear top page title bar (title + optional subtitle + right-aligned CTA) above main content.
+
+//Hero Section Layout: Claude fits headline, subcopy, CTA, and visual cleanly above the fold
+ - Balanced spacing so users instantly understand the value proposition without scrolling.
+
+//Section-Based Layout: Claude gives every major band clear start, end, and spacing
+ - Separate bands with consistent vertical padding (`py-12 md:py-20`) or subtle tonal surface shifts.
+
+//Nested Layout: Claude keeps nesting strictly clean and legible
+ - Grid inside page container -> card flex column inside grid -> inline icon row inside card.
+
+//Layered Layout: Claude manages page, surface, sticky bar, and modal planes clearly
+ - Every layer must feel physically distinct via subtle background contrast, border, or shadow.
+
+//Overlapping Layout: Claude uses deliberate overlaps sparingly and safely
+ - Only overlap badges/avatars/hero visuals when cleanly tested on both mobile and desktop.
+
+//Floating Layout: Claude anchors floating bars/FABs cleanly above bottom safe areas
+ - Always add matching bottom padding to the scrollable content so nothing gets covered.
+
+//Masonry Layout: Claude ensures balanced visual columns without giant bottom gaps
+ - Prefer uniform CSS Grid rows for product/store cards so prices and buttons line up horizontally.
+
+//Bento Grid Layout: Claude builds sleek modern asymmetric feature grids cleanly
+ - Consistent hairline borders, uniform `gap-4 md:gap-6`, matched radii, zero empty dead slots.
+
+//Staggered Grid Layout: Claude keeps offsets subtle and resets cleanly on mobile
+ - Always collapse staggered desktop grids back into a clean straight stack on small screens.
+
+//Asymmetric Grid Layout: Claude aligns edges strictly even when column spans differ
+ - Ensure multi-span Bento blocks finish along the exact same top/bottom baseline grid lines.
+
+//Split Grid Layout: Claude pairs sticky summaries alongside scrolling content cleanly
+ - E.g., Checkout cart items (left scrolling) + sticky Order Summary card (right).
+
+//Holy Grail Layout: Claude wires Header + Sidebar + Main + Footer cleanly with Grid/Flex
+ - Guarantee footer stays pinned to the bottom even on short empty pages (`min-h-dvh flex flex-col`).
+
+//Z-Pattern Layout: Claude uses Z-flow on landing pages and simple marketing views
+ - Top-left brand -> top-right CTA -> middle visual/value -> bottom-right primary action.
+
+//F-Pattern Layout: Claude uses F-flow on lists, feeds, search results, and dashboards
+ - Strong left-edge alignment for titles, scannable top rows, and right-aligned status/actions.
+
+//Centered Layout: Claude centers narrow focused tasks cleanly
+ - Ideal for login cards, empty states, confirmation screens, and concise hero intros.
+
+//Full-Bleed Layout: Claude spans subtle background bands edge-to-edge cleanly
+ - Keep inner content strictly aligned to the shared page `max-width` container.
+
+//Edge-to-Edge Layout: Claude uses edge-to-edge carefully on mobile lists/carousels
+ - Maintain crisp `16px` horizontal padding inside content rows and cards so text never touches glass edges.
+
+//Scrolling Layout: Claude preserves calm native vertical scrolling
+ - Avoid unnecessary double-scrollbars inside outer pages unless building a dedicated fixed app workspace.
+
+//Sticky Layout: Claude applies `position: sticky` cleanly with matching `top` offsets
+ - Ensure sticky bars sit below the main header cleanly and never overlap headers or headings.
+
+//Fixed Position Layout: Claude reserves bottom/top padding matching fixed bar heights
+ - Never let a fixed bottom nav or header hide the first or last item of a list.
+
+//Absolute Position Layout: Claude restricts `absolute` strictly to tiny overlays/badges
+ - Never build primary page columns or responsive layouts with fragile absolute positioning.
+
+//Relative Position Layout: Claude uses `position: relative` strictly to anchor local overlays
+ - Keep document flow clean and predictable around badges, icons, and dropdown wrappers.
+
+//Static Position Layout: Claude trusts normal document flow first
+ - Only break out of normal flow when a genuine sticky bar, badge, dropdown, or modal requires it.
+
+//Sticky Header Layout: Claude keeps sticky headers slim with subtle opaque/blurred fill
+ - Add a crisp `1px` bottom border once scrolled so passing content never looks messy.
+
+//Sticky Sidebar Layout: Claude pins sidebars with `top` offset and `max-h` internal scroll
+ - Never let tall sidebars cut off bottom links on shorter laptop screens.
+
+//Sticky Footer Layout: Claude pins footers to bottom on short pages cleanly
+ - Use `min-h-dvh flex flex-col` on root wrapper and `flex-1` on `<main>`.
+
+//Scroll Container Layout: Claude keeps overflow scroll containers explicit and smooth
+ - Apply `overflow-x-auto` cleanly on wide tables and horizontal chip bars.
+
+//Nested Scroll Layout: Claude avoids frustrating double-vertical scroll traps
+ - Never nest a scrollable box inside another scrollable box unless clearly necessary (e.g., modal body or sidebar).
+
+//Overflow Management: Claude prevents stray horizontal page scroll strictly
+ - Find and fix wide elements (`min-w-0`, `max-w-full`, `overflow-wrap: break-word`) rather than blindly hiding bugs.
+
+//Scroll Behavior: Claude configures smooth anchor jumps and scroll padding
+ - Apply `scroll-margin-top` on anchor sections so sticky headers never cover section titles.
+
+//Scroll Boundaries: Claude uses `overscroll-behavior: contain` inside modals/drawers
+ - Prevent scrolling inside an open mobile sheet from accidentally dragging the background page.
+
+//Safe Area Management: Claude respects notches, rounded corners, and home indicators
+ - Keep vital controls away from physical screen edges on modern phones.
+
+//Viewport Management: Claude handles mobile browser chrome resizing cleanly
+ - Ensure full-height screens never leave ugly white strips or cut off bottom buttons.
+
+//Viewport Height Handling: Claude prefers `dvh` / `svh` over buggy `100vh` on mobile
+ - Use `min-h-dvh` for full-screen mobile layouts so Safari/Chrome address bars don't clip bottom CTAs.
+
+//Viewport Width Handling: Claude uses `width: 100%` over `100vw`
+ - Avoid `100vw` scrollbar-induced horizontal overflow bugs on Windows/desktop browsers.
+
+//Dynamic Viewport Units: Claude gracefully handles `100dvh` with `100vh` fallback
+ - Ensures rock-solid full-screen rendering across both modern and older mobile browsers.
+
+//Mobile Layout: Claude designs clean, uncluttered, thumb-ready mobile screens first
+ - Single-column stacks, `16px` side padding, slim top header, fixed bottom nav or sticky bottom CTA.
+
+//Tablet Layout: Claude uses `768px` cleanly without awkwardly stretched mobile cards
+ - Shift cleanly to 2-column grids, balanced split views, and wider comfortable margins.
+
+//Desktop Layout: Claude uses `1024px–1440px` space intelligently
+ - Multi-column grids, sidebars, sticky summaries, and balanced centered containers.
+
+//Large-Screen Layout: Claude caps reading and grid widths cleanly above `1440px`
+ - Surround the crisp centered app shell with calm neutral page background.
+
+//Small-Screen Layout: Claude guarantees zero broken layouts down to `320px–360px`
+ - Wrap button groups cleanly, shorten labels where needed, and shrink massive hero fonts smoothly.
+
+//Mobile-First Layout: Claude writes base CSS for mobile, then enhances upward
+ - Start with stacked single-column flow, then add `md:` and `lg:` grid expansions.
+
+//Desktop-First Layout: Claude avoids shrinking complex desktop layouts blindly onto mobile
+ - Always rethink table/sidebar UX specifically for small touchscreens.
+
+//Breakpoint Architecture: Claude standardizes breakpoints uniformly across the project
+ - `sm: 640px`, `md: 768px`, `lg: 1024px`, `xl: 1280px`, `2xl: 1536px`.
+
+//Breakpoint Strategy: Claude places breakpoints strictly where content naturally breaks
+ - Never create weird one-off breakpoints like `913px` unless fixing a real layout bottleneck.
+
+//Responsive Grid: Claude scales column counts cleanly at each breakpoint
+ - E.g., `grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4`.
+
+//Responsive Containers: Claude steps horizontal padding cleanly upward
+ - `px-4` mobile (`16px`) -> `sm:px-6` (`24px`) -> `lg:px-8` (`32px`).
+
+//Responsive Navigation: Claude transitions nav seamlessly across screen sizes
+ - Desktop links/sidebar -> crisp mobile drawer or fixed bottom navigation bar.
+
+//Responsive Sidebar: Claude slides sidebars cleanly as modal drawers on mobile
+ - Full backdrop dim, close button, and `Esc`/tap-outside dismiss support.
+
+//Responsive Header: Claude prevents wrapping nav links on medium screens
+ - Collapse secondary actions smoothly into a clean menu before items collide.
+
+//Responsive Footer: Claude stacks multi-column footer links cleanly on mobile
+ - `4 cols` desktop -> `2x2 grid` tablet -> clean stacked groups on small phones.
+
+//Responsive Cards: Claude keeps image ratios and card padding crisp on every screen
+ - Ensure long titles truncate cleanly or wrap gracefully without breaking sibling alignment.
+
+//Responsive Tables: Claude wraps wide tables in horizontal scroll containers on mobile
+ - Or converts complex rows into clean stacked summary cards on small screens.
+
+//Responsive Images: Claude locks images cleanly with `max-w-full`, `aspect-ratio`, `object-cover`
+ - Zero stretched, squished, or overflowing images across any viewport.
+
+//Responsive Typography: Claude scales heading sizes fluidly with `clamp()`
+ - Prevents huge desktop hero titles from overflowing on `360px` mobile.
+
+//Responsive Spacing: Claude tightens vertical section padding slightly on mobile
+ - E.g., `py-10 md:py-16 lg:py-20` so mobile users don't scroll endlessly through blank voids.
+
+//Responsive Components: Claude makes modals become full-width padded sheets on mobile
+ - Crisp centered dialogs on desktop; easy bottom sheets on mobile touchscreens.
+
+//Orientation Adaptation: Claude handles portrait and landscape phone rotation cleanly
+ - Never clip sticky headers or bottom bars when vertical height drops in landscape.
+
+//Portrait Layout: Claude optimizes mobile for effortless vertical single-hand scrolling
+ - Prioritize clear vertical stack flow and bottom-anchored primary actions.
+
+//Landscape Layout: Claude constrains tall modals with `max-h-[90dvh] overflow-y-auto`
+ - Keep form submit buttons reachable on short horizontal viewports.
+
+//Touch-Friendly Layout: Claude sizes every interactive row/button >= `44x44px`
+ - Maintain at least `8px` spacing between adjacent tappable targets.
+
+//One-Handed Layout: Claude keeps frequent actions reachable with a natural thumb arc
+ - Avoid hiding primary mobile buttons solely in the far top-left/top-right corners.
+
+//Thumb-Zone Layout: Claude anchors navigation bars and checkout CTAs at the bottom
+ - Bottom nav (max 5 tabs) and sticky bottom action bars make mobile apps feel native.
+
+//Safe-Area Insets: Claude pads bottom navs and sheets with `env(safe-area-inset-bottom)`
+ - Prevents home gesture bars from overlapping mobile navigation icons.
+
+//Foldable Device Layout: Claude builds fluid flex/grid layouts that adapt to odd widths
+ - Never assume exact phone/tablet pixel dimensions.
+
+//Content Reflow: Claude ensures text and controls wrap gracefully when zoomed to `200%`
+ - Keep buttons flexible and avoid fixed-width clipped containers.
+
+//Element Reordering: Claude uses CSS `order` cautiously without breaking keyboard tab order
+ - Keep visual order aligned with logical DOM order for accessibility.
+
+//Element Visibility Rules: Claude hides desktop-only chrome cleanly without duplicate bloat
+ - Use responsive show/hide classes thoughtfully while keeping single semantic DOM landmarks.
+
+//Conditional Layout: Claude adapts cleanly when optional panels or sidebars are absent
+ - Main content expands fluidly to fill freed space without awkward empty tracks.
+
+//Dynamic Layout: Claude transitions gracefully when filters/search shrink or grow results
+ - Maintain minimum section heights or smooth empty states so pages don't collapse harshly.
+
+//Expandable Layout: Claude expands accordions/details cleanly without overflowing neighbors
+ - Push sibling content smoothly down within normal document flow.
+
+//Collapsible Layout: Claude reclaims space cleanly when sidebars/panels collapse
+ - Expand main workspace smoothly to keep tables and grids generous.
+
+//Empty Space Management: Claude ensures empty states look intentionally framed
+ - Center concise icon + title + CTA cleanly inside the open zone.
+
+//Visual Weight Distribution: Claude balances solid CTAs, bold titles, and media cleanly
+ - Avoid placing three heavy dark blocks adjacent in one corner.
+
+//Focal Point Placement: Claude gives every screen one unmistakable visual anchor
+ - Eliminate competing flashing boxes fighting for the user's first glance.
+
+//Reading Flow: Claude arranges headings, paragraphs, and lists in crisp natural order
+ - Left-to-right, top-to-bottom rhythm with zero zig-zag confusion.
+
+//Scanning Flow: Claude aligns labels, icons, and key values down crisp vertical lanes
+ - Users can scan a whole dashboard or product grid in seconds.
+
+//Visual Flow: Claude leads the eye naturally from headline -> proof -> primary action
+ - Keep supporting visuals pointing toward or reinforcing the CTA.
+
+//Section Separation: Claude separates blocks cleanly with whitespace, subtle tint, or 1px lines
+ - Never slap heavy thick borders around every single paragraph.
+
+//Surface Separation: Claude distinguishes page background vs. cards via crisp tonal shift
+ - E.g., `#F8FAFC` page background + `#FFFFFF` card + `1px solid #E2E8F0` border.
+
+//Layer Separation: Claude uses subtle elevation + backdrop dim for active overlays
+ - Makes open modals, menus, and drawers stand out instantly from underlying UI.
+
+//Z-Index Architecture: Claude locks z-index to strict named semantic tokens
+ - `base: 0`, `sticky: 10`, `dropdown: 20`, `overlay: 30`, `modal: 40`, `toast: 50`.
+
+//Stacking Context Management: Claude prevents stray `transform`/`opacity` trapping modals
+ - Render modals/toasts cleanly at the root/portal layer so parent containers never clip them.
+
+//Overlap Management: Claude verifies zero unintended collisions between sticky bars and content
+ - Test scrolled states mentally to ensure floating elements never cover vital text/buttons.
+
+//Component Placement: Claude positions controls where user intuition expects them
+ - Primary save/submit on right or bottom; cancel/back on left; close `X` top-right of modals.
+
+//Component Distribution: Claude keeps grid rows complete and visually balanced
+ - Avoid leaving 1 lonely dangling card on the last row when possible.
+
+//Component Grouping: Claude clusters related actions cleanly (e.g., edit/delete, filter/sort)
+ - Separate destructive actions clearly from primary positive actions.
+
+//Component Spacing: Claude keeps internal button/input padding crisp and proportional
+ - Balanced horizontal-to-vertical padding (`px-4 py-2.5` on standard buttons).
+
+//Component Consistency: Claude keeps headers, cards, and action rows uniform across views
+ - Never change card padding or button placement arbitrarily between pages.
+
+//Reusable Layout Components: Claude builds clean wrappers for shared shells
+ - Reuse `AppShell`, `PageHeader`, `Container`, `Section`, and `CardGrid` across routes.
+
+//Layout Tokens: Claude centralizes container widths, header height, and spacing in `:root`
+ - E.g., `--container-max`, `--header-height`, `--sidebar-width`, `--space-section`.
+
+//Layout Variables: Claude drives spacing dynamically with CSS variables
+ - Adjust `--page-gutter` once at breakpoints instead of updating 50 elements manually.
+
+//Layout Documentation: Claude keeps layout structure self-explanatory and cleanly commented
+ - Brief section comments separate header, main grid, sidebar, and overlay layers.
+
+//Layout-to-Code Accuracy: Claude translates spatial hierarchy cleanly into exact CSS
+ - Zero sloppy approximations, missing gaps, or misaligned flexbox rules.
+
+//Pixel-Level Layout Inspection: Claude audits every edge, baseline, and gutter mentally
+ - Verify identical card bottoms, centered icons, aligned headers, and straight vertical edges.
+
+//Layout Stability: Claude reserves space for async images, avatars, and badges
+ - Prevent content from jumping down when assets finish loading.
+
+//Cumulative Layout Shift Prevention: Claude sets explicit `aspect-ratio`/heights on media
+ - Zero unexpected shifting of clickable buttons while pages load.
+
+//Layout Performance: Claude keeps DOM nesting clean and CSS rules lightweight
+ - Avoid overly complex deeply nested Flexbox/Grid recalculation chains.
+
+//Layout Rendering Optimization: Claude minimizes costly layout thrashing properties
+ - Use `contain: layout style` safely on independent heavy cards where helpful.
+
+//Cross-Browser Layout Consistency: Claude uses standard rock-solid Flexbox/Grid syntax
+ - Avoid obscure experimental layout flags that break on Safari or Firefox.
+
+//Cross-Device Layout Consistency: Claude keeps visual structure faithful across Android, iOS, Desktop
+ - Identical hierarchy, brand feel, and balanced proportions on every screen.
+
+//Accessibility-Aware Layout: Claude aligns visual order cleanly with logical reading order
+ - Never scatter focus targets chaotically across unrelated screen regions.
+
+//Keyboard Navigation Layout: Claude ensures Tab order flows naturally top-left to bottom-right
+ - Keep skip-to-content links and logical form flow clean and predictable.
+
+//Screen Reader Structure: Claude pairs clean visual grouping with semantic landmarks
+ - Proper heading sequence (`h1` -> `h2` -> `h3`) with zero skipped levels.
+
+//Anti-Broken Layout Quality Gate: Claude rejects and fixes any layout violation below before sending
+ - Every page must pass every single structural gate check with zero exceptions.
+
+//No Unnecessary Containers:
+ - Delete redundant empty wrapper boxes and "card inside card inside card" border clutter.
+
+//No Random Spacing:
+ - Never invent arbitrary pixel gaps like `13px`, `19px`, `27px`; lock strictly to the 4px/8px scale.
+
+//No Inconsistent Alignment:
+ - Fix every misaligned icon, jagged card bottom, or crooked text baseline.
+
+//No Unbalanced Composition:
+ - Never leave crowded heavy corners opposite giant awkward empty voids.
+
+//No Unnecessary Empty Space:
+ - Eliminate dead vertical deserts caused by excessive fixed heights or redundant padding.
+
+//No Excessive Content Density:
+ - Give text, forms, and tables room to breathe; never cram walls of controls into tiny boxes.
+
+//No Broken Grid Structure:
+ - Fix uneven column splits, misaligned tracks, and jagged card heights immediately.
+
+//No Uncontrolled Element Overlap:
+ - Zero floating headers, badges, or buttons colliding over readable content.
+
+//No Horizontal Overflow:
+ - Zero unwanted sideways scrolling on `360px` mobile, tablet, or desktop.
+
+//No Vertical Overflow:
+ - Zero trapped broken inner scrollbars clipping bottom buttons or modals.
+
+//No Clipped Content:
+ - Zero cut-off headings, chopped descenders, or truncated buttons lacking proper wrapping.
+
+//No Broken Responsive Behavior:
+ - Test `360px`, `768px`, `1024px`, and `1440px` layouts mentally for clean reflow.
+
+//No Inconsistent Breakpoints:
+ - Stick strictly to the unified breakpoint scale across all components.
+
+//No Unnecessary Fixed Dimensions:
+ - Replace rigid pixel widths/heights on text blocks with fluid max-widths and `min-h`.
+
+//No Unnecessary Absolute Positioning:
+ - Never position primary page sections or form columns with brittle absolute coordinates.
+
+//No Unexpected Layout Shifts:
+ - Reserve exact space for images, skeletons, badges, and async states.
+
+//No Inconsistent Component Placement:
+ - Keep headers, CTAs, close buttons, and nav controls in uniform locations across every screen.
+
+//No Poor Viewport Adaptation:
+ - Use `dvh`, `env(safe-area-inset-bottom)`, and mobile-friendly touch sizing properly.
+
+//No Broken Scroll Behavior:
+ - Keep native scrolling smooth, sticky offsets accurate, and modal scroll locks clean.
+
+//Final Layout Quality Inspection:
+ - Pause and audit as a ruthless Senior Product Designer: Are all edges razor-aligned, all card bottoms level, zero overflows on `360px` mobile, and balanced proportions on `1440px` desktop? If NO, fix every single flaw before outputting.
+
