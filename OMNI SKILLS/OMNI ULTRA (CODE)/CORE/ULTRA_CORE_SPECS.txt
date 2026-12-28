@@ -1,0 +1,177 @@
+ULTRA CORE V1.0.0  -  Web + APK Heavy Builder
+========================================
+Best for: Serious web development and Android APK development.
+Use when: Building full features, APIs, UI systems or mobile apps.
+Weight:   Heavy
+Focus:    Web dev and APK dev
+Token cost: High
+
+NUMBERS
+- Skill files: 114
+- Total files (without this one): 115
+- Total text size: 1223.4 KB
+- Startup read: 74.3 KB, roughly 18.6k tokens (estimate)
+- Startup files: README.md, BRAIN SKILLS.txt, CORE SKILLS.txt
+
+HOW IT LOADS
+- Reads README and Brain, then Core, then every file related to the task.
+- Web UI work uses the Web UI Set and Design Bar.
+- Android work uses the APK Set and APK Bar.
+
+HOW IT WORKS
+- Delivers code as Acode (Alpine Linux, POSIX sh) terminal commands.
+- New builds: short phase plan first, then waits for approval.
+- One phase per reply, at most 3 paste blocks.
+- Reads a file before editing it. Backs up to /tmp before patching.
+- Patches with python3 and aborts if an anchor does not match exactly once.
+- Verifies with a build or syntax check, gives undo command and expected result.
+- APK builds run in GitHub Actions, never inside Acode.
+
+NOT COVERED
+- Bots, desktop apps, browser extensions, standalone CLI tools, scrapers, RAG, prompt engineering, client quoting and teaching mode.
+
+THINGS TO KNOW
+- Full reading can use a large part of a chat limit.
+- Not yet tested in a new chat by the person who wrote these specs.
+
+PROMPT TO SEND WITH THE ZIP
+Unzip the attached pack. Read README.md and BRAIN SKILLS.txt first, then CORE SKILLS.txt, then every skill file related to my task, before planning. Task: [your task]
+
+FULL FILE LIST
+
+Start here (5)
+- BRAIN (32.2 KB)
+- COMMAND (11.7 KB)
+- CORE (39.3 KB)
+- LOGIC (8.3 KB)
+- PROJECT NOTE (3.9 KB)
+
+Design and UI (16)
+- ANTI AI SLOP EXPERIENCE (27.0 KB)
+- ANTI AI SLOP VISUAL (41.2 KB)
+- ANTI-AI (7.1 KB)
+- COLOR PALETTE (30.6 KB)
+- DARK MODE (4.1 KB)
+- DESIGN (46.3 KB)
+- DESIGN INTELLIGENCE (16.2 KB)
+- DESIGN SYSTEM (3.6 KB)
+- FORMS UX (5.9 KB)
+- ICONOGRAPHY (3.3 KB)
+- LAYOUT (41.5 KB)
+- MOTION ANIMATION (40.0 KB)
+- MOTION DESIGN (34.4 KB)
+- ONBOARDING FLOW (3.5 KB)
+- UX WRITING (3.6 KB)
+- WHITE SPACE DESIGN (11.9 KB)
+
+References (6)
+- FRONTEND (21.1 KB)
+- SOURCE ANIMATION TYPES (24.5 KB)
+- SOURCE DESIGN FOUNDATION (16.0 KB)
+- SOURCE DESIGN VISUALS (11.5 KB)
+- SOURCE INTERACTIVITY TYPES (22.6 KB)
+- SOURCE MOTION TYPES (15.9 KB)
+
+Web code and frameworks (16)
+- ASTRO (6.3 KB)
+- CSS ARCHITECTURE (7.7 KB)
+- GAME DEV WEB (4.5 KB)
+- HTML SEMANTICS (7.9 KB)
+- JAVASCRIPT DEEP (9.4 KB)
+- MODERN STACK (13.4 KB)
+- NEXTJS (7.2 KB)
+- OFFLINE-FIRST DATA (7.1 KB)
+- PWA (16.1 KB)
+- REACT PATTERNS (6.9 KB)
+- SEO PWA CODE QUALITY (8.6 KB)
+- STATE MANAGEMENT (7.1 KB)
+- SVELTE (6.6 KB)
+- TAILWIND (7.2 KB)
+- VITE (6.1 KB)
+- VUE (6.1 KB)
+
+Backend, data and APIs (14)
+- API DESIGN (7.6 KB)
+- DATABASE SCHEMA DESIGN (7.1 KB)
+- EMAIL TEMPLATES (4.6 KB)
+- FASTAPI (7.1 KB)
+- FIREBASE (6.6 KB)
+- INTEGRATIONS (10.3 KB)
+- NODE BACKEND (6.8 KB)
+- POSTGRESQL (5.8 KB)
+- PY (9.6 KB)
+- REALTIME FEATURES (5.5 KB)
+- REDIS CACHING (5.3 KB)
+- SQL QUERY OPTIMIZATION (6.2 KB)
+- SQLITE (5.6 KB)
+- SUPABASE (7.6 KB)
+
+Security, accounts and legal (8)
+- AUTHENTICATION (11.1 KB)
+- AUTHORIZATION ROLES (9.5 KB)
+- LEGAL & COMPLIANCE (12.2 KB)
+- SECURITY API AND ENV (23.1 KB)
+- SECURITY DATABASE (18.9 KB)
+- SECURITY SERVER ACCESS (17.3 KB)
+- SECURITY SERVER OPERATIONS (13.6 KB)
+- SECURITY SOURCE CODE (20.7 KB)
+
+Mobile and desktop apps (9)
+- ANDROID PERMISSIONS (6.7 KB)
+- APK DEV (16.0 KB)
+- APK PACKING (8.1 KB)
+- CAPACITOR (5.8 KB)
+- DEEP LINKING (7.6 KB)
+- FLUTTER (6.5 KB)
+- PLAY STORE LAUNCH (6.3 KB)
+- PUSH NOTIFICATIONS (11.0 KB)
+- REACT NATIVE (5.8 KB)
+
+Bots and AI (2)
+- AI CHATBOT (5.9 KB)
+- AI SAFETY AND COST (4.7 KB)
+
+Business and features (23)
+- ADMIN DASHBOARD (4.9 KB)
+- ANALYTICS (3.7 KB)
+- BLOG AND CMS (4.0 KB)
+- BOOKING SYSTEM (5.2 KB)
+- CALENDAR AND TIMEZONE (4.3 KB)
+- CSV AND EXCEL (5.2 KB)
+- DATA TABLES (6.1 KB)
+- DATA VISUALIZATION (5.0 KB)
+- DOCUMENTATION (2.9 KB)
+- ECOMMERCE (5.0 KB)
+- FILE HANDLING (6.3 KB)
+- IMAGE OPTIMIZATION (4.5 KB)
+- LANDING PAGE CONVERSION (3.4 KB)
+- LOCALIZATION (4.2 KB)
+- MAPS AND LOCATION (4.8 KB)
+- PAYMENTS PH (6.0 KB)
+- PDF GENERATION (6.3 KB)
+- PORTFOLIO SITE (3.1 KB)
+- POS AND INVENTORY (5.5 KB)
+- PRODUCT PLANNING (3.1 KB)
+- QR AND BARCODE (4.6 KB)
+- SEARCH AND FILTER (6.0 KB)
+- VIDEO AND AUDIO (5.4 KB)
+
+Testing, tooling and maintenance (15)
+- ACCESSIBILITY (11.1 KB)
+- ALPINE LINUX TROUBLESHOOTING (6.9 KB)
+- BROWSER QA & TESTING (10.6 KB)
+- CODE REVIEW (6.4 KB)
+- DEBUGGING (38.0 KB)
+- DEPENDENCY MANAGEMENT (6.9 KB)
+- DOMAIN & DNS (8.1 KB)
+- E2E TESTING (7.8 KB)
+- GIT (10.8 KB)
+- MIGRATION UPGRADE (6.8 KB)
+- PERFORMANCE OPTIMIZATION (7.6 KB)
+- SAFE REFACTORING (7.3 KB)
+- SHELL SCRIPTING (4.3 KB)
+- TECHNICAL DEBT (6.8 KB)
+- UNIT TESTING (9.7 KB)
+
+Other files
+- README.md (2.8 KB)
