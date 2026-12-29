@@ -1,16 +1,15 @@
 @import "tailwindcss";
-:root { --bg:#f7f9fd; --card:#ffffffd9; --ink:#172033; --mute:#5a6478; --line:#dde5f3; --glow:#c7dafb; --accent:#2f62c9; --on:#ffffff; color-scheme:light; }
-:root[data-theme="dark"] { --bg:#0e1320; --card:#171e2ed9; --ink:#eef2fb; --mute:#a3aec4; --line:#29334a; --glow:#1f3563; --accent:#93b6ff; --on:#0e1320; color-scheme:dark; }
-@theme inline {
-  --color-bg:var(--bg); --color-card:var(--card); --color-ink:var(--ink); --color-mute:var(--mute);
-  --color-line:var(--line); --color-accent:var(--accent); --color-on:var(--on);
+@theme {
+  --color-bg:#f7f9fd; --color-card:#ffffff; --color-tint:#eaf0fb; --color-ink:#172033;
+  --color-mute:#566075; --color-line:#dde5f3; --color-accent:#2f62c9; --color-on:#ffffff;
   --font-sans:Inter,system-ui,sans-serif; --font-display:Sora,system-ui,sans-serif;
 }
+:root { color-scheme:light; }
 html { scroll-behavior:smooth; }
-body { background:var(--bg); color:var(--ink); font-family:var(--font-sans); }
-:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-.card { display:flex; justify-content:space-between; gap:1rem; padding:1.75rem; border:1px solid var(--line); border-radius:1.5rem; background:var(--card); box-shadow:0 24px 60px -36px #2f62c955; }
-.orb { position:fixed; z-index:-1; border-radius:999px; background:var(--glow); opacity:.6; filter:blur(90px); pointer-events:none; translate:0 calc(var(--y,0) * var(--speed)); }
-.rise { animation:rise .7s cubic-bezier(.2,.8,.2,1) both; }
-@keyframes rise { from { opacity:0; transform:translateY(18px); } }
-@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .rise { animation:none; } .orb { translate:none; } }
+body { background:var(--color-bg); color:var(--color-ink); font-family:var(--font-sans); }
+button { cursor:pointer; }
+button:disabled { cursor:default; }
+:focus-visible { outline:2px solid var(--color-accent); outline-offset:3px; }
+.rise { animation:rise .4s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes rise { from { opacity:0; transform:translateY(10px); } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .rise { animation:none; } }

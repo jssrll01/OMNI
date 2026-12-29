@@ -12,14 +12,16 @@ export default function Announcements() {
   }, [])
   const { items, status } = state
   return <>
-    <h2 className="mb-8 font-display text-3xl font-semibold">Announcements</h2>
-    {status === 'loading' && <p className="text-mute">Loading…</p>}
-    {status === 'error' && <p className="text-mute">Couldn’t load announcements. Reload to try again.</p>}
-    {status === 'ready' && !items.length && <p className="text-mute">No announcements yet.</p>}
-    <div className="grid gap-4">{items.map(a => <article key={a.date + a.title} className="card rise !block">
-      <time className="text-sm text-mute">{a.date}</time>
-      <h2 className="my-1 font-display text-xl">{a.title}</h2>
-      <p className="whitespace-pre-line text-mute">{a.body}</p>
-    </article>)}</div>
+    <h2 className="font-display text-2xl font-semibold">Announcements</h2>
+    <div className="divide-y divide-line">
+      {status === 'loading' && <p className="text-mute">Loading…</p>}
+      {status === 'error' && <p className="text-mute">Couldn’t load announcements. Reload to try again.</p>}
+      {status === 'ready' && !items.length && <p className="text-mute">No announcements yet.</p>}
+      {items.map(a => <article key={a.date + a.title} className="rise py-5 first:pt-0">
+        <time className="text-sm text-mute">{a.date}</time>
+        <h3 className="my-1 font-display text-lg font-semibold">{a.title}</h3>
+        <p className="whitespace-pre-line text-mute">{a.body}</p>
+      </article>)}
+    </div>
   </>
 }

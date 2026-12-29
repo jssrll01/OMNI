@@ -17,11 +17,11 @@ export default function InstallPrompt() {
   if (!prompt) return null
   const install = async () => { setPrompt(null); saved = null; await prompt.prompt() }
   const later = () => { sessionStorage.setItem('noInstall', '1'); setPrompt(null) }
-  return <div role="dialog" aria-label="Install OMNI" className="card rise fixed inset-x-4 bottom-4 z-10 mx-auto max-w-md flex-wrap">
+  return <div role="dialog" aria-label="Install OMNI" className="rise fixed inset-x-4 bottom-4 z-10 mx-auto flex max-w-md flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-card p-4 shadow-xl">
     <p className="font-display">Install OMNI on this device</p>
     <div className="flex gap-2">
       <button className="px-4 py-3 text-mute" onClick={later}>Later</button>
-      <button className="rounded-full bg-ink px-6 py-3 text-bg" onClick={install}>Install</button>
+      <button className="rounded-xl bg-accent px-6 py-3 text-on" onClick={install}>Install</button>
     </div>
   </div>
 }
