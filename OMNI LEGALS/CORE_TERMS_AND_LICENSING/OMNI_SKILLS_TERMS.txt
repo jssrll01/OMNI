@@ -1,0 +1,29 @@
+========================================================================
+OMNI SKILLS — PROPRIETARY USAGE & NO-MODIFICATION TERMS
+Effective Date: December 29, 2026
+Owner: Jessrell Molon Custodio
+All Rights Reserved.
+========================================================================
+
+1. FREE TO USE, NOT OPEN SOURCE
+OMNI Skills and all related functions are provided free of charge for
+authorized use only. They are NOT open source.
+
+2. NO MODIFICATIONS ALLOWED
+Nobody except the real Owner (Jessrell Molon Custodio) is allowed to
+modify, edit, fork, rewrite, translate, patch, or create derivative
+versions of any OMNI skill file.
+
+3. UPDATE REQUESTS ONLY
+If you notice an error or want a new feature, you may REQUEST an update
+from the Owner. Do not edit or redistribute the files yourself.
+
+4. NO REDISTRIBUTION OR RESALE
+Do not re-upload, mirror, bundle, sell, or redistribute OMNI Skills
+without explicit written permission from the Owner.
+
+5. ENFORCEMENT
+Unauthorized modification or redistribution terminates your right to
+use OMNI immediately and violates the Owner's copyright under
+applicable law (including RA 8293, Republic of the Philippines).
+========================================================================
