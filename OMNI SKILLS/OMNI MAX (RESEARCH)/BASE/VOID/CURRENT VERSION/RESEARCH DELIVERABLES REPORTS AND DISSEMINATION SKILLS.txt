@@ -1,0 +1,467 @@
+//FILE NAME: RESEARCH DELIVERABLES REPORTS AND DISSEMINATION SKILLS
+ - Covers deliverables 19 to 36: from the analysis plan to the research archive.
+ - Goal: report and share work accurately for each audience.
+ - For deliverables 1 to 18, read RESEARCH DELIVERABLES PLANNING AND INSTRUMENTS SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - The person asks for one of the outputs below.
+ - Finished work must be adapted for a new audience.
+
+//RULES FOR EVERY DELIVERABLE
+ - Report only real results.
+ - Before data exist, give shells with [placeholders].
+ - Follow the venue's or school's official rules.
+ - Keep numbers identical across versions.
+ - Model lines are fictional patterns, never facts.
+ - Make a file only when the person needs one to submit or share.
+
+//DELIVERABLE 19: DATA ANALYSIS PLAN
+ - Purpose: Fix how each question will be answered.
+ - Needed first: Questions, variables, design and software.
+ - Structure:
+   - Question
+   - Variables
+   - Preparation steps
+   - Descriptive output
+   - Test or coding method
+   - Assumption checks
+   - Missing data rule
+   - Decision criteria
+   - Exploratory items
+ - Quality tests:
+   - Written before results
+   - Every question covered
+   - Method suits data
+   - Fallbacks named
+   - Feasible to run
+ - Avoid:
+   - Choosing tests after seeing p values
+   - Listing software as the method
+   - No plan for blanks
+ - Model line: "Question 2 will be answered with [test], reported with [effect size]."
+
+//DELIVERABLE 20: STATISTICAL TABLES
+ - Purpose: Present numbers clearly and exactly.
+ - Needed first: Verified analysis output.
+ - Structure:
+   - Table number
+   - Title
+   - Column headings
+   - Group sizes
+   - Values with units
+   - Uncertainty measures
+   - Test results
+   - Notes and abbreviations
+   - In-text reference
+ - Quality tests:
+   - Totals recomputed
+   - Consistent decimals
+   - Readable alone
+   - Matches the text
+   - Style followed
+ - Avoid:
+   - Pasting raw software output
+   - Percentages without n
+   - Made-up example values left in
+ - Model line: "Table [x]. Mean [measure] by [group] (N = [n])."
+
+//DELIVERABLE 21: QUALITATIVE CODEBOOK
+ - Purpose: Define codes so application is consistent.
+ - Needed first: Familiarity with the data and the analytic approach.
+ - Structure:
+   - Code name
+   - Short definition
+   - Full definition
+   - When to use
+   - When not to use
+   - Verbatim example
+   - Parent theme
+   - Memo
+   - Revision date
+ - Quality tests:
+   - Codes are distinct
+   - Examples come from real data
+   - Changes are recorded
+   - Fits the method
+   - Identities are masked
+ - Avoid:
+   - Invented excerpts
+   - Codes copied from interview questions
+   - Forcing agreement figures on reflexive analysis
+ - Model line: "Time pressure: talk about too little time; not general dislike."
+
+//DELIVERABLE 22: RESULTS CHAPTER
+ - Purpose: Report what was found, question by question.
+ - Needed first: Clean data, completed analysis and format rules.
+ - Structure:
+   - Opening overview
+   - Participant flow
+   - Profile
+   - Results for question one
+   - Following questions
+   - Tables and figures
+   - Themes with excerpts
+   - Unexpected findings
+   - Brief summary
+ - Quality tests:
+   - Order follows the questions
+   - Numbers traceable
+   - Null results included
+   - Little interpretation where separated
+   - Missing data stated
+ - Avoid:
+   - Explaining causes early
+   - Repeating every table cell
+   - Dropping unfavorable results
+ - Model line: "[n] of [N] participants completed both measures."
+
+//DELIVERABLE 23: DISCUSSION CHAPTER
+ - Purpose: Explain what the findings mean.
+ - Needed first: Final results and verified literature.
+ - Structure:
+   - Main answer
+   - Each finding interpreted
+   - Comparison with studies
+   - Theory link
+   - Alternative explanations
+   - Practical meaning
+   - Limitations
+   - Future research
+   - Closing point
+ - Quality tests:
+   - No new results
+   - Claims fit design
+   - Disagreement addressed
+   - Speculation labeled
+   - Limits linked to conclusions
+ - Avoid:
+   - Restating results only
+   - Inventing support
+   - Overgeneralizing
+ - Model line: "One possible explanation is [reason], which this design cannot test."
+
+//DELIVERABLE 24: FULL THESIS MANUSCRIPT
+ - Purpose: Present the whole study as one coherent document.
+ - Needed first: Completed chapters and the official template.
+ - Structure:
+   - Preliminaries
+   - Introduction
+   - Literature
+   - Methodology
+   - Results
+   - Discussion
+   - Conclusions
+   - References
+   - Appendices
+ - Quality tests:
+   - Alignment across chapters
+   - Tense updated
+   - Contents accurate
+   - Permissions included
+   - Quality checks run
+ - Avoid:
+   - Leftover proposal wording
+   - Inconsistent sample size
+   - Unsigned pages filled by the writer
+ - Model line: "As shown in Chapter [x], [finding]."
+
+//DELIVERABLE 25: CAPSTONE DOCUMENTATION
+ - Purpose: Record an applied project and its evaluation.
+ - Needed first: Requirements, design records and test evidence.
+ - Structure:
+   - Project context
+   - Objectives
+   - Related systems
+   - Requirements
+   - Design and architecture
+   - Development process
+   - Testing
+   - Deployment and user guide
+   - Conclusions
+ - Quality tests:
+   - Requirements traced to tests
+   - Diagrams match the build
+   - Results are real
+   - Limits stated
+   - Credits for reused code
+ - Avoid:
+   - Describing features never built
+   - Fabricated user ratings
+   - Omitting known defects
+ - Model line: "Requirement [id] was verified by test [id]: [result]."
+
+//DELIVERABLE 26: SYSTEM EVALUATION REPORT
+ - Purpose: Judge how well a system meets stated criteria.
+ - Needed first: Criteria, version tested, testers and method.
+ - Structure:
+   - Purpose and version
+   - Criteria and measures
+   - Test environment
+   - Participants or cases
+   - Procedure
+   - Results
+   - Defects and severity
+   - Limitations
+   - Recommendations
+ - Quality tests:
+   - Criteria set before testing
+   - Evidence per criterion
+   - Version recorded
+   - Failures reported
+   - Privacy respected
+ - Avoid:
+   - Calling satisfaction proof of effectiveness
+   - Untested standards claims
+   - Developer-only testing presented as users
+ - Model line: "Task success was [n] of [N] under [condition]."
+
+//DELIVERABLE 27: RESEARCH POSTER
+ - Purpose: Convey the study at a glance.
+ - Needed first: Final findings and the event's size rules.
+ - Structure:
+   - Title and authors
+   - Question
+   - Why it matters
+   - Method
+   - Key figure
+   - Main finding
+   - Takeaway
+   - Limitations
+   - References and contact
+ - Quality tests:
+   - Readable from a short distance
+   - One main message
+   - Little text
+   - Accurate graphics
+   - Logical reading path
+ - Avoid:
+   - Shrinking the thesis onto a page
+   - Tiny fonts
+   - Unpermitted logos or images
+ - Model line: "Main finding: [one sentence with number]."
+
+//DELIVERABLE 28: PRESENTATION SLIDES
+ - Purpose: Support a spoken account.
+ - Needed first: Audience, time limit and finished content.
+ - Structure:
+   - Title
+   - Background
+   - Problem
+   - Objectives
+   - Method
+   - Results
+   - Interpretation
+   - Conclusions
+   - Questions
+ - Quality tests:
+   - Fits the time
+   - One idea per slide
+   - Charts labeled
+   - Numbers match manuscript
+   - Backup slides for detail
+ - Avoid:
+   - Paragraphs on slides
+   - Reading word for word
+   - Decoration over evidence
+ - Model line: "Slide claim: [finding], shown by [figure]."
+
+//DELIVERABLE 29: DEFENSE SCRIPT AND QUESTION BANK
+ - Purpose: Prepare the person to explain and justify the work.
+ - Needed first: The actual manuscript and panel format.
+ - Structure:
+   - Opening
+   - Timed talking points
+   - Transitions
+   - Why this problem
+   - Why this design
+   - Sampling and instrument questions
+   - Results questions
+   - Limitation questions
+   - Closing
+ - Quality tests:
+   - Answers come from the real study
+   - Speakable language
+   - Hard questions included
+   - Weaknesses faced honestly
+   - Practiced aloud
+ - Avoid:
+   - Memorizing answers not understood
+   - Bluffing
+   - Claiming work not done
+ - Model line: "I do not know from this data; a study that [design] could answer it."
+
+//DELIVERABLE 30: JOURNAL MANUSCRIPT
+ - Purpose: Share findings through peer review.
+ - Needed first: A focused contribution and the journal's guidelines.
+ - Structure:
+   - Title
+   - Abstract
+   - Introduction
+   - Methods
+   - Results
+   - Discussion
+   - Declarations
+   - References
+   - Cover letter
+ - Quality tests:
+   - Fits journal scope
+   - Reporting guideline followed
+   - Authors qualify and agree
+   - Data statement accurate
+   - Submitted to one journal at a time
+ - Avoid:
+   - Predatory outlets
+   - Splitting one study needlessly
+   - Ghost or gift authorship
+ - Model line: "This study adds [contribution] to what is known about [topic]."
+
+//DELIVERABLE 31: CONFERENCE ABSTRACT
+ - Purpose: Summarize work for selection by organizers.
+ - Needed first: Call for papers, limit and real findings.
+ - Structure:
+   - Title
+   - Background
+   - Aim
+   - Method
+   - Sample
+   - Key results
+   - Conclusion
+   - Relevance
+   - Keywords
+ - Quality tests:
+   - Within the word limit
+   - Stands alone
+   - Status of work is honest
+   - Matches the theme
+   - No unexplained terms
+ - Avoid:
+   - "Results will be discussed" without any stated basis
+   - Promised findings
+   - Citation clutter
+ - Model line: "A [design] with [n] participants found [result]."
+
+//DELIVERABLE 32: EXECUTIVE SUMMARY
+ - Purpose: Give decision makers the essentials quickly.
+ - Needed first: The completed report.
+ - Structure:
+   - Purpose
+   - Context
+   - Main findings
+   - What they mean
+   - Recommendation
+   - Confidence
+   - Costs or risks
+   - Next steps
+   - Where to find detail
+ - Quality tests:
+   - Understandable alone
+   - Short
+   - Most important first
+   - Matches the report
+   - Uncertainty visible
+ - Avoid:
+   - Method detail overload
+   - New claims
+   - Hiding risks
+ - Model line: "We recommend [action] because [evidence], with [confidence] confidence."
+
+//DELIVERABLE 33: POLICY BRIEF
+ - Purpose: Inform a specific policy choice with evidence.
+ - Needed first: Audience, decision, evidence and context.
+ - Structure:
+   - Title
+   - Key message
+   - Problem
+   - Evidence
+   - Options
+   - Trade-offs
+   - Recommendation
+   - Implementation points
+   - Sources
+ - Quality tests:
+   - Aimed at a real decision maker
+   - Options compared fairly
+   - Evidence strength stated
+   - Feasible
+   - Facts separated from advice
+ - Avoid:
+   - One-sided evidence
+   - Jargon
+   - Treating one local study as national proof
+ - Model line: "Option A costs [amount] and addresses [part] of the problem."
+
+//DELIVERABLE 34: TECHNICAL REPORT
+ - Purpose: Document methods and results in reproducible detail.
+ - Needed first: Records, code, data description and tests.
+ - Structure:
+   - Summary
+   - Scope
+   - Requirements or questions
+   - Methods
+   - Configuration and versions
+   - Results
+   - Analysis
+   - Limitations
+   - Appendices
+ - Quality tests:
+   - Steps can be repeated
+   - Versions listed
+   - Errors reported
+   - Figures accurate
+   - Secrets removed
+ - Avoid:
+   - Publishing passwords or keys
+   - Vague settings
+   - Unexplained acronyms
+ - Model line: "Tests ran on version [x] with [configuration]."
+
+//DELIVERABLE 35: REPLICATION PACKAGE
+ - Purpose: Let others check and rerun the analysis.
+ - Needed first: Final data, code and permission to share.
+ - Structure:
+   - README
+   - Data or access instructions
+   - Codebook
+   - Scripts in run order
+   - Environment and versions
+   - Expected outputs
+   - License
+   - Ethics restrictions
+   - Contact
+ - Quality tests:
+   - Runs from a clean start
+   - Outputs match the paper
+   - Identifiers removed
+   - Licenses respected
+   - Restrictions explained
+ - Avoid:
+   - Sharing without consent
+   - Broken file paths
+   - Hand steps left undocumented
+ - Model line: "Run [script 1] then [script 2] to produce Table [x]."
+
+//DELIVERABLE 36: RESEARCH ARCHIVE
+ - Purpose: Keep the project retrievable for the required period.
+ - Needed first: Final files and retention rules.
+ - Structure:
+   - Folder map
+   - Final manuscript
+   - Protocol and approvals
+   - Instruments
+   - Data by access level
+   - Code
+   - Decision logs
+   - Retention and disposal dates
+   - Custodian
+ - Quality tests:
+   - Clear file names
+   - Backups tested
+   - Access controlled
+   - Identifiers stored apart
+   - Disposal follows the plan
+ - Avoid:
+   - Keeping data longer than permitted
+   - One copy on one device
+   - Mixing drafts with finals
+ - Model line: "Delete identifiers on [date] as stated in the consent form."
