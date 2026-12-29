@@ -4,7 +4,7 @@ import path from 'node:path'
 const catalog = {}
 
 for (const skill of ['ultra', 'max']) {
-  const dir = path.join('OMNI QUICK DOWNLOAD', `OMNI ${skill.toUpperCase()} MODELS DOWNLOAD`)
+  const dir = path.join('..', 'OMNI QUICK DOWNLOAD', `OMNI ${skill.toUpperCase()} MODELS DOWNLOAD`)
   const out = path.join('public', 'downloads', skill)
   fs.mkdirSync(out, { recursive: true })
   for (const f of fs.readdirSync(out)) if (/\.zip$/i.test(f)) fs.rmSync(path.join(out, f))
