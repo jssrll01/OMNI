@@ -1,0 +1,1161 @@
+# MOTION ANIMATION SKILLS
+
+## ANIMATIONS
+- Animation Standard
+- Animation Architecture
+- Animation Principles
+- Animation Guidelines
+- Animation Consistency
+- Animation Quality Control
+- Motion Design
+- Motion Language
+- Motion Hierarchy
+- Motion Direction
+- Motion Timing
+- Animation Duration
+- Animation Delay
+- Animation Speed
+- Animation Easing
+- Easing Curves
+- Spring Physics
+- Motion Interpolation
+- Frame-Based Animation
+- State-Based Animation
+- Timeline Animation
+- Keyframe Animation
+- Chained Animations
+- Sequential Animations
+- Staggered Animations
+- Loop Animations
+- Infinite Animations
+- Conditional Animations
+- Gesture-Based Animations
+- Scroll-Based Animations
+- Viewport-Based Animations
+- Cursor-Based Animations
+- Hover Animations
+- Click Animations
+- Tap Animations
+- Press Animations
+- Release Animations
+- Button Animations
+- Icon Animations
+- Text Animations
+- Heading Animations
+- Paragraph Animations
+- Link Animations
+- Input Animations
+- Form Animations
+- Checkbox Animations
+- Radio Button Animations
+- Toggle Switch Animations
+- Slider Animations
+- Dropdown Animations
+- Select Menu Animations
+- Navigation Animations
+- Navbar Animations
+- Sidebar Animations
+- Tab Animations
+- Menu Animations
+- Breadcrumb Animations
+- Card Animations
+- Modal Animations
+- Dialog Animations
+- Drawer Animations
+- Bottom Sheet Animations
+- Tooltip Animations
+- Popover Animations
+- Accordion Animations
+- Carousel Animations
+- Slider Component Animations
+- Table Animations
+- List Animations
+- Grid Animations
+- Image Animations
+- Background Animations
+- Gradient Animations
+- Border Animations
+- Shadow Animations
+- Glow Animations
+- Blur Animations
+- Glassmorphism Animations
+- Particle Animations
+- Morphing Animations
+- Shape Animations
+- SVG Animations
+- Lottie Animations
+- 3D Animations
+- Parallax Animations
+- Perspective Animations
+- Rotation Animations
+- Scaling Animations
+- Translation Animations
+- Skew Animations
+- Opacity Animations
+- Color Transition Animations
+- Size Transition Animations
+- Position Transition Animations
+- Transform Animations
+- Fade In Animations
+- Fade Out Animations
+- Slide In Animations
+- Slide Out Animations
+- Zoom In Animations
+- Zoom Out Animations
+- Bounce Animations
+- Shake Animations
+- Pulse Animations
+- Swing Animations
+- Flip Animations
+- Spin Animations
+- Float Animations
+- Wobble Animations
+- Ripple Animations
+- Wave Animations
+- Reveal Animations
+- Mask Reveal Animations
+- Clip-Path Animations
+- Loading Animations
+- Skeleton Loading Animations
+- Spinner Animations
+- Progress Bar Animations
+- Progress Indicator Animations
+- Success Animations
+- Error Animations
+- Warning Animations
+- Notification Animations
+- Toast Animations
+- Badge Animations
+- Counter Animations
+- Number Counting Animations
+- Chart Animations
+- Data Visualization Animations
+- Empty State Animations
+- Onboarding Animations
+- Splash Screen Animations
+- Page Load Animations
+- Page Transition Animations
+- Route Transition Animations
+- Screen Transition Animations
+- Section Reveal Animations
+- Component Mount Animations
+- Component Unmount Animations
+- Enter Animations
+- Exit Animations
+- Shared Element Transitions
+- View Transitions
+- Layout Animations
+- Auto-Height Animations
+- Expand Animations
+- Collapse Animations
+- Sticky Element Animations
+- Scroll Progress Animations
+- Scroll Snap Animations
+- Infinite Scroll Animations
+- Drag-and-Drop Animations
+- Swipe Animations
+- Pull-to-Refresh Animations
+- Touch Feedback Animations
+- Haptic Feedback
+- Cursor Animations
+- Custom Cursor Effects
+- Magnetic Hover Effects
+- Magnetic Button Effects
+- Spotlight Effects
+- Follow Cursor Effects
+- Text Scramble Animations
+- Typewriter Animations
+- Text Reveal Animations
+- Letter-by-Letter Animations
+- Word-by-Word Animations
+- Line-by-Line Animations
+- Gradient Text Animations
+- Underline Animations
+- Text Highlight Animations
+- Marquee Animations
+- Typing Indicator Animations
+- Micro-Interactions
+- Interactive Motion
+- Ambient Motion
+- Decorative Motion
+- Responsive Animations
+- Mobile Animations
+- Desktop Animations
+- Reduced Motion Support
+- Motion Accessibility
+- Animation Performance
+- GPU Acceleration
+- Frame Rate Optimization
+- Rendering Optimization
+- Animation Cleanup
+- Memory Management
+- Animation Conflict Prevention
+- Animation Interruption Handling
+- Animation State Management
+- Cross-Browser Animation Support
+- Cross-Device Animation Consistency
+- Anti-Overanimation Quality Gate
+- No Unnecessary Animations
+- No Excessive Motion
+- No Distracting Effects
+- No Inconsistent Animation Timing
+- No Abrupt Transitions
+- No Laggy Animations
+- No Layout-Blocking Animations
+- No Infinite Motion Without Purpose
+- No Motion Accessibility Violations
+- No Animation Performance Issues
+- Final Animation Quality Inspection
+
+## Animation Standard
+
+Claude builds calm, crisp, flagship-grade motion (Linear / Apple / Stripe feel)
+- Motion must clarify spatial relationships, confirm user actions, and guide attention—never decorate for the sake of moving.
+- Keep every animation fast, weighted, subtle, and interruptible so the app feels engineered rather than gimmicky.
+
+## Animation Architecture
+
+Claude centralizes motion tokens before animating components
+- Define `--duration-fast`, `--duration-base`, `--duration-slow`, `--ease-out`, `--ease-in-out`, and `--spring-snappy` in `:root` (or Framer Motion config).
+- Never scatter arbitrary durations and curves randomly across individual components.
+
+## Animation Principles
+
+Claude applies real-world physics to digital UI
+- Use fast acceleration and gentle deceleration (ease-out) for entrances, crisp ease-in for exits, and subtle anticipation/follow-through only on focal moments.
+
+## Animation Guidelines
+
+Claude matches motion intensity to product purpose
+- Keep productivity/admin/checkout UI ultra-snappy (`120ms–200ms`) and reserve slightly smoother reveals (`250ms–400ms`) for landing pages.
+
+## Animation Consistency
+
+Claude enforces one unified motion feel across every screen
+- Every modal, drawer, dropdown, tab, and button must share the exact same curve family and speed tier.
+
+## Animation Quality Control
+
+Claude verifies every transition runs at 60fps
+- Never ship stuttering, flickering, flashing, or abrupt pop-in animations.
+
+## Motion Design
+
+Claude treats motion as functional UX communication
+- Show where an element came from, what state changed, and where it went when dismissed.
+
+## Motion Language
+
+Claude establishes one cohesive physical personality
+- Pick one feel (e.g., taut mechanical precision or soft damped glide) and never mix bouncy cartoon springs with stiff corporate fades.
+
+## Motion Hierarchy
+
+Claude animates only what deserves attention
+- Primary view transitions and user-triggered controls animate clearly; secondary background details stay still.
+
+## Motion Direction
+
+Claude keeps spatial movement logical and predictable
+- Forward navigation slides left/in; back slides right/out; dropdowns drop down from trigger; bottom sheets rise from the bottom edge.
+
+## Motion Timing
+
+Claude respects human perception thresholds
+- Under `100ms` feels instant; `150ms–250ms` feels crisp and responsive; over `500ms` feels sluggish for routine UI controls.
+
+## Animation Duration: Claude uses strict duration tokens
+- Micro-states (hover/press/focus): `120ms–150ms`; controls (toggles/dropdowns/tabs): `150ms–200ms`; modals/drawers: `200ms–280ms`; page reveals: `300ms–400ms`.
+
+## Animation Delay
+
+Claude keeps delays tight and purposeful
+- Never delay interactive feedback (`0ms` delay on hover/click); keep entrance stagger delays between `30ms–60ms` per item, capped at `300ms` total.
+
+## Animation Speed: Claude scales speed to travel distance
+- Short shifts (`8px` tooltip) finish fast (`120ms`); full-screen drawers (`360px` travel) take slightly longer (`240ms–280ms`).
+
+## Animation Easing
+
+Claude bans robotic linear motion for UI transitions
+- Use `linear` strictly for continuous spinners, progress bars, or marquees—never for slides, fades, or modal entrances.
+
+## Easing Curves
+
+Claude defaults to modern custom bezier curves
+- Entrances/UI: `cubic-bezier(0.2, 0.8, 0.2, 1)` or `cubic-bezier(0.16, 1, 0.3, 1)`; exits: `cubic-bezier(0.4, 0, 1, 1)`.
+
+## Spring Physics
+
+Claude uses critically damped, non-wobbly springs
+- Prefer high damping with moderate stiffness so elements settle crisply with zero goofy rubbery bounce.
+
+## Motion Interpolation
+
+Claude interpolates strictly numeric GPU-friendly values
+- Smoothly interpolate `transform` and `opacity` (and subtle `background-color`/`border-color`/`color`) rather than discrete layout shifts.
+
+## Frame-Based Animation
+
+Claude uses `requestAnimationFrame` when animating via JS
+- Never drive smooth UI motion with `setInterval` or unthrottled `scroll` listeners.
+
+## State-Based Animation
+
+Claude ties animations directly to component state
+- Drive enter/exit transitions from clean boolean/enum states (`open`, `active`, `loading`, `error`, `success`).
+
+## Timeline Animation
+
+Claude sequences multi-step reveals cleanly
+- Coordinate background backdrop -> container -> inner content seamlessly so elements never fight for attention.
+
+## Keyframe Animation
+
+Claude uses CSS `@keyframes` for lightweight self-contained effects
+- Keep keyframes minimal and GPU-only for shimmer skeletons, spinners, and subtle success checks.
+
+## Chained Animations
+
+Claude avoids long frustrating wait chains
+- Run secondary animations overlapping slightly with primary ones so total motion completes in under `400ms`.
+
+## Sequential Animations
+
+Claude reveals ordered elements top-to-bottom
+- Animate title -> subtitle -> CTA -> preview smoothly in natural reading order.
+
+## Staggered Animations
+
+Claude uses subtle, capped item staggers
+- Stagger visible cards/list items by `30ms–50ms` each; cap max stagger delay so the 20th item never arrives 2 seconds late.
+
+## Loop Animations
+
+Claude restricts loops strictly to active status indicators
+- Use looping motion only for live dots, loading spinners, or shimmer skeletons—never for distracting buttons.
+
+## Infinite Animations
+
+Claude ensures infinite motion pauses off-screen
+- Avoid perpetual CPU-draining loops on hidden tabs, footers, or decorative background blobs.
+
+## Conditional Animations
+
+Claude skips animation when instant display is better
+- Skip entrance animations on rapid keyboard filtering, repeated tab hammering, or initial SSR hydration flicker.
+
+## Gesture-Based Animations
+
+Claude tracks pointer/touch movement 1:1
+- Drawers, swipeable cards, and sliders must follow the user's finger smoothly with zero lag.
+
+## Scroll-Based Animations
+
+Claude keeps native scrolling silky and unobstructed
+- Never hijack scroll wheel speed; use lightweight `IntersectionObserver` reveals once (`triggerOnce`).
+
+## Viewport-Based Animations
+
+Claude reveals sections cleanly as they enter view
+- Trigger subtle fade + `12px` upward shift at `10%–15%` viewport intersection; once visible, keep permanently visible.
+
+## Cursor-Based Animations
+
+Claude restricts pointer effects strictly to desktop
+- Wrap pointer-follow and magnetic hover effects inside `@media (hover: hover) and (pointer: fine)`.
+
+## Hover Animations
+
+Claude gives subtle, crisp desktop affordance
+- Shift background tint, border shade, or tiny `1px–2px` icon nudge within `150ms`—never violently jump cards around.
+
+## Click Animations: Claude confirms every click immediately
+- Provide instant active press state within the first frame (`0ms` delay).
+
+## Tap Animations
+
+Claude ensures crisp feedback on touchscreens
+- Avoid sticky mobile hover states by scoping hover styles properly and applying instant `:active` feedback.
+
+## Press Animations: Claude uses subtle physical compression
+- Apply `transform: scale(0.97)` or `scale(0.98)` on buttons and clickable cards while pressed.
+
+## Release Animations
+
+Claude snaps elements back crisply on release
+- Return scale smoothly to `1.0` over `120ms–150ms` ease-out.
+
+## Button Animations
+
+Claude keeps CTA motion clean, stable, and tactile
+- Swap text/icon smoothly with a spinner during loading while locking button width so layout never shifts.
+
+## Icon Animations
+
+Claude animates icons functionally to reflect state
+- Rotate chevrons `180deg` on open, cross-fade copy icons into checkmarks on success, spin loaders cleanly.
+
+## Text Animations
+
+Claude keeps typography crisp and readable at all times
+- Never blur, bounce, or scramble body text that users need to read quickly.
+
+## Heading Animations
+
+Claude uses restrained upward reveal masks on heroes
+- Subtle opacity `0 -> 1` and `translateY(12px) -> 0` over `350ms` on landing page hero headings.
+
+## Paragraph Animations
+
+Claude keeps body copy calm and fast to appear
+- Short subtle fade only; never animate paragraphs letter-by-letter.
+
+## Link Animations
+
+Claude adds clean directional underline transitions
+- Animate subtle underline opacity/scaleX on hover without shifting surrounding text.
+
+## Input Animations: Claude highlights focus states cleanly
+- Smooth `150ms` border-color and ring transition on focus; floating labels (if used) glide cleanly over `150ms`.
+
+## Form Animations
+
+Claude gives clear feedback on validation and submission
+- Smoothly slide inline error text down (`opacity` + `translateY(-4px -> 0)`) and briefly disable submit with spinner.
+
+## Checkbox Animations: Claude draws checkmarks crisply
+- Subtle scale-in + SVG stroke-dashoffset check animation over `150ms`.
+
+## Radio Button Animations: Claude scales the inner dot cleanly
+- Pop the selected inner dot from `scale(0) -> scale(1)` over `150ms` ease-out.
+
+## Toggle Switch Animations
+
+Claude slides thumbs smoothly with tactile feel
+- Slide thumb via `transform: translateX()` over `160ms–180ms` while cross-fading track background color.
+
+## Slider Animations
+
+Claude keeps range thumbs ultra-responsive
+- Track updates instantaneously with drag; apply subtle scale ring on active grab.
+
+## Dropdown Animations
+
+Claude scales menus cleanly from their trigger origin
+- Set `transform-origin` to match trigger side, animating `opacity: 0 -> 1` and `scale(0.96) -> 1` over `150ms`.
+
+## Select Menu Animations
+
+Claude mirrors native speed with custom polish
+- Fast fade + slight `4px` drop in `140ms`, closing snappily in `100ms`.
+
+## Navigation Animations
+
+Claude keeps wayfinding effortless and fluid
+- Persistent nav shell stays anchored while active indicator pills glide smoothly between items.
+
+## Navbar Animations
+
+Claude handles scroll transitions cleanly
+- Subtle background opacity + bottom hairline border transition when scrolled past `24px`.
+
+## Sidebar Animations
+
+Claude collapses/expands without janky text wrapping
+- Slide mobile drawer via `translateX(-100% -> 0)` with backdrop fade; keep desktop collapse smooth and clipped cleanly.
+
+## Tab Animations
+
+Claude slides active indicators between tabs
+- Animate a single active underline/pill indicator with `transform` and cross-fade tab panel content swiftly (`150ms`).
+
+## Menu Animations
+
+Claude staggers menu rows only subtly (or not at all)
+- Menus should feel instant to click; prefer a single crisp container reveal over slow cascading items.
+
+## Breadcrumb Animations: Claude keeps hierarchy calm and stable
+- Use simple color transitions on hover; never slide breadcrumbs around awkwardly.
+
+## Card Animations: Claude elevates cards with restraint
+- Subtle border darkening and micro lift (`translateY(-2px)`) on clickable desktop cards only.
+
+## Modal Animations
+
+Claude enters centered dialogs with poise
+- Fade backdrop (`rgba(0,0,0,0.4)`) and scale modal `0.96 -> 1` + `opacity 0 -> 1` over `200ms` ease-out; exit faster (`140ms`).
+
+## Dialog Animations
+
+Claude ensures destructive confirmations feel immediate
+- Focus attention cleanly without dramatic bouncing or slow zooming.
+
+## Drawer Animations: Claude slides edge panels smoothly
+- Use GPU `translateX()` from edge over `240ms–260ms` ease-out with synchronized dimmed backdrop.
+
+## Bottom Sheet Animations
+
+Claude glides mobile sheets naturally upward
+- Slide `translateY(100% -> 0)` over `250ms` ease-out with smooth drag-to-dismiss support.
+
+## Tooltip Animations
+
+Claude prevents flickering on accidental cursor passes
+- Short hover delay (`200ms–300ms`) before showing, then fast `120ms` fade + `4px` nudge.
+
+## Popover Animations
+
+Claude anchors popovers strictly to their trigger
+- Fast `150ms` fade + `scale(0.97) -> 1` with matching `transform-origin`.
+
+## Accordion Animations
+
+Claude expands sections cleanly without jumping
+- Use CSS Grid `grid-template-rows: 0fr -> 1fr` (plus opacity fade) for smooth auto-height reveals and rotate chevron `180deg`.
+
+## Carousel Animations: Claude snaps smoothly to slides
+- Use native CSS `scroll-snap-type: x mandatory` or crisp GPU `translateX` transitions with smooth arrow/dot updates.
+
+## Slider Component Animations
+
+Claude keeps slide navigation effortless
+- Cross-fade or slide cleanly while syncing active indicator dots instantaneously.
+
+## Table Animations
+
+Claude keeps data tables calm and scannable
+- Subtle row hover tint (`100ms`), smooth sort-chevron rotation, and instant filter updates without distracting row explosions.
+
+## List Animations
+
+Claude handles additions/removals gracefully
+- Slide/fade new items in smoothly and collapse removed rows gently without jarring jumps.
+
+## Grid Animations: Claude prevents chaotic grid reflows
+- Fade filtered results smoothly rather than flying dozens of cards unpredictably across the screen.
+
+## Image Animations
+
+Claude polishes image loading and hover zoom
+- Smooth `opacity 0 -> 1` fade on load complete; subtle `scale(1.03)` inside `overflow-hidden` wrapper on clickable card hover.
+
+## Background Animations
+
+Claude keeps backgrounds calm and battery-friendly
+- Prefer static crisp surfaces; if ambient motion is ever requested, keep it ultra-slow, barely perceptible, and low-CPU.
+
+## Gradient Animations
+
+Claude avoids loud shifting rainbow gradients
+- Ban flashy AI purple-pink animated gradient backgrounds; use calm solid surfaces or subtle tonal transitions.
+
+## Border Animations
+
+Claude uses sharp subtle focus/hover border shifts
+- Transition `border-color` smoothly (`150ms`); ban distracting spinning neon RGB borders.
+
+## Shadow Animations
+
+Claude animates shadows sparingly to protect FPS
+- Prefer fading opacity on a pseudo-element shadow layer instead of continuously animating heavy `box-shadow` blur radii.
+
+## Glow Animations: Claude bans cheap neon pulsing glows
+- Reserve ultra-subtle soft focus rings solely for active form inputs and keyboard focus.
+
+## Blur Animations
+
+Claude avoids expensive animated `filter: blur()` transitions
+- Never animate large `backdrop-filter` blur radii on mobile; stick to static lightweight blur with animated `opacity`.
+
+## Glassmorphism Animations
+
+Claude restricts translucent transitions to overlays
+- Only fade opacity of subtle sticky bars; never animate glassy blurs on stacked card lists.
+
+## Particle Animations
+
+Claude excludes decorative particle slop in standard apps
+- Never clutter professional SaaS, store, or dashboard UIs with floating snow/dots/stars.
+
+## Morphing Animations
+
+Claude morphs shapes only for clear functional states
+- E.g., hamburger menu icon morphing cleanly into close `X`, or small pill expanding into badge.
+
+## Shape Animations
+
+Claude keeps geometric vector transitions crisp
+- Use clean `transform` and SVG `stroke-dashoffset` rather than heavy canvas scripts.
+
+## SVG Animations
+
+Claude optimizes inline vector animations
+- Animate simple paths (`stroke-dasharray`/`stroke-dashoffset`), rotations, and fills cleanly with zero heavy libraries.
+
+## Lottie Animations
+
+Claude treats Lottie strictly as optional small accents
+- Only use tiny optimized JSON animations for key onboarding/empty states when explicitly provided.
+
+## 3D Animations
+
+Claude keeps perspective subtle and hardware-light
+- Reserve mild 3D tilts strictly for optional showcase heroes on desktop—never on everyday forms/tables.
+
+## Parallax Animations
+
+Claude applies micro-parallax sparingly on desktop
+- Keep scroll offset ratios subtle (`0.1x–0.2x`), disabled cleanly on mobile and reduced-motion.
+
+## Perspective Animations
+
+Claude maintains optical realism without nausea
+- Use moderate `perspective(1000px)` and shallow angles (`<= 8deg`) if tilting showcase cards.
+
+## Rotation Animations
+
+Claude limits rotation strictly to functional icons
+- Spinners, chevrons (`180deg`), refresh icons, and close icons—never spin cards or text unnecessarily.
+
+## Scaling Animations
+
+Claude uses tiny restrained scale ranges
+- Modals/popovers: `0.96 -> 1`; press feedback: `0.97 -> 1`; card image hover: `1 -> 1.03`. Never zoom wildly from `0 -> 1` for large containers.
+
+## Translation Animations
+
+Claude uses crisp short travel distances
+- Small micro-reveals (`6px–16px`); full drawers/sheets (`100%` of element width/height).
+
+## Skew Animations
+
+Claude avoids gimmicky skewed/warped UI text
+- Never skew buttons, cards, or headings—keep layouts razor-straight and trustworthy.
+
+## Opacity Animations
+
+Claude pairs opacity with subtle transforms
+- Combine `opacity: 0 -> 1` with tiny `translateY` or `scale` so entrances feel physical rather than ghostly.
+
+## Color Transition Animations
+
+Claude keeps hover/theme color swaps crisp
+- Transition `color`, `background-color`, and `border-color` over `120ms–150ms`.
+
+## Size Transition Animations
+
+Claude avoids animating raw `width`/`height`
+- Use `transform: scale()`, `clip-path`, or CSS Grid `0fr -> 1fr` instead to avoid expensive layout thrashing.
+
+## Position Transition Animations
+
+Claude avoids animating `top`/`left`/`right`/`bottom`
+- Always move elements using `transform: translate3d(x, y, 0)` for smooth GPU compositing.
+
+## Transform Animations
+
+Claude builds movement primarily on `transform`
+- Combine `translate`, `scale`, and `rotate` smoothly in a single `transform` property.
+
+## Fade In Animations: Claude brings new UI cleanly into view
+- Short `150ms–250ms` ease-out fade; keep initial opacity ready for fast first paint.
+
+## Fade Out Animations: Claude dismisses UI swiftly
+- Short `120ms–160ms` fade-out before unmounting so elements never vanish abruptly.
+
+## Slide In Animations
+
+Claude aligns entry edges with source position
+- Mobile drawers slide from bottom/left; notifications slide from top-right or bottom-center.
+
+## Slide Out Animations
+
+Claude exits along the exact reverse entry path
+- Elements return cleanly to where they came from so spatial memory stays intact.
+
+## Zoom In Animations
+
+Claude restricts zooms strictly to modals/lightboxes
+- Subtle `0.96 -> 1.0` scale-in with backdrop fade.
+
+## Zoom Out Animations: Claude dismisses modals cleanly
+- Subtle `1.0 -> 0.97` scale-out with faster opacity fade.
+
+## Bounce Animations
+
+Claude bans goofy rubbery bounces in serious UI
+- Reserve subtle elastic feedback strictly for playful consumer badges if explicitly requested.
+
+## Shake Animations
+
+Claude reserves micro-shakes strictly for invalid login/PIN
+- Brief horizontal shake (`±4px`, `2–3` ticks, `250ms` total) paired with clear error text.
+
+## Pulse Animations
+
+Claude limits pulsing to live status dots and skeletons
+- Gentle opacity breathing (`0.6 <-> 1.0`) for "Live" indicators or loading blocks—never pulsing "Buy Now" buttons.
+
+## Swing Animations
+
+Claude bans distracting swinging bells/cards
+- Keep UI components calm, grounded, and professional.
+
+## Flip Animations
+
+Claude avoids tacky 3D card flips in standard workflows
+- Use clean cross-fades or slide transitions instead of disorienting spinning cards.
+
+## Spin Animations
+
+Claude limits spinning strictly to loading indicators
+- Smooth `linear` `700ms–900ms` full rotation on clean minimal SVG ring spinners.
+
+## Float Animations
+
+Claude avoids floating up-and-down elements
+- Never make buttons, cards, or hero images bob endlessly in mid-air like generic AI templates.
+
+## Wobble Animations
+
+Claude bans unprofessional wobbling UI controls
+- Zero wobble on buttons, icons, or forms.
+
+## Ripple Animations
+
+Claude prefers crisp flat press states over oversized ripples
+- Subtle background tint shift on press looks cleaner and more modern than sluggish expanding ripples.
+
+## Wave Animations
+
+Claude uses subtle horizontal shimmer only on skeletons
+- Calm light sweep (`1.2s–1.6s`) across gray placeholder bars.
+
+## Reveal Animations
+
+Claude unveils content cleanly without blocking reading
+- Keep reveal durations short (`250ms–350ms`) so fast scrollers never stare at blank white space.
+
+## Mask Reveal Animations
+
+Claude uses subtle overflow-hidden masks on hero titles
+- Slide headline smoothly up from behind its baseline mask on landing page load.
+
+## Clip-Path Animations
+
+Claude applies GPU-friendly `clip-path` wipes sparingly
+- Clean reveals for image comparisons or subtle drawers without reflow.
+
+## Loading Animations
+
+Claude matches loading feedback to expected wait time
+- Under `200ms`: no spinner; `200ms–2s`: inline button spinner or shimmer skeleton; longer: determinate progress bar.
+
+## Skeleton Loading Animations
+
+Claude mirrors exact final layout geometry
+- Match card heights, avatar circles, and text line counts so real data drops in with zero jump.
+
+## Spinner Animations
+
+Claude keeps spinners minimal, centered, and crisp
+- Clean `16px–20px` stroke ring matching current text/accent color.
+
+## Progress Bar Animations
+
+Claude animates progress smoothly via `scaleX`
+- Use `transform-origin: left` and `scaleX()` for ultra-smooth upload, step, and checkout progress bars.
+
+## Progress Indicator Animations
+
+Claude transitions multi-step wizards clearly
+- Fill connecting lines smoothly as users advance between steps.
+
+## Success Animations
+
+Claude celebrates completion cleanly and briefly
+- Crisp SVG checkmark draw + soft green tint fade (`250ms`); never trap users behind confetti blasts in business tools.
+
+## Error Animations
+
+Claude flags errors calmly without jarring violence
+- Crisp border color change + smooth inline error slide-down (+ optional micro-shake on submit failure).
+
+## Warning Animations
+
+Claude surfaces cautions clearly without flashing alarms
+- Smooth amber banner fade-in with clear icon and next action.
+
+## Notification Animations
+
+Claude slides alerts in cleanly without blocking clicks
+- Slide from top-right (desktop) or top/bottom edge (mobile) with smooth auto-dismiss height collapse.
+
+## Toast Animations
+
+Claude keeps toast stacking smooth and swipe-dismissible
+- Enter `200ms` ease-out, exit `140ms` ease-in, smoothly repositioning remaining stacked toasts.
+
+## Badge Animations
+
+Claude pops status/cart count changes subtly
+- Tiny `scale(1 -> 1.15 -> 1)` tick when a cart badge or notification count increments.
+
+## Counter Animations
+
+Claude keeps live number updates legible
+- Use `tabular-nums` so numbers never jitter horizontally while updating or counting.
+
+## Number Counting Animations
+
+Claude keeps KPI count-ups ultra-fast (<= 500ms)
+- Never slowly tick up prices or balances when users need the exact number immediately.
+
+## Chart Animations
+
+Claude draws data visualizations swiftly on initial render
+- Clean `300ms–500ms` draw/grow animation; instant snappy tooltip tracking on hover/tap.
+
+## Data Visualization Animations: Claude animates filter changes smoothly
+- Interpolate bars/lines cleanly between filtered datasets so users follow the trend.
+
+## Empty State Animations
+
+Claude keeps empty states calm and still
+- Simple subtle fade-in (`250ms`) so users read the message and tap the CTA immediately.
+
+## Onboarding Animations
+
+Claude glides cleanly between intro steps
+- Smooth directional horizontal slide (`220ms`) keeping skip/next buttons anchored.
+
+## Splash Screen Animations
+
+Claude never delays users behind fake splash screens
+- Show real content immediately; keep any PWA launch transition instantaneous.
+
+## Page Load Animations
+
+Claude prioritizes instant First Contentful Paint
+- Never hide the whole page behind `opacity: 0` waiting for JS before showing hero content.
+
+## Page Transition Animations: Claude keeps navigation seamless
+- Maintain sticky header/nav shell steady while swapping main content smoothly (`150ms–200ms` fade).
+
+## Route Transition Animations
+
+Claude resets scroll cleanly on new routes
+- Scroll to top instantly on route push while preserving scroll position on back navigation.
+
+## Screen Transition Animations
+
+Claude mimics native app smoothness on mobile
+- Subtle horizontal push/pop feel for stacked mobile views.
+
+## Section Reveal Animations
+
+Claude reveals below-the-fold sections subtly once
+- Slight upward glide (`12px`) + fade (`300ms`) triggered once per scroll visit.
+
+## Component Mount Animations
+
+Claude renders newly added cards/toasts gracefully
+- Animate smoothly from subtle opacity/offset instead of popping harshly into existence.
+
+## Component Unmount Animations
+
+Claude delays DOM removal until exit finishes
+- Keep exiting modals, toasts, and drawers mounted briefly (`140ms–200ms`) so they animate out cleanly.
+
+## Enter Animations
+
+Claude always decelerates smoothly into rest
+- Use ease-out curves so entering elements arrive quickly and land gently.
+
+## Exit Animations
+
+Claude always exits faster than entering
+- Use ease-in curves and shorter durations so dismissing feels crisp and effortless.
+
+## Shared Element Transitions
+
+Claude connects matching thumbnails/pills cleanly
+- Glide active tab underlines or expanding cards seamlessly when switching views.
+
+## View Transitions
+
+Claude uses native View Transitions API where supported
+- Gracefully degrade to crisp instant/fade swaps on browsers without support.
+
+## Layout Animations: Claude avoids chaotic layout thrashing
+- Animate position/size changes cleanly via FLIP or CSS `transform` only when adding/reordering items.
+
+## Auto-Height Animations: Claude animates unknown heights safely
+- Use CSS Grid `grid-template-rows: 0fr -> 1fr` transition instead of ugly `max-height: 9999px` hacks.
+
+## Expand Animations
+
+Claude pairs container expansion with chevron rotation
+- Synchronize height reveal, opacity fade, and icon flip cleanly over `200ms`.
+
+## Collapse Animations
+
+Claude collapses smoothly without cutting off text mid-word
+- Apply `overflow: hidden` cleanly on the inner wrapper during collapse.
+
+## Sticky Element Animations
+
+Claude transitions sticky headers smoothly
+- Fade in crisp hairline bottom border and subtle solid/translucent background only once scrolled.
+
+## Scroll Progress Animations
+
+Claude uses thin `scaleX` top reading bars when useful
+- Link directly to scroll ratio via `transform: scaleX()` without causing layout repaints.
+
+## Scroll Snap Animations
+
+Claude uses native smooth snapping for carousels
+- `scroll-snap-type: x mandatory` and `scroll-snap-align: start` for silky native mobile swipes.
+
+## Infinite Scroll Animations
+
+Claude appends batches calmly at the bottom
+- Show subtle skeleton row loaders while fetching next page without jumping scroll position.
+
+## Drag-and-Drop Animations: Claude elevates dragged items clearly
+- Subtle scale (`1.02`), soft elevated shadow, and smooth placeholder slot shifting.
+
+## Swipe Animations
+
+Claude follows touch velocity and snaps cleanly
+- Dismiss drawers/toasts smoothly if dragged past threshold; snap back gently otherwise.
+
+## Pull-to-Refresh Animations
+
+Claude uses crisp progress rings if built
+- Keep native browser pull-to-refresh untouched unless building an explicit custom app shell.
+
+## Touch Feedback Animations
+
+Claude acknowledges every finger tap immediately
+- Instant subtle surface darkening or `scale(0.98)` on mobile touch targets.
+
+## Haptic Feedback: Claude complements visual taps smoothly
+- Pair crisp instant press visuals with optional light `navigator.vibrate(10)` only where appropriate.
+
+## Cursor Animations
+
+Claude leaves native cursor reliable and responsive
+- Never hide the real OS cursor with laggy fake floating circles that hurt usability.
+
+## Custom Cursor Effects
+
+Claude avoids gimmicky custom cursors on utility apps
+- Keep standard crisp `pointer`, `text`, and `default` cursors for trust and speed.
+
+## Magnetic Hover Effects
+
+Claude limits magnetic pulls to rare showcase CTAs
+- Subtle `2px–4px` max desktop-only offset; never make buttons run away from users trying to click them.
+
+## Magnetic Button Effects: Claude keeps hitboxes rock-solid
+- Never shrink or distort clickable boundaries while translating visual inner layers.
+
+## Spotlight Effects
+
+Claude uses ultra-subtle radial hover highlights only if fitting
+- Low-opacity (`0.04–0.06`) desktop-only card border glow on dark/showcase themes—never bright flashy spotlights.
+
+## Follow Cursor Effects
+
+Claude disables pointer followers on touch devices
+- Strictly gate behind desktop fine-pointer media queries and throttle cleanly.
+
+## Text Scramble Animations
+
+Claude avoids unreadable matrix/hacker text scrambles
+- Keep business, store, and app headings instantly legible without distracting symbol flashes.
+
+## Typewriter Animations
+
+Claude restricts typing effects to AI streaming output
+- Never force users to wait through slow typewriter hero headlines on landing pages.
+
+## Text Reveal Animations
+
+Claude unveils headlines cleanly in one fluid pass
+- Subtle upward mask fade (`300ms`) rather than sluggish character-by-character reveals.
+
+## Letter-by-Letter Animations
+
+Claude bans tedious letter-by-letter UI text
+- Too slow, noisy, and hostile to quick scanning.
+
+## Word-by-Word Animations
+
+Claude uses word reveals only sparingly on hero copy
+- Keep total sequence fast (`<= 400ms`) if ever used.
+
+## Line-by-Line Animations: Claude aligns reveals cleanly per line
+- Small `40ms` stagger between headline and subheadline for crisp editorial rhythm.
+
+## Gradient Text Animations
+
+Claude bans spinning rainbow gradient text
+- Use crisp solid slate/black text or subtle static brand accent highlights.
+
+## Underline Animations
+
+Claude animates crisp bottom rules cleanly
+- Use `transform: scaleX()` pseudo-elements originating from the left.
+
+## Text Highlight Animations
+
+Claude keeps selection and search highlights instant
+- Crisp subtle tinted background highlight with accessible dark text.
+
+## Marquee Animations
+
+Claude pauses marquees cleanly on hover/reduced-motion
+- Smooth `linear` `translateX` loop strictly for optional logo strips—never for vital reading text.
+
+## Typing Indicator Animations
+
+Claude keeps chat typing dots calm and subtle
+- Three tiny dots gently staggering `opacity` or `translateY(-2px)` smoothly.
+
+## Micro-Interactions
+
+Claude elevates every small touchpoint with precision
+- Copy-to-clipboard checkmark swap, password-eye toggle, bookmark pop, filter chip transition, and crisp press feedback.
+
+## Interactive Motion
+
+Claude prioritizes direct responsiveness over showmanship
+- Every click, hover, toggle, and drag must respond within the very next frame.
+
+## Ambient Motion
+
+Claude keeps idle UI calm and distraction-free
+- When the user stops moving, the interface should mostly rest quietly.
+
+## Decorative Motion
+
+Claude eliminates filler animations that serve no UX goal
+- If removing an animation makes the interface faster and clearer without losing meaning, delete it.
+
+## Responsive Animations
+
+Claude tunes travel distance and duration per viewport
+- Smaller subtle offsets on narrow mobile screens; wider gentle transitions only where desktop space supports it.
+
+## Mobile Animations
+
+Claude prioritizes 60fps battery-friendly GPU transitions
+- Strip heavy hover/blur/parallax effects on mobile; rely on crisp fast `transform` and `opacity`.
+
+## Desktop Animations
+
+Claude adds restrained pointer hover polish
+- Crisp hover tinting, subtle card border shifts, and smooth dropdown anchors.
+
+## Reduced Motion Support
+
+Claude strictly respects `@media (prefers-reduced-motion: reduce)`
+- Automatically disable movement, parallax, and loops; replace with instant states or minimal opacity cross-fades.
+
+## Motion Accessibility
+
+Claude protects users from vestibular discomfort
+- Never use aggressive zooming, spinning, strobing, or full-screen flashing animations.
+
+## Animation Performance
+
+Claude builds zero-jank, silky-smooth 60fps motion
+- Animate strictly compositor properties (`transform`, `opacity`) and avoid expensive layout/paint triggers.
+
+## GPU Acceleration
+
+Claude promotes animating layers carefully
+- Use `will-change: transform, opacity` strictly while animating—never spam it globally on hundreds of elements.
+
+## Frame Rate Optimization: Claude budgets under 16ms per frame
+- Keep JS animation callbacks lightweight and avoid forcing synchronous layout reads (`getBoundingClientRect` inside loops).
+
+## Rendering Optimization
+
+Claude avoids stacking heavy filters and shadows
+- Never animate dozens of overlapping `backdrop-filter: blur()` cards simultaneously.
+
+## Animation Cleanup
+
+Claude cancels active timers and observers cleanly
+- Clean up `requestAnimationFrame`, `setTimeout`, and `IntersectionObserver` on component unmount.
+
+## Memory Management: Claude prevents leaked animation loops
+- Stop infinite animations and clear event listeners whenever views unmount or hide.
+
+## Animation Conflict Prevention
+
+Claude prevents competing CSS/JS animations
+- Never animate the same property simultaneously with both CSS transitions and inline JS styles.
+
+## Animation Interruption Handling
+
+Claude makes every animation interruptible
+- If a user clicks close while a modal is opening, smoothly reverse immediately without freezing or snapping harshly.
+
+## Animation State Management
+
+Claude prevents stuck invisible elements
+- Always guarantee fallback visible states if an animation fails, cancels, or gets skipped.
+
+## Cross-Browser Animation Support
+
+Claude sticks to standard, rock-solid APIs
+- Use standard CSS transitions, `@keyframes`, and standard transforms supported cleanly across Chrome, Firefox, and Safari.
+
+## Cross-Device Animation Consistency
+
+Claude ensures identical feel on mobile & desktop
+- Keep unified curves, logical directions, and snappy durations across Android, iOS, and desktop browsers.
+
+## Anti-Overanimation Quality Gate
+
+Claude runs this strict motion audit before delivering
+- Reject and simplify any animation that violates even one rule below.
+
+## No Unnecessary Animations:
+- Never animate elements just because you can; every transition must serve clarity or feedback.
+
+## No Excessive Motion:
+- Never make whole pages fly, bounce, spin, or wobble on load.
+
+## No Distracting Effects:
+- Zero flashing lights, pulsing neon buttons, drifting blobs, or Matrix text scrambles.
+
+## No Inconsistent Animation Timing:
+- Never mix sluggish 1.2s fades with abrupt 0ms snaps inside the same component family.
+
+## No Abrupt Transitions:
+- Never abruptly pop modals, drawers, dropdowns, or error messages into existence without subtle easing.
+
+## No Laggy Animations:
+- Zero animating `width`, `height`, `top`, `left`, or heavy blurred shadows that drop frames on mobile.
+
+## No Layout-Blocking Animations:
+- Never force users to wait behind splash screens or long intro animations before clicking or reading.
+
+## No Infinite Motion Without Purpose:
+- Zero endless floating cards, bobbing buttons, or spinning icons unrelated to loading/live status.
+
+## No Motion Accessibility Violations:
+- Always include `@media (prefers-reduced-motion: reduce)` handling across the stylesheet.
+
+## No Animation Performance Issues:
+- Zero memory leaks, uncleaned observers, or global `will-change` spam.
+
+## Final Animation Quality Inspection:
+- Pause and verify mentally: Does every transition feel crisp, invisible, fast, natural, and expensive—like Apple, Linear, or Stripe—with zero lag and zero gimmicks? If NO, simplify and tighten timing before outputting.
