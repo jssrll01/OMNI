@@ -93,7 +93,7 @@ export default function App() {
             <header><h3>{name}</h3><p>{text}</p></header>
             <ul className="models">
               {list.map(m => <li key={m.id}>
-                <div><strong>{m.id}</strong><small>{m.file}</small><small>{kb(m.size)}</small></div>
+                <div><strong>{m.id}</strong><small>{m.file}</small><small>V{m.version} · {kb(m.size)}</small></div>
                 <button className="btn alt" disabled={wait > 0} onClick={() => download(key, m.file)} aria-label={`Download ${name} ${m.id}`}><Download size={18} />Download</button>
               </li>)}
               {!list.length && <li>No models match.</li>}
