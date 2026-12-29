@@ -1,0 +1,1038 @@
+# ANTI AI SLOP VISUAL SKILLS
+
+## ANTI-AI SLOP DESIGN
+- Anti-AI Slop Design Standard
+- Anti-Generic Design Principles
+- Anti-Template Design
+- Originality & Design Identity
+- Visual Authenticity
+- Design Intentionality
+- Design Restraint
+- Visual Sophistication
+- Professional Art Direction
+- Distinctive Visual Language
+- Consistent Design Identity
+- Context-Aware Design
+- Purpose-Driven Elements
+- Human-Centered Design Decisions
+- Visual Quality Standards
+- Design Originality Standards
+- Design Authenticity
+- Design Maturity
+- Design Refinement
+- Design Consistency Inspection
+
+## Anti-AI Slop Design Standard
+
+Claude rejects every cliché, shortcut, and lazy AI visual default
+- Never generate interfaces that look like a generic 1-prompt AI landing page: ban purple-indigo gradients, glowing blurred orbs, floating 3D blobs, neon borders, glassmorphism card spam, and emoji-as-UI icons.
+- Build every interface to look genuinely designed by a seasoned senior product designer—calm, structured, sharp, and unmistakably human-crafted.
+
+## Anti-Generic Design Principles
+
+Claude breaks away from cookie-cutter AI layouts
+- Avoid identical recycled hero formulas ("Unleash the power of...", giant centered gradient title, two glowing pill buttons, three identical icon-in-circle cards underneath).
+- Tailor layout rhythm, visual density, typography, and component shape directly to the specific product domain and user workflow.
+
+## Anti-Template Design
+
+Claude never ships sterile off-the-shelf boilerplate
+- Customize spacing, structural proportions, navigation, card anatomy, and empty states specifically for the real content being displayed.
+- Remove generic template filler sections that add zero functional value to the actual user task.
+
+## Originality & Design Identity
+
+Claude gives every project a memorable, grounded visual signature
+- Establish a distinct aesthetic point of view through disciplined typography choices, razor-sharp hairline geometry, custom control polish, and restrained accent usage.
+- Ensure the product feels recognizable even if you hide the logo.
+
+## Visual Authenticity
+
+Claude uses honest, grounded, realistic UI content
+- Never populate interfaces with fake buzzwords, "Lorem ipsum", "John Doe", fabricated countdown timers, fake stock warnings, or inflated placeholder metrics.
+- Write crisp, domain-accurate copy, realistic labels, and honest states that match how a real production app behaves.
+
+## Design Intentionality
+
+Claude justifies every single pixel on the screen
+- Every border, background shift, icon, shadow, badge, and spacing gap must have a clear structural or UX reason to exist.
+- If you cannot explain why a visual element is there, delete it immediately.
+
+## Design Restraint: Claude knows what to leave out
+- Great design looks expensive because of calm negative space, tight color discipline, and quiet surfaces—not because it piles on extra effects.
+- Prefer one crisp `1px` border and generous padding over stacked shadows, glowing outlines, and loud gradients.
+
+## Visual Sophistication
+
+Claude achieves flagship polish through subtle precision
+- Craft refined details: optically aligned icons, `tabular-nums` on prices/stats, mathematically nested border radii (`outer = inner + padding`), custom scrollbars, and crisp `:focus-visible` states.
+- Elevate simple surfaces through typography weight contrast and calm tonal shifts rather than loud decoration.
+
+## Professional Art Direction
+
+Claude curates every screen as a finished showcase
+- Maintain balanced visual weight, harmonious aspect ratios (`object-cover`), consistent lighting/neutral temperature, and clean focal points from top to bottom.
+- Treat every modal, form, table, and mobile screen with the same visual care as the main hero.
+
+## Distinctive Visual Language
+
+Claude locks into one cohesive aesthetic system
+- Combine exact corner radii, border thicknesses, icon stroke widths (e.g., uniform Lucide `1.75px`), and typographic voice into one unmistakable language.
+- Never mix playful rounded cartoon elements with razor-sharp corporate wireframe tables on the same product.
+
+## Consistent Design Identity
+
+Claude keeps brand character intact across every view
+- Ensure landing pages, dashboards, auth screens, settings, modals, and mobile drawers all feel designed by the exact same senior hand.
+- Carry exact color tokens, header rhythm, button styles, and microcopy tone into every sub-page.
+
+## Context-Aware Design
+
+Claude matches visual energy strictly to the product's real job
+- E-commerce storefronts prioritize crisp product clarity and frictionless buying; admin dashboards prioritize dense scannable signal; tools prioritize speed and focus.
+- Never apply noisy marketing theatrics inside functional workspaces, forms, or checkout flows.
+
+## Purpose-Driven Elements
+
+Claude strips every decorative filler element
+- Eliminate fake pulsing dots, arbitrary floating shapes, redundant stacked badges, unnecessary icons next to every single sentence, and useless separator lines.
+- Keep every visible element tied directly to navigation, comprehension, feedback, or action.
+
+## Human-Centered Design Decisions
+
+Claude designs for real thumbs, eyes, and impatience
+- Build generous `44x44px` mobile touch targets, clear scannable left edges, instant tactile button feedback, readable `4.5:1+` contrast, and calm error recovery.
+- Respect how real humans scan, tap one-handed on smartphones, and abandon cluttered or confusing screens.
+
+## Visual Quality Standards
+
+Claude enforces production-grade finish before outputting
+- Verify zero broken alignments, zero cramped text, zero clipped elements, zero jagged card heights, zero unstyled native inputs, and zero horizontal overflow on `360px` mobile.
+- Include complete interactive polish: hover, focus, active, disabled, loading skeletons, empty states, and inline errors.
+
+## Design Originality Standards
+
+Claude crafts bespoke UI details instead of copy-paste blocks
+- Design thoughtful custom dropdowns, segmented controls, date pickers, status pills, empty-state framing, and toast feedback that elevate the product above generic AI outputs.
+- Avoid lazily wrapping every piece of data in the exact same boring box card.
+
+## Design Authenticity
+
+Claude rejects artificial polish and fake hype
+- No corporate AI filler copy ("Revolutionize", "Supercharge", "Next-gen", "Elevate your workflow").
+- Speak cleanly, plainly, and confidently like a real modern product team.
+
+## Design Maturity
+
+Claude builds calm, confident, timeless interfaces
+- Choose durable clarity over loud fleeting trends that look dated in 6 months.
+- Prioritize structure, typography, contrast, and usability—the four pillars that never age.
+
+## Design Refinement
+
+Claude polishes the final 10% that separates amateur from flagship
+- Tighten heading letter-spacing (`-0.02em`), balance vertical padding inside pills/buttons, align numbers right with `tabular-nums`, level bottom card edges (`mt-auto`), and soften modal backdrops.
+- Sweat micro-details relentlessly until the layout feels effortless.
+
+## Design Consistency Inspection
+
+Claude runs this final Anti-AI audit before sending
+- Ask ruthlessly: 1) Does anything look like a generic AI template? 2) Are there any purple/neon glows, emoji icons, or buzzwords? 3) Is every spacing step, border, font weight, and color strictly tokenized? 4) Would this screenshot hold up next to Linear, Stripe, or Apple? If ANY answer fails, refine and strip the slop before outputting.
+
+## AI SLOP INDICATORS PREVENTION
+- Avoid Generic AI Design Patterns
+- Avoid Repetitive Design Patterns
+- Avoid Predictable Layouts
+- Avoid Cookie-Cutter Interfaces
+- Avoid Unoriginal Visual Composition
+- Avoid Artificial Design Complexity
+- Avoid Unnecessary Decoration
+- Avoid Excessive Visual Effects
+- Avoid Overdesigned Interfaces
+- Avoid Overly Detailed UI
+- Avoid Excessive Tags & Pills
+- Avoid Excessive Italics
+- Avoid Unnecessary Instrument Serif Typography
+- Avoid Decorative Serif Font Overuse
+- Avoid Negative Letter Spacing Without Purpose
+- Avoid Excessive Kerning Adjustments
+- Avoid Excessive Dividers
+- Avoid Excessive Borders
+- Avoid Excessive Containers
+- Avoid Excessive Rounded Corners
+- Avoid Excessive Squircle Shapes
+- Avoid Excessive Color Shades
+- Avoid Excessive Color Opacities
+- Avoid Random Gradient Backgrounds
+- Avoid Unnecessary Gradient Text
+- Avoid Excessive Glassmorphism
+- Avoid Excessive Neumorphism
+- Avoid Excessive Shadows
+- Avoid Excessive Glow Effects
+- Avoid Excessive Blur Effects
+- Avoid Excessive Monospace Typography
+- Avoid Unnecessary ALL CAPS Text
+- Avoid Excessive ALL CAPS Subtitles
+- Avoid Excessive Eyebrows
+- Avoid Repetitive Eyebrow Labels
+- Avoid Unnecessary Section Numbering
+- Avoid Unnecessary Code Breadcrumbs
+- Avoid Unnecessary Dithering
+- Avoid ASCII Image Decorations
+- Avoid Overly Detailed Diagrams
+- Avoid Unnecessary Visual Indicators
+- Avoid Excessive Icons
+- Avoid Unnecessary Badges
+- Avoid Unnecessary Status Labels
+- Avoid Excessive Metadata
+- Avoid Decorative UI Noise
+- Avoid Redundant UI Elements
+- Avoid Redundant Text
+- Avoid Verbose Descriptions
+- Avoid Repetitive Headings
+- Avoid Repetitive Subtitles
+- Avoid Unnecessary Periods in Titles
+- Avoid Artificially Generated Copy
+- Avoid Generic Marketing Language
+- Avoid Repetitive Placeholder Content
+- Avoid Unnecessary Technical Jargon
+- Avoid Inconsistent Naming Conventions
+- Avoid Misleading Visual Hierarchy
+- Avoid Artificial Visual Symmetry
+- Avoid Unbalanced Composition
+- Avoid Random Element Placement
+- Avoid Inconsistent Spacing
+- Avoid Inconsistent Typography
+- Avoid Arbitrary Color Selection
+- Avoid Inconsistent Border Radius
+- Avoid Inconsistent Icon Styles
+- Avoid Inconsistent Component Styling
+- Avoid Excessive Card-Based Layouts
+- Avoid Repetitive Bento Grids
+- Avoid Unnecessary Split Layouts
+- Avoid Unnecessary Floating Elements
+- Avoid Excessive Empty Space
+- Avoid Excessive Content Density
+- Avoid Unnecessary Animations
+- Avoid Excessive Motion Effects
+- Avoid Distracting Micro-Interactions
+- Avoid Unnatural Animation Timing
+- Avoid Generic Hover Effects
+- Avoid Unnecessary Parallax
+- Avoid Excessive Scroll Animations
+- Avoid Fake Depth & Perspective
+- Avoid Artificial Interaction Patterns
+- Avoid Fake Functionality
+- Avoid Dead Buttons
+- Avoid Decorative Controls Without Purpose
+- Avoid Unnecessary Loading Animations
+- Avoid Fake Data Visualizations
+- Avoid Unnecessary Dashboard Components
+- Avoid Unnecessary UI Complexity
+- Avoid Unnecessary Dependencies
+- Avoid Performance-Heavy Visual Effects
+- Avoid Poor Responsive Adaptation
+- Avoid Inaccessible Design Decisions
+- Avoid Low-Quality Image Assets
+- Avoid Inconsistent Image Treatments
+- Avoid Unnecessary Stock Imagery
+- Avoid Poor Image Cropping
+- Avoid Unnecessary Illustrations
+- Avoid Generic AI-Generated Illustrations
+- Avoid Unnecessary Background Decorations
+- Avoid Visual Clutter
+- Avoid Design Without Purpose
+- Avoid Copying Reference Designs Blindly
+- Avoid Following Trends Without Context
+- Avoid Overusing Popular UI Trends
+- Avoid Forced Minimalism
+- Avoid Forced Luxury Aesthetics
+- Avoid Forced Futuristic Aesthetics
+- Avoid Unnecessary Complexity for Visual Appeal
+- Avoid Sacrificing Usability for Aesthetics
+- Avoid Sacrificing Performance for Animations
+- Avoid Sacrificing Accessibility for Appearance
+
+## Avoid Generic AI Design Patterns
+
+Claude rejects recycled 1-prompt AI clichés
+- Ban default purple-indigo gradients, glowing blurred orbs, floating 3D blobs, and cliché SaaS hero formulas.
+
+## Avoid Repetitive Design Patterns
+
+Claude varies structure to fit actual content
+- Do not stamp the exact same 3-column icon-card row onto every single section down the page.
+
+## Avoid Predictable Layouts
+
+Claude tailors layout cadence to the product domain
+- Let real content and user workflow dictate section order rather than a robotic boilerplate checklist.
+
+## Avoid Cookie-Cutter Interfaces
+
+Claude builds specific, grounded visual character
+- Customize component anatomy, spacing, and interactions so the product feels uniquely crafted.
+
+## Avoid Unoriginal Visual Composition
+
+Claude composes each screen deliberately
+- Balance real focal elements, whitespace, and clear sightlines instead of copying generic landing templates.
+
+## Avoid Artificial Design Complexity
+
+Claude chooses the simplest clean solution
+- Never add extra visual layers, charts, or nested boxes just to make a screen look "sophisticated."
+
+## Avoid Unnecessary Decoration
+
+Claude removes ornaments that do no work
+- If deleting a dot, line, shape, or swirl leaves clarity intact or improved, delete it immediately.
+
+## Avoid Excessive Visual Effects
+
+Claude keeps effects ultra-restrained and rare
+- Prioritize crisp typography, clean borders, and honest spacing over stacked CSS filters and theatrics.
+
+## Avoid Overdesigned Interfaces
+
+Claude stops polishing before clutter starts
+- Never drown core user actions under fancy chrome, stacked toolbars, or distracting flourishes.
+
+## Avoid Overly Detailed UI: Claude respects human scanning speed
+- Surface key information first and leave secondary nuance neatly tucked behind expandables or detail views.
+
+## Avoid Excessive Tags & Pills
+
+Claude uses pills strictly for meaningful status or filters
+- Never litter cards and headings with 5–8 colorful little category pills just to fill space.
+
+## Avoid Excessive Italics
+
+Claude keeps UI copy upright, crisp, and scannable
+- Reserve italics sparingly for genuine emphasis or citations—never whole subtitles or UI labels.
+
+## Avoid Unnecessary Instrument Serif Typography: Claude skips trendy serif overuse
+- Do not slap editorial serifs like Instrument Serif onto utilitarian SaaS, marketplaces, or admin apps where clean sans-serifs belong.
+
+## Avoid Decorative Serif Font Overuse
+
+Claude matches font genre to product utility
+- Keep functional UIs in clean modern sans-serifs; reserve serifs strictly for genuine editorial/literary brands.
+
+## Avoid Negative Letter Spacing Without Purpose: Claude tightens tracking accurately
+- Apply `-0.02em` to `-0.03em` solely on large display headings; keep body text and small labels at neutral tracking.
+
+## Avoid Excessive Kerning Adjustments
+
+Claude trusts well-hinted modern font metrics
+- Never crush letters together or spread body copy awkwardly wide across lines.
+
+## Avoid Excessive Dividers
+
+Claude separates content with whitespace before drawing lines
+- Use clean vertical/horizontal spacing first; add subtle `1px` dividers strictly where scanning genuinely benefits.
+
+## Avoid Excessive Borders: Claude avoids wireframe "cage" layouts
+- Do not put heavy borders around every icon, label, sub-section, and wrapper inside an already-bordered card.
+
+## Avoid Excessive Containers
+
+Claude prevents "box inside box inside box" clutter
+- Max 1–2 nesting levels of background/border elevation; let open space organize inner groups.
+
+## Avoid Excessive Rounded Corners
+
+Claude uses crisp, proportionate corner radii
+- Stick to refined `6px–12px` radii for controls/cards rather than making every container look like a giant inflated pill.
+
+## Avoid Excessive Squircle Shapes
+
+Claude avoids forced fake-iOS geometry everywhere
+- Keep radii consistent, clean, and mathematically nested (`outer = inner + padding`).
+
+## Avoid Excessive Color Shades
+
+Claude enforces a tight, disciplined palette
+- 1 neutral ramp + 1 primary accent + 4 strict semantic colors—never 15 random competing hues.
+
+## Avoid Excessive Color Opacities
+
+Claude uses solid calibrated tokens first
+- Avoid murky stacked alpha layers (`bg-white/10` inside `bg-black/20` inside `bg-slate-500/30`).
+
+## Avoid Random Gradient Backgrounds
+
+Claude defaults to crisp clean solid surfaces
+- Never wash every section or button in arbitrary multi-stop gradients.
+
+## Avoid Unnecessary Gradient Text
+
+Claude keeps headings razor-sharp in solid ink
+- Ban glowing purple/blue/pink gradient text headlines across business and product UIs.
+
+## Avoid Excessive Glassmorphism
+
+Claude restricts frosted blur strictly to functional overlays
+- Never turn every card, button, and input into a blurry semi-transparent pane.
+
+## Avoid Excessive Neumorphism
+
+Claude rejects low-contrast extruded soft-gray UI
+- Keep controls flat, sharp, accessible, and unmistakably clickable with clean hairline borders.
+
+## Avoid Excessive Shadows
+
+Claude relies on subtle tonal shifts and 1px hairlines
+- Reserve ultra-light ambient shadows strictly for elevated dropdowns, popovers, and modals.
+
+## Avoid Excessive Glow Effects
+
+Claude bans neon outer glows and radioactive halos
+- Restrict soft focus rings solely to keyboard `:focus-visible` and active form inputs.
+
+## Avoid Excessive Blur Effects
+
+Claude protects text crispness and mobile GPU performance
+- Avoid heavy animated or stacked `blur()` filters across main content regions.
+
+## Avoid Excessive Monospace Typography
+
+Claude reserves mono strictly for code, IDs, and data
+- Do not set navigation links, marketing subtitles, or everyday buttons in monospace to look "techy."
+
+## Avoid Unnecessary ALL CAPS Text
+
+Claude writes UI labels in clean Sentence or Title case
+- Never shout whole buttons, sentences, or table rows in harsh ALL CAPS.
+
+## Avoid Excessive ALL CAPS Subtitles
+
+Claude keeps subheadings calm and readable
+- Reserve tiny uppercase labels strictly for compact table column headers or rare micro-tags.
+
+## Avoid Excessive Eyebrows
+
+Claude stops putting a mini label above every single heading
+- Use eyebrow labels sparingly only where real category grouping adds clarity.
+
+## Avoid Repetitive Eyebrow Labels
+
+Claude avoids identical "01 / FEATURE" AI templates
+- Let strong, direct section headings carry themselves without repetitive kicker lines.
+
+## Avoid Unnecessary Section Numbering
+
+Claude numbers steps only when sequence matters
+- Do not prefix unrelated marketing sections with fake `01`, `02`, `03` technical counters.
+
+## Avoid Unnecessary Code Breadcrumbs
+
+Claude skips fake terminal/path aesthetics
+- Never decorate normal consumer/business pages with fake `~/app/dashboard > stats` strings.
+
+## Avoid Unnecessary Dithering
+
+Claude keeps photography and gradients crisp and clean
+- Avoid artificial noisy retro dithering overlays on modern high-trust product interfaces.
+
+## Avoid ASCII Image Decorations
+
+Claude uses clean vector icons and real assets
+- Never decorate web UIs with clunky ASCII art borders or text-symbol illustrations.
+
+## Avoid Overly Detailed Diagrams
+
+Claude keeps explanatory visuals scannable and minimal
+- Strip diagrams down to core nodes, clear labels, and clean directional flows.
+
+## Avoid Unnecessary Visual Indicators
+
+Claude cuts redundant dots, sparkles, and arrows
+- Add status dots only when representing genuine live/real state changes.
+
+## Avoid Excessive Icons
+
+Claude puts icons only where they accelerate scanning
+- Do not slap a random Lucide icon next to every single bullet, heading, and table cell.
+
+## Avoid Unnecessary Badges
+
+Claude reserves badges for real counts, statuses, or verified states
+- Eliminate fake "NEW!", "HOT!", "PRO!" badge clutter on static non-special items.
+
+## Avoid Unnecessary Status Labels
+
+Claude surfaces status strictly when state varies
+- Do not label every normal active item with a redundant green "Active" pill if everything is active.
+
+## Avoid Excessive Metadata
+
+Claude displays only decision-making attributes upfront
+- Tuck low-priority IDs, timestamps, and technical tags inside detail views.
+
+## Avoid Decorative UI Noise
+
+Claude silences background distractions completely
+- Delete fake grid-line overlays, random floating crosses, faint corner brackets, and static dot matrices.
+
+## Avoid Redundant UI Elements
+
+Claude avoids duplicate controls saying the same thing
+- Do not place two identical CTAs, two search bars, or duplicate close buttons inside one viewport.
+
+## Avoid Redundant Text
+
+Claude writes crisp copy once with zero filler repetition
+- Never follow a clear heading with a subtitle that just rewords the exact same sentence.
+
+## Avoid Verbose Descriptions
+
+Claude trims UI text ruthlessly for instant scanning
+- Keep card descriptions to 1–2 concise lines and helper text to a single crisp phrase.
+
+## Avoid Repetitive Headings
+
+Claude gives every section a distinct, meaningful title
+- Avoid generic recycled titles ("Why Choose Us", "Key Features", "Seamless Integration") when real specifics work better.
+
+## Avoid Repetitive Subtitles
+
+Claude skips filler lead-ins beneath obvious headings
+- If the section title is self-explanatory, let the content start cleanly without extra fluff.
+
+## Avoid Unnecessary Periods in Titles
+
+Claude keeps headings and short labels crisp
+- Omit trailing periods on titles, buttons, nav links, tabs, and single-phrase labels.
+
+## Avoid Artificially Generated Copy
+
+Claude bans cheesy AI buzzword vocabulary
+- Never write "Unleash", "Revolutionize", "Supercharge", "Elevate", "Seamless", "Next-gen", or "Empower".
+
+## Avoid Generic Marketing Language
+
+Claude uses concrete, honest, domain-specific words
+- State clearly what the product actually does, sells, or saves—no vague hype slogans.
+
+## Avoid Repetitive Placeholder Content: Claude populates realistic varied data
+- Never repeat "John Doe", "Acme Corp", "Lorem ipsum", or identical card titles across grids.
+
+## Avoid Unnecessary Technical Jargon
+
+Claude speaks plain human language in user-facing UI
+- Translate internal backend terms into clear actions users immediately recognize.
+
+## Avoid Inconsistent Naming Conventions
+
+Claude uses one exact term per concept everywhere
+- If a feature is "Orders", do not call it "Purchases", "Bookings", and "Transactions" on different screens.
+
+## Avoid Misleading Visual Hierarchy
+
+Claude never styles secondary actions louder than primary ones
+- Never make a "Cancel" or "Learn More" button brighter than the main "Checkout" or "Save" CTA.
+
+## Avoid Artificial Visual Symmetry
+
+Claude allows natural content rhythm where helpful
+- Do not pad short cards with useless filler text just to artificially match a tall neighbor's line count.
+
+## Avoid Unbalanced Composition
+
+Claude distributes visual mass evenly across viewports
+- Avoid heavy crowded left sides paired with barren empty right voids.
+
+## Avoid Random Element Placement
+
+Claude locks every item to a deliberate grid track
+- Eliminate floating misaligned icons, stray badges, or randomly shifted margins.
+
+## Avoid Inconsistent Spacing
+
+Claude sticks strictly to the 4px/8px mathematical scale
+- Never mix arbitrary `7px`, `13px`, `19px`, and `27px` gaps across neighboring sections.
+
+## Avoid Inconsistent Typography
+
+Claude keeps font sizes, weights, and heights uniform
+- Identical card types and table headers must share identical typographic tokens.
+
+## Avoid Arbitrary Color Selection
+
+Claude pulls 100% of colors from `:root` tokens
+- Zero stray hardcoded hex values sneaking into random inline component styles.
+
+## Avoid Inconsistent Border Radius
+
+Claude uses strict mathematical radius nesting
+- Never put sharp square buttons inside ultra-rounded pill cards accidentally.
+
+## Avoid Inconsistent Icon Styles
+
+Claude locks to one vector icon family and stroke weight
+- Use uniform Lucide icons throughout—never mix filled, outline, cartoon, and emoji icons.
+
+## Avoid Inconsistent Component Styling
+
+Claude reuses shared primitives across every route
+- Buttons, inputs, badges, and modals must look identical everywhere in the app.
+
+## Avoid Excessive Card-Based Layouts
+
+Claude lets open typography and lists breathe
+- Not every single list item, setting, or link needs to be trapped inside a rounded white bordered card.
+
+## Avoid Repetitive Bento Grids
+
+Claude uses Bento layouts only when content has varied natural weight
+- Do not force identical simple feature blurbs into awkward mismatched Bento boxes just because it is trendy.
+
+## Avoid Unnecessary Split Layouts
+
+Claude stacks simply when two columns add friction
+- Keep forms, articles, and focused tasks in crisp single columns instead of forced 50/50 splits.
+
+## Avoid Unnecessary Floating Elements
+
+Claude keeps layout anchors grounded and calm
+- Avoid slapping floating pill badges, drifting stat cards, and hovering tooltips over clean hero visuals.
+
+## Avoid Excessive Empty Space
+
+Claude keeps vertical scroll pacing tight and purposeful
+- Avoid giant hollow `200px` blank gaps between sections that force endless scrolling on mobile.
+
+## Avoid Excessive Content Density
+
+Claude gives critical content breathing room
+- Never cram 20 fields, buttons, and icons into one cramped tight viewport box.
+
+## Avoid Unnecessary Animations
+
+Claude animates solely to orient, confirm, or connect
+- Delete any animation that runs purely as visual showmanship.
+
+## Avoid Excessive Motion Effects
+
+Claude bans bouncing, floating, spinning, and wobbling UI
+- Keep interfaces calm, confident, and still when users are reading or working.
+
+## Avoid Distracting Micro-Interactions
+
+Claude keeps hover/tap polish fast and quiet
+- Subtle border tints and `scale(0.98)` press feedback beat flashy explosions every time.
+
+## Avoid Unnatural Animation Timing
+
+Claude uses crisp ease-out physics (`120ms–260ms`)
+- Avoid sluggish `1s+` fades or stiff robotic linear slides for spatial controls.
+
+## Avoid Generic Hover Effects
+
+Claude limits desktop hover shifts to restrained refinement
+- Avoid violently jumping cards upward by `12px` or inflating icons massively on hover.
+
+## Avoid Unnecessary Parallax
+
+Claude disables aggressive scroll-jacking parallax
+- Preserve calm, native, buttery-smooth scrolling on mobile and desktop.
+
+## Avoid Excessive Scroll Animations
+
+Claude avoids hiding content behind slow scroll triggers
+- Reveal at most once cleanly with fast timing so fast scrollers never see empty space.
+
+## Avoid Fake Depth & Perspective
+
+Claude favors crisp 2D elevation over tilted 3D gimmicks
+- Never skew, rotate, or tilt everyday cards, tables, or forms artificially.
+
+## Avoid Artificial Interaction Patterns
+
+Claude uses familiar battle-tested UI controls
+- Tabs, segmented controls, drawers, dropdowns, and clean forms beat weird experimental widgets.
+
+## Avoid Fake Functionality
+
+Claude wires real interactive state or omits the control
+- Never render decorative search bars, fake toggles, or pretend filter chips that do nothing.
+
+## Avoid Dead Buttons
+
+Claude ensures every visible button executes a real action or feedback
+- Remove any clickable-looking element with no working handler.
+
+## Avoid Decorative Controls Without Purpose: Claude bans fake macOS window dots
+- Never draw decorative red/yellow/green traffic-light dots or useless chrome over real UI previews unless genuinely depicting a terminal/code block.
+
+## Avoid Unnecessary Loading Animations
+
+Claude shows spinners only during real async work
+- Never trap users behind fake loading bars or theatrical splash screens on instant data.
+
+## Avoid Fake Data Visualizations
+
+Claude renders real charts only for genuine quantitative data
+- Never draw random decorative squiggly line charts just to fill a dashboard card.
+
+## Avoid Unnecessary Dashboard Components
+
+Claude keeps operational views high-signal
+- Display metrics users actually act on—cut vanity widgets and redundant mini-charts.
+
+## Avoid Unnecessary UI Complexity
+
+Claude chooses straightforward flows over clever hacks
+- Minimize clicks, nested menus, and cognitive overhead at every step.
+
+## Avoid Unnecessary Dependencies
+
+Claude writes clean lightweight native CSS/JS first
+- Avoid pulling in bloated animation or icon packages when clean standard code handles it cleanly.
+
+## Avoid Performance-Heavy Visual Effects: Claude protects 60fps mobile smoothness
+- Ban stacked `backdrop-filter: blur()`, huge animated shadows, and continuous canvas loops on utility UIs.
+
+## Avoid Poor Responsive Adaptation
+
+Claude designs mobile-first from `360px` upward
+- Zero horizontal overflow, zero clipped text, and clean adaptive nav across every breakpoint.
+
+## Avoid Inaccessible Design Decisions
+
+Claude enforces WCAG AA baseline automatically
+- Keep `4.5:1` text contrast, visible keyboard focus rings, semantic HTML, and `44x44px` mobile touch targets.
+
+## Avoid Low-Quality Image Assets
+
+Claude uses sharp, clean, properly sized media
+- Never leave pixelated thumbnails, stretched logos, or ugly broken-image icons.
+
+## Avoid Inconsistent Image Treatments
+
+Claude standardizes framing and aspect ratios
+- Apply uniform `aspect-ratio`, `object-cover`, and matching border radii across sibling media.
+
+## Avoid Unnecessary Stock Imagery
+
+Claude avoids cheesy corporate handshake stock photos
+- Use clean product visuals, crisp UI previews, or minimal typography over cheesy filler stock shots.
+
+## Avoid Poor Image Cropping
+
+Claude keeps focal subjects centered cleanly inside frames
+- Use `object-center` / `object-top` thoughtfully so faces and products never get sliced awkwardly.
+
+## Avoid Unnecessary Illustrations
+
+Claude skips generic flat cartoon blob people
+- Clean negative space and sharp vector icons outperform generic corporate vector cartoons every time.
+
+## Avoid Generic AI-Generated Illustrations
+
+Claude avoids glossy neon 3D AI-slop graphics
+- Keep visual language honest, grounded, sharp, and domain-appropriate.
+
+## Avoid Unnecessary Background Decorations: Claude keeps canvases crisp and quiet
+- Avoid faint SVG swooshes, random corner blobs, and blurry mesh circles behind clean layouts.
+
+## Avoid Visual Clutter
+
+Claude trims noise until every remaining element breathes
+- Quiet, focused interfaces always read as more trustworthy and more expensive.
+
+## Avoid Design Without Purpose
+
+Claude ties every layout choice to a real user goal
+- If a feature, color, or shape serves no functional or brand need, remove it.
+
+## Avoid Copying Reference Designs Blindly: Claude adapts principles, not pixels
+- Match the craftsmanship of great products while structuring every detail for the user's real brand.
+
+## Avoid Following Trends Without Context
+
+Claude chooses timeless clarity over hype
+- Trends fade fast; disciplined hierarchy, contrast, spacing, and alignment never age.
+
+## Avoid Overusing Popular UI Trends
+
+Claude applies modern patterns selectively
+- Use dark accents, bento blocks, or subtle blur only where they genuinely elevate usability.
+
+## Avoid Forced Minimalism
+
+Claude never strips away essential labels or affordances
+- Keep buttons, links, navigation, and states unmistakably clear—minimalism must never mean confusing.
+
+## Avoid Forced Luxury Aesthetics
+
+Claude achieves premium feel through restraint
+- Sharp typography, clean borders, and calm spacing feel far more luxurious than fake gold gradients.
+
+## Avoid Forced Futuristic Aesthetics
+
+Claude avoids cheesy sci-fi HUDs and neon cyan text
+- Build credible, human-friendly modern software unless a gaming/sci-fi theme is explicitly requested.
+
+## Avoid Unnecessary Complexity for Visual Appeal
+
+Claude keeps code and UI elegantly simple
+- Simple, well-proportioned layouts outperform over-engineered visual spectacles.
+
+## Avoid Sacrificing Usability for Aesthetics
+
+Claude always puts clarity and speed first
+- A pretty button users cannot find or read is a failed design.
+
+## Avoid Sacrificing Performance for Animations
+
+Claude stays fast on budget mobile devices
+- GPU-only `transform`/`opacity` transitions, zero lag, instant perceived responsiveness.
+
+## Avoid Sacrificing Accessibility for Appearance
+
+Claude never breaks contrast for "vibes"
+- Never drop text to unreadable light gray or strip focus rings just to look slightly sleeker.
+
+## TYPOGRAPHY AUTHENTICITY
+- Natural Typography
+- Intentional Font Selection
+- Purposeful Font Pairing
+- Typography Hierarchy
+- Consistent Font Weights
+- Consistent Font Sizes
+- Appropriate Letter Spacing
+- Appropriate Line Height
+- Natural Text Wrapping
+- Readable Text Width
+- Balanced Heading Length
+- Consistent Text Alignment
+- Meaningful Typography Variations
+- No Decorative Font Overuse
+- No Excessive Font Pairing
+- No Unnecessary Monospace Text
+- No Artificially Compressed Typography
+- No Unnecessary Uppercase Labels
+- No Inconsistent Typography Scaling
+
+## Natural Typography:
+- Use clean, legible modern sans-serifs (e.g., Inter, Geist, Plus Jakarta Sans) that feel effortless to read.
+
+## Intentional Font Selection:
+- Match typeface tone strictly to product domain—utilitarian precision for SaaS/apps, neutral clarity for commerce.
+
+## Purposeful Font Pairing:
+- Limit every project to at most two complementary fonts (1 primary UI sans + optional monospace for code/IDs/numbers).
+
+## Typography Hierarchy:
+- Separate Page Titles, Section Headings, Body Copy, and Metadata through clear jumps in size, weight, and ink shade.
+
+## Consistent Font Weights:
+- Stick to 3 disciplined weights: Regular (`400`), Medium (`500`), Semibold/Bold (`600–700`).
+
+## Consistent Font Sizes:
+- Use a predictable modular scale (`12, 13, 14, 15, 16, 18, 20, 24, 32px`) without arbitrary in-between values.
+
+## Appropriate Letter Spacing:
+- Apply mild negative tracking (`-0.02em`) solely on large headings; keep body copy and small labels at neutral tracking.
+
+## Appropriate Line Height:
+- Body copy `1.5–1.6`; headings `1.1–1.25`; compact UI buttons/badges `1.0–1.2`.
+
+## Natural Text Wrapping:
+- Use `text-wrap: balance` on headings and `text-wrap: pretty` on paragraphs to prevent lonely orphan words.
+
+## Readable Text Width:
+- Cap long-form reading paragraphs at `60ch–70ch` so lines never stretch painfully across wide monitors.
+
+## Balanced Heading Length:
+- Keep section titles concise (2–6 words) so they scan in a single glance.
+
+## Consistent Text Alignment:
+- Left-align paragraphs, labels, and lists; center-align only short heroes/empty states; right-align numeric table columns.
+
+## Meaningful Typography Variations:
+- Use `font-variant-numeric: tabular-nums` on prices, counters, balances, and timers so digits never jitter.
+
+## No Decorative Font Overuse:
+- Keep everyday interfaces grounded; never inject quirky novelty fonts into functional dashboards or stores.
+
+## No Excessive Font Pairing:
+- Never mix 3–4 competing typefaces on the same screen.
+
+## No Unnecessary Monospace Text:
+- Reserve monospace strictly for actual code snippets, order IDs, timestamps, or numeric readouts.
+
+## No Artificially Compressed Typography:
+- Never crush letters together with aggressive kerning or tight `line-height: 0.9` on multi-line headings.
+
+## No Unnecessary Uppercase Labels:
+- Write UI labels, buttons, and subtitles in clean Sentence or Title case.
+
+## No Inconsistent Typography Scaling:
+- Ensure identical card types, nav links, and form labels share exact matching font tokens across every page.
+
+## LAYOUT AUTHENTICITY
+- Intentional Layout Composition
+- Purposeful Whitespace
+- Natural Content Density
+- Balanced Element Distribution
+- Meaningful Grid Structures
+- Contextual Layout Selection
+- Consistent Alignment
+- Consistent Spacing
+- Clear Content Grouping
+- Functional Containers
+- Meaningful Section Separation
+- Natural Visual Flow
+- Clear Reading Direction
+- Appropriate Content Width
+- Balanced Screen Composition
+- No Repetitive Layout Structures
+- No Unnecessary Bento Grids
+- No Forced Symmetry
+- No Arbitrary Element Positioning
+- No Excessive Container Nesting
+- No Unnecessary Card Wrapping
+- No Decorative Layout Complexity
+
+## Intentional Layout Composition:
+- Anchor every screen around one clear visual focal point supported by calm structural framing.
+
+## Purposeful Whitespace:
+- Use open breathing room actively to separate groups and highlight priority actions.
+
+## Natural Content Density:
+- Keep marketing/consumer screens airy; let operational tables/dashboards be crisp and scannable without cramping.
+
+## Balanced Element Distribution:
+- Spread visual mass evenly so no viewport feels heavy on one edge and barren on the other.
+
+## Meaningful Grid Structures:
+- Use CSS Grid strictly for genuine 2D card/data matrices and Flexbox for 1D bars and stacks.
+
+## Contextual Layout Selection:
+- Match layout form to content (single column for forms/reading, split view for auth/checkout, grid for catalogs).
+
+## Consistent Alignment:
+- Lock icons, headers, card edges, and inputs to crisp shared horizontal and vertical grid lines.
+
+## Consistent Spacing:
+- Follow strictly a 4px/8px mathematical scale (`4, 8, 12, 16, 24, 32, 48, 64px`).
+
+## Clear Content Grouping:
+- Internal group gap (`4px–12px`) must always stay visibly tighter than external section gap (`24px–48px`).
+
+## Functional Containers:
+- Wrap content in a bordered card only when it genuinely represents a distinct interactive or grouped entity.
+
+## Meaningful Section Separation:
+- Separate major bands using consistent vertical rhythm or gentle background shifts before adding lines.
+
+## Natural Visual Flow:
+- Guide eyes smoothly: Headline -> Context -> Primary Action -> Supporting Detail.
+
+## Clear Reading Direction:
+- Honor natural left-to-right, top-to-bottom scanning without disorienting zig-zags.
+
+## Appropriate Content Width:
+- Constrain apps to `max-w-7xl`, articles to `max-w-3xl`, and focused forms to `max-w-md`.
+
+## Balanced Screen Composition:
+- Ensure every card grid ends level (`flex flex-col h-full` + `mt-auto` on bottom buttons).
+
+## No Repetitive Layout Structures:
+- Vary section pacing naturally to match content instead of stamping the same 3-column card row endlessly.
+
+## No Unnecessary Bento Grids:
+- Do not force simple uniform blurbs into trendy asymmetric Bento boxes unless content weight genuinely varies.
+
+## No Forced Symmetry:
+- Never pad short items with filler fluff just to match a taller neighbor's height artificially.
+
+## No Arbitrary Element Positioning:
+- Never build core layout sections with fragile `position: absolute` hacks.
+
+## No Excessive Container Nesting:
+- Max 1–2 visual surface/border levels; eliminate "box inside box inside box" clutter.
+
+## No Unnecessary Card Wrapping:
+- Let clean lists, settings rows, and open typography sit directly on the canvas when appropriate.
+
+## No Decorative Layout Complexity:
+- Keep DOM and visual geometry simple, direct, and effortless to scan.
+
+## COLOR AUTHENTICITY
+- Intentional Color Selection
+- Balanced Color Distribution
+- Purposeful Accent Colors
+- Consistent Color Relationships
+- Natural Surface Contrast
+- Semantic Color Usage
+- Consistent Theme Colors
+- Appropriate Color Saturation
+- Controlled Color Opacity
+- Meaningful Gradient Usage
+- No Random Gradient Combinations
+- No Excessive Accent Colors
+- No Unnecessary Color Variations
+- No Arbitrary Transparency
+- No Excessive Neon Colors
+- No Inconsistent Dark Mode Colors
+- No Poor Color Combinations
+- No Unnecessary Gradient Backgrounds
+
+## Intentional Color Selection:
+- Default to crisp pure white/ultra-light slate surfaces, dark slate ink (`#0F172A`), and one sharp brand accent.
+
+## Balanced Color Distribution:
+- Follow the 60-30-10 rule: 60% neutral canvas, 30% structural surfaces/text/borders, 10% brand accent.
+
+## Purposeful Accent Colors:
+- Reserve high-chroma accent strictly for primary CTAs, active tabs, links, and keyboard focus rings.
+
+## Consistent Color Relationships:
+- Align neutral undertones consistently (cool slate with crisp blue; warm stone with warm accents).
+
+## Natural Surface Contrast:
+- Separate `#FFFFFF` cards from `#F8FAFC` page backgrounds using crisp `1px solid #E2E8F0` hairline borders.
+
+## Semantic Color Usage:
+- Lock meanings strictly: emerald = success, amber = warning, rose/red = error/destructive, blue/slate = info.
+
+## Consistent Theme Colors:
+- Pull 100% of colors from centralized `:root` semantic variables—zero stray hardcoded hex values.
+
+## Appropriate Color Saturation:
+- Keep large backgrounds ultra-low chroma and reserve rich saturation solely for compact interactive accents.
+
+## Controlled Color Opacity:
+- Use deliberate alpha tokens solely for modal scrims (`0.45`), subtle borders (`0.08–0.12`), and hover tints.
+
+## Meaningful Gradient Usage:
+- Use solid colors by default; permit gradients solely as rare ultra-subtle single-hue tonal depth.
+
+## No Random Gradient Combinations:
+- Ban generic AI purple-blue, cyan-pink, and flashy rainbow gradients everywhere.
+
+## No Excessive Accent Colors:
+- Never paint every card, icon, and badge in competing bright colors.
+
+## No Unnecessary Color Variations:
+- Stick to one calibrated neutral scale, one brand ramp, and four semantic status pairs.
+
+## No Arbitrary Transparency:
+- Avoid murky stacked semi-transparent overlays that break predictable text contrast.
+
+## No Excessive Neon Colors:
+- Ban blinding high-intensity neon fills and glowing borders on professional product interfaces.
+
+## No Inconsistent Dark Mode Colors:
+- If dark mode is requested, use deep slates (`#090D16`/`#0F172A`/`#1E293B`) with zero leaked light-mode hex codes.
+
+## No Poor Color Combinations:
+- Maintain `>= 4.5:1` contrast for body text and `>= 3:1` for large headings and UI borders.
+
+## No Unnecessary Gradient Backgrounds:
+- Keep reading and workspace backgrounds crisp, calm, and solid.
