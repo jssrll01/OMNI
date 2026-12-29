@@ -1,64 +1,118 @@
 import { useEffect, useState } from 'react'
-import { Code2, Download, Minus, Plus, Search } from 'lucide-react'
+import { ArrowDown, Download } from 'lucide-react'
 import catalog from './catalog.json'
-import ModelList from './ModelList.jsx'
 import Announcements from './Announcements.jsx'
 import InstallPrompt from './InstallPrompt.jsx'
 
-const SKILLS = { ultra: { name: 'ULTRA', tag: 'Code', Icon: Code2 }, max: { name: 'MAX', tag: 'Research', Icon: Search } }
+const FAMILIES = [['ultra', 'OMNI ULTRA', 'Skills for code.'], ['max', 'OMNI MAX', 'Skills for research.']]
 const kb = n => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.ceil(n / 1024) + ' KB'
-const read = k => { try { return localStorage.getItem(k) } catch { return null } }
-const save = (k, v) => { try { localStorage.setItem(k, v) } catch {} }
+const read = () => { try { return Number(localStorage.getItem('nextDownload')) || 0 } catch { return 0 } }
 
-function DownloadButton({ skill, model }) {
-  const [now, setNow] = useState(Date.now())
-  useEffect(() => { const t = setInterval(() => setNow(Date.now()), 500); return () => clearInterval(t) }, [])
-  const wait = Math.max(0, Math.ceil((Number(read('nextDownload')) - now) / 1000))
-  const start = () => {
-    if (Date.now() < Number(read('nextDownload'))) return
-    save('nextDownload', Date.now() + 60000); setNow(Date.now())
-    const a = document.createElement('a')
-    a.href = `${import.meta.env.BASE_URL}downloads/${skill}/${model.file}`
-    a.download = model.file; a.click()
-  }
-  return <button onClick={start} disabled={wait > 0} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-accent py-3.5 font-medium text-on disabled:opacity-50 sm:w-auto sm:px-10">
-    <Download size={18} />{wait > 0 ? `Wait ${wait}s` : 'Download'}</button>
+function Art() {
+  const layer = d => ({ className: 'l', style: { '--d': d } })
+  return <svg className="art" viewBox="0 0 520 460" role="img" aria-label="Skill files flowing into an AI workspace">
+    <g {...layer(6)}><circle cx="270" cy="230" r="200" fill="#e8effc" /><circle cx="270" cy="230" r="150" fill="none" stroke="#c9d8f6" /></g>
+    <g {...layer(12)}><g className="float">
+      <rect x="150" y="90" width="300" height="230" rx="18" fill="#fff" stroke="#cbd7ee" />
+      <path d="M150 134h300" stroke="#e3e9f5" />
+      {[172, 190, 208].map(x => <circle key={x} cx={x} cy="112" r="5" fill="#b8c9ee" />)}
+      {[[176, 164, 150], [196, 190, 200], [196, 216, 120], [196, 242, 170], [176, 268, 90]].map(([x, y, w], i) =>
+        <rect key={y} x={x} y={y} width={w} height="10" rx="5" fill={i % 2 ? '#dbe4f7' : '#2b5fd0'} />)}
+    </g></g>
+    <path className="flow" d="M125 330C140 280 170 300 200 320" fill="none" stroke="#2b5fd0" strokeWidth="2" />
+    <g {...layer(24)}><g className="float" style={{ animationDelay: '-2s' }}>
+      {[40, 20, 0].map((o, i) => <rect key={o} x={50 + o} y={290 - o} width="130" height="110" rx="14" fill={i === 2 ? '#2b5fd0' : '#fff'} stroke="#b8c9ee" />)}
+      <path d="M78 325h60M78 345h74M78 365h42" stroke="#fff" strokeWidth="8" strokeLinecap="round" />
+    </g></g>
+    <g {...layer(36)}><g className="float" style={{ animationDelay: '-4s' }}>
+      <rect x="340" y="300" width="130" height="90" rx="16" fill="#121a2e" />
+      <path d="M385 325l-20 20 20 20M425 325l20 20-20 20" fill="none" stroke="#8fb0ff" strokeWidth="7" strokeLinecap="round" />
+    </g></g>
+  </svg>
 }
 
 export default function App() {
-  const [skill, setSkill] = useState('ultra')
-  const [open, setOpen] = useState(null)
-  const row = m => <li key={m.id}>
-    <button className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left" aria-expanded={open === m.id} onClick={() => setOpen(open === m.id ? null : m.id)}>
-      <span className="font-display text-lg font-semibold">{m.id}</span>
-      <span className="flex items-center gap-4 text-sm text-mute">{kb(m.size)}
-        {open === m.id ? <Minus size={18} className="text-accent" /> : <Plus size={18} className="text-accent" />}</span>
-    </button>
-    {open === m.id && <div className="rise px-5 pb-5"><p className="break-all text-sm text-mute">{m.file}</p><DownloadButton skill={skill} model={m} /></div>}
-  </li>
+  const [query, setQuery] = useState('')
+  const [until, setUntil] = useState(read)
+  const [now, setNow] = useState(Date.now())
+  const wait = Math.max(0, Math.ceil((until - now) / 1000))
 
-  return <div className="mx-auto max-w-5xl px-5 sm:px-8">
-    <header className="flex items-center justify-between border-b border-line py-4">
-      <span className="font-display font-semibold tracking-[.3em]">OMNI</span>
-      <a href="#announcements" className="py-3 text-sm text-mute">News</a>
-    </header>
+  useEffect(() => { const t = setInterval(() => setNow(Date.now()), 500); return () => clearInterval(t) }, [])
+
+  useEffect(() => {
+    const root = document.documentElement
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) }
+    }), { rootMargin: '0px 0px -8% 0px' })
+    root.classList.add('js')
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el))
+    const set = (k, v) => root.style.setProperty(k, v)
+    const scroll = () => set('--sy', Math.min(scrollY, 700))
+    const move = e => { if (e.pointerType === 'mouse') { set('--mx', e.clientX / innerWidth - .5); set('--my', e.clientY / innerHeight - .5) } }
+    addEventListener('scroll', scroll, { passive: true })
+    addEventListener('pointermove', move)
+    return () => { io.disconnect(); removeEventListener('scroll', scroll); removeEventListener('pointermove', move) }
+  }, [])
+
+  const download = (skill, file) => {
+    if (Date.now() < read()) return
+    const next = Date.now() + 60000
+    try { localStorage.setItem('nextDownload', next) } catch {}
+    setUntil(next); setNow(Date.now())
+    const a = document.createElement('a')
+    a.href = `${import.meta.env.BASE_URL}downloads/${skill}/${file}`
+    a.download = file; a.click()
+  }
+
+  const q = query.trim().toLowerCase()
+
+  return <>
+    <header className="nav"><div className="wrap"><b>OMNI</b>
+      <nav aria-label="Main"><a href="#models">Models</a><a href="#how">How it works</a><a href="#news">News</a></nav>
+    </div></header>
     <main>
-      <div className="grid gap-8 py-10 lg:grid-cols-[2fr_3fr] lg:items-start lg:gap-16 lg:py-16">
-        <section className="lg:sticky lg:top-10">
-          <h1 className="font-display text-4xl font-semibold leading-tight tracking-tight lg:text-5xl">Skills for sharper <span className="text-accent">AI work.</span></h1>
-          <p className="mt-4 text-mute">Choose a skill, then a model.</p>
-          <div role="group" aria-label="Skill" className="mt-8 grid grid-cols-2 gap-1 rounded-2xl bg-tint p-1">
-            {Object.entries(SKILLS).map(([k, { name, tag, Icon }]) => <button key={k} aria-pressed={skill === k} onClick={() => { setSkill(k); setOpen(null) }}
-              className={`flex items-center gap-3 rounded-xl px-4 py-3 text-left ${skill === k ? 'bg-card shadow-sm' : 'text-mute'}`}>
-              <Icon size={22} strokeWidth={1.5} className={skill === k ? 'text-accent' : ''} />
-              <span><span className="block font-display font-semibold">{name}</span><span className="block text-sm text-mute">{tag}</span></span>
-            </button>)}
+      <section className="wrap hero">
+        <div>
+          <h1><span>Give your AI</span><span>sharper skills.</span></h1>
+          <p>Downloadable skill packs for coding and research. Pick a model, attach it to your AI chat, and get to work.</p>
+          <div className="actions">
+            <a className="btn" href="#models">Browse all models <ArrowDown size={18} /></a>
+            <a className="btn alt" href="#how">How it works</a>
           </div>
-        </section>
-        <section aria-label="Models"><ModelList key={skill} models={catalog[skill]} render={row} /></section>
-      </div>
-      <section id="announcements" className="grid gap-6 border-t border-line py-12 lg:grid-cols-[2fr_3fr] lg:gap-16"><Announcements /></section>
+        </div>
+        <Art />
+      </section>
+
+      <section id="models" className="sec"><div className="wrap reveal">
+        <h2>All models</h2>
+        <input className="search" type="search" aria-label="Search models" placeholder="Search models" value={query} onChange={e => setQuery(e.target.value)} />
+        <p className="text-sm text-mute mt-3" role="status">{wait > 0 ? `Next download in ${wait}s` : 'One download per 60 seconds.'}</p>
+        {FAMILIES.map(([key, name, text]) => {
+          const list = catalog[key].filter(m => `${name} ${m.id}`.toLowerCase().includes(q))
+          return <div className="family" key={key}>
+            <header><h3>{name}</h3><p>{text}</p></header>
+            <ul className="models">
+              {list.map(m => <li key={m.id}>
+                <div><strong>{m.id}</strong><small>{m.file}</small><small>{kb(m.size)}</small></div>
+                <button className="btn alt" disabled={wait > 0} onClick={() => download(key, m.file)} aria-label={`Download ${name} ${m.id}`}><Download size={18} />Download</button>
+              </li>)}
+              {!list.length && <li>No models match.</li>}
+            </ul>
+          </div>
+        })}
+      </div></section>
+
+      <section id="how" className="sec"><div className="wrap reveal">
+        <h2>How it works</h2>
+        <ol className="steps">
+          <li>Choose ULTRA for code or MAX for research, then download a model.</li>
+          <li>Attach the ZIP to your AI chat.</li>
+          <li>Ask it to read the skills before starting your task.</li>
+        </ol>
+      </div></section>
+
+      <section id="news" className="sec"><div className="wrap reveal grid gap-6"><Announcements /></div></section>
     </main>
     <InstallPrompt />
-  </div>
+  </>
 }
