@@ -12,7 +12,7 @@ export default function Announcements() {
   }, [])
   const { items, status } = state
   return <>
-    <h1 className="rise mb-10 font-display text-4xl font-semibold sm:text-6xl">Announcements</h1>
+    <h2 className="mb-8 font-display text-3xl font-semibold">Announcements</h2>
     {status === 'loading' && <p className="text-mute">Loading…</p>}
     {status === 'error' && <p className="text-mute">Couldn’t load announcements. Reload to try again.</p>}
     {status === 'ready' && !items.length && <p className="text-mute">No announcements yet.</p>}
