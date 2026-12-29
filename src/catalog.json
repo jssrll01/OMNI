@@ -1,0 +1,56 @@
+{
+  "ultra": [
+    {
+      "id": "APEX",
+      "file": "OMNI_ULTRA_APEX_V1.0.0.zip",
+      "size": 560635
+    },
+    {
+      "id": "CORE",
+      "file": "OMNI_ULTRA_CORE_V1.0.0.zip",
+      "size": 530640
+    },
+    {
+      "id": "MINI",
+      "file": "OMNI_ULTRA_MINI_V1.0.0.zip",
+      "size": 40629
+    },
+    {
+      "id": "NANO",
+      "file": "OMNI_ULTRA_NANO_V1.0.0.zip",
+      "size": 3458
+    },
+    {
+      "id": "PRIME",
+      "file": "OMNI_ULTRA_PRIME_V1.0.0.zip",
+      "size": 546014
+    }
+  ],
+  "max": [
+    {
+      "id": "ALPHA",
+      "file": "OMNI_MAX_ALPHA_V1.0.0.zip",
+      "size": 1113094
+    },
+    {
+      "id": "BASE",
+      "file": "OMNI_MAX_BASE_V1.0.0.zip",
+      "size": 680443
+    },
+    {
+      "id": "ELITE",
+      "file": "OMNI_MAX_ELITE_V1.0.0.zip",
+      "size": 832321
+    },
+    {
+      "id": "LITE",
+      "file": "OMNI_MAX_LITE_V1.0.0.zip",
+      "size": 105279
+    },
+    {
+      "id": "MICRO",
+      "file": "OMNI_MAX_MICRO_V1.0.0.zip",
+      "size": 42371
+    }
+  ]
+}
