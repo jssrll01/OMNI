@@ -1,0 +1,146 @@
+{
+ "ratio": "9:16",
+ "audio": "silent.mp3",
+ "scenes": [
+  {
+   "stage": "HOOK",
+   "text": "Alas dose ng gabi, may kahong naiwan sa tapat ng bahay.",
+   "shot": "mcu",
+   "focus": "nanay",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "start": 0,
+   "end": 2.5,
+   "chars": [
+    {
+     "id": "nanay",
+     "type": "mother",
+     "x": -40,
+     "mood": "shocked",
+     "right": "face",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "objs": [
+    {
+     "type": "box",
+     "x": -230,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "stage": "SUSPICIOUS EVENT",
+   "text": "Walang pangalan, walang nagpadala.",
+   "shot": "mcu",
+   "focus": "bunso",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "start": 2.5,
+   "end": 5,
+   "chars": [
+    {
+     "id": "nanay",
+     "type": "mother",
+     "x": -40,
+     "mood": "worried",
+     "right": "chest",
+     "look": -1
+    },
+    {
+     "id": "bunso",
+     "type": "boy",
+     "x": 90,
+     "to_x": 40,
+     "mood": "suspicious",
+     "left": "point",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "objs": [
+    {
+     "type": "box",
+     "x": -230,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "stage": "CLUE",
+   "text": "May kumikislap na liwanag sa ilalim ng takip.",
+   "shot": "mcu",
+   "focus_x": -230,
+   "focus_y": -60,
+   "zoom": [
+    1.0,
+    1.5
+   ],
+   "start": 5,
+   "end": 7.5,
+   "chars": [],
+   "props": [],
+   "objs": [
+    {
+     "type": "box",
+     "x": -230,
+     "state": "glow"
+    }
+   ]
+  },
+  {
+   "stage": "TWIST",
+   "text": "Sorpresa! Handog ni Tatay, cake na may kandila.",
+   "shot": "mcu",
+   "focus": "nanay",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "start": 7.5,
+   "end": 10,
+   "chars": [
+    {
+     "id": "nanay",
+     "type": "mother",
+     "x": -90,
+     "mood": "happy",
+     "right": "chest",
+     "look": -1
+    },
+    {
+     "id": "bunso",
+     "type": "boy",
+     "x": -10,
+     "mood": "laugh",
+     "left": "up"
+    },
+    {
+     "id": "tatay",
+     "type": "father",
+     "x": 130,
+     "mood": "happy",
+     "right": "up",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "objs": [
+    {
+     "type": "box",
+     "x": -230,
+     "state": "cake"
+    }
+   ]
+  }
+ ],
+ "world3d": {
+  "place": "house_front",
+  "time": "night"
+ }
+}
