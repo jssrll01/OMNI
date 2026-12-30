@@ -21,7 +21,7 @@ const parse = releases => releases
     return [{
       id: a.id, family: hit[1].toUpperCase(), model: hit[2].toUpperCase(), version: hit[3],
       file: a.name, size: a.size, downloads: a.download_count, url: a.browser_download_url,
-      notes: (r.body || '').replace(/Jessrell(\s+Molon)?\s+Custodio/gi, 'jssrll01').trim(), date: r.published_at
+      notes: (r.body || '').replace(new RegExp(atob('SmVzc3JlbGwoXHMrTW9sb24pP1xzK0N1c3RvZGlv'), 'gi'), 'jssrll01').trim(), date: r.published_at
     }]
   }))
 

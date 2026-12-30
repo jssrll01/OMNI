@@ -7,7 +7,6 @@ const FAMILIES = [
   ['MAX', 'Skills for research.'],
   ['LURE', 'Skills for psychology and communication.']
 ]
-const PAGE = 3
 const size = n => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.ceil(n / 1024) + ' KB'
 const day = d => new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
 const byVersion = (a, b) => b.version.localeCompare(a.version, undefined, { numeric: true })
@@ -47,7 +46,6 @@ export default function Releases({ status, items, stale, limited, retry }) {
   const [query, setQuery] = useState('')
   const [family, setFamily] = useState('ALL')
   const [model, setModel] = useState(null)
-  const [pages, setPages] = useState({})
   const [openId, setOpenId] = useState(null)
   const q = query.trim().toLowerCase()
 
@@ -59,21 +57,10 @@ export default function Releases({ status, items, stale, limited, retry }) {
   const toggle = id => setOpenId(current => current === id ? null : id)
   const row = (item, title, latest) =>
     <Row key={item.id} item={item} title={title} latest={latest} open={openId === item.id} onToggle={() => toggle(item.id)} />
-  const chooseFamily = f => { setFamily(f); setModel(null); setPages({}); setOpenId(null) }
-  const turn = (key, page) => { setPages(p => ({ ...p, [key]: page })); setOpenId(null) }
+  const chooseFamily = f => { setFamily(f); setModel(null); setOpenId(null) }
 
-  const overview = ({ key, models }) => {
-    const total = Math.ceil(models.length / PAGE)
-    const page = Math.min(pages[key] || 0, total - 1)
-    return <div>
-      <ul className="models">{models.slice(page * PAGE, (page + 1) * PAGE).map(v => row(v[0], v[0].model))}</ul>
-      {total > 1 && <nav className="pager" aria-label={`OMNI ${key} pages`}>
-        <button type="button" className="chip" disabled={page === 0} onClick={() => turn(key, page - 1)}>Previous</button>
-        <span aria-live="polite">Page {page + 1} of {total}</span>
-        <button type="button" className="chip" disabled={page === total - 1} onClick={() => turn(key, page + 1)}>Next</button>
-      </nav>}
-    </div>
-  }
+  const overview = ({ models }) =>
+    <ul className="models">{models.map(v => row(v[0], v[0].model))}</ul>
 
   const picker = ({ key, models }) => {
     const chosen = models.find(v => v[0].model === model)
@@ -91,7 +78,7 @@ export default function Releases({ status, items, stale, limited, retry }) {
   return <section id="releases" className="sec"><div className="wrap reveal">
     <h2>Releases</h2>
     <input className="search" type="search" aria-label="Search releases" placeholder="Search models" value={query}
-      onChange={e => { setQuery(e.target.value); setPages({}); setOpenId(null) }} />
+      onChange={e => { setQuery(e.target.value); setOpenId(null) }} />
     <div className="filters" role="group" aria-label="Filter by suite">
       {['ALL', ...FAMILIES.map(f => f[0])].map(f =>
         <button key={f} type="button" className="chip" aria-pressed={family === f} onClick={() => chooseFamily(f)}>{f === 'ALL' ? 'All' : f}</button>)}
