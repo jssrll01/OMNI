@@ -1,4 +1,4 @@
-const CACHE = 'omni-v4'
+const CACHE = 'omni-v5'
 const BASE = self.registration.scope
 
 self.addEventListener('install', e => e.waitUntil((async () => {
@@ -19,7 +19,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 self.addEventListener('fetch', e => {
   const { request } = e
   const url = new URL(request.url)
-  if (request.method !== 'GET' || !url.href.startsWith(BASE) || url.pathname.includes('/downloads/')) return
+  if (request.method !== 'GET' || !url.href.startsWith(BASE)) return
   const fresh = async () => {
     const res = await fetch(request)
     if (res.ok) (await caches.open(CACHE)).put(request, res.clone())

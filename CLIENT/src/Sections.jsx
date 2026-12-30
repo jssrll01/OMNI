@@ -1,0 +1,58 @@
+const REPO = 'https://github.com/jssrll01/OMNI'
+
+const SUITES = [
+  ['ULTRA', 'Programming and software engineering.', [
+    ['NANO', 'Small website fixes'], ['MINI', 'Web UI and pages'], ['CORE', 'Full web apps and APKs'],
+    ['APEX', 'Complete results at lower token cost'], ['PRIME', 'Large, heavy builds']]],
+  ['MAX', 'Research and structured investigation.', [
+    ['MICRO', 'Citations, grammar and search queries'], ['LITE', 'Drafting, slides and exam plans'],
+    ['BASE', 'Thesis, statistics and literature reviews'], ['ELITE', 'Full scope with fewer tokens'],
+    ['ALPHA', 'Math, exams, grants, IP and all-in-one work']]],
+  ['LURE', 'Psychology, persuasion, negotiation and defense.', [
+    ['PRO', 'Deep analysis, strategy and long-form writing'], ['FLASH', 'Fast replies with low token use']]]
+]
+
+const FAQS = [
+  ['Is OMNI free to use?', 'Yes, for personal, educational and non-commercial work.'],
+  ['Is OMNI open source?', 'No. OMNI is proprietary.'],
+  ['Can I edit OMNI files?', 'No. Only the owner, jssrll01, may edit or publish modified versions.'],
+  ['Can I share or resell it?', 'No. Share the official repository link so others get the unmodified version.'],
+  ['How do I report a bug or request a change?', 'Open an issue on GitHub.']
+]
+
+export function Models() {
+  return <section id="models" className="sec"><div className="wrap reveal">
+    <h2>Which model should you use?</h2>
+    {SUITES.map(([name, text, models]) => <div className="family" key={name}>
+      <header><h3>OMNI {name}</h3><p>{text}</p></header>
+      <dl className="guide">{models.map(([model, use]) => <div key={model}><dt>{model}</dt><dd>{use}</dd></div>)}</dl>
+    </div>)}
+  </div></section>
+}
+
+export function Compatibility() {
+  return <section id="compatibility" className="sec"><div className="wrap reveal">
+    <h2>Compatibility</h2>
+    <p className="lead">Best supported on AI platforms such as Claude and Gemini, and in Markdown or plain-text editors such as Acode and VS Code.</p>
+    <p className="lead">Behavior may vary as third-party models change. <a href={`${REPO}/issues`}>Report a compatibility issue</a>.</p>
+  </div></section>
+}
+
+export function Faq() {
+  return <section id="faq" className="sec"><div className="wrap reveal">
+    <h2>Questions</h2>
+    <div className="faq">{FAQS.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
+  </div></section>
+}
+
+export function Footer() {
+  return <footer className="foot"><div className="wrap">
+    <p>© 2026 jssrll01. All rights reserved.</p>
+    <nav aria-label="Footer">
+      <a href={REPO}>GitHub</a>
+      <a href={`${REPO}/releases`}>All releases</a>
+      <a href={`${REPO}/issues`}>Issues</a>
+      <a href={`${REPO}/blob/main/LICENSE`}>License</a>
+    </nav>
+  </div></footer>
+}

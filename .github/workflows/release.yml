@@ -1,0 +1,31 @@
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: ['OMNI QUICK DOWNLOAD/**', '.github/workflows/release.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          for file in "OMNI QUICK DOWNLOAD"/*/*.zip; do
+            name=$(basename "$file")
+            [[ $name =~ ^OMNI_(ULTRA|MAX|LURE)_(.+)_V([0-9]+(\.[0-9]+)*)\.zip$ ]] || continue
+            suite=${BASH_REMATCH[1]}
+            model=${BASH_REMATCH[2]}
+            version=${BASH_REMATCH[3]}
+            tag=$(echo "$suite-$model-v$version" | tr 'A-Z_' 'a-z-')
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "Exists: $tag"
+            else
+              gh release create "$tag" "$file" --target "$GITHUB_SHA" --title "OMNI $suite — $model (V$version)" --notes "OMNI $suite $model, version $version."
+            fi
+          done

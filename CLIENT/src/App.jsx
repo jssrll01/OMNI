@@ -1,12 +1,10 @@
-import { useEffect, useState } from 'react'
-import { ArrowDown, Download } from 'lucide-react'
-import catalog from './catalog.json'
+import { useEffect } from 'react'
+import { ArrowDown } from 'lucide-react'
+import Releases from './Releases.jsx'
 import Announcements from './Announcements.jsx'
 import InstallPrompt from './InstallPrompt.jsx'
-
-const FAMILIES = [['ultra', 'OMNI ULTRA', 'Skills for code.'], ['max', 'OMNI MAX', 'Skills for research.']]
-const kb = n => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.ceil(n / 1024) + ' KB'
-const read = () => { try { return Number(localStorage.getItem('nextDownload')) || 0 } catch { return 0 } }
+import { useReleases } from './releases.js'
+import { Models, Compatibility, Faq, Footer } from './Sections.jsx'
 
 function Art() {
   const layer = d => ({ className: 'l', style: { '--d': d } })
@@ -32,12 +30,7 @@ function Art() {
 }
 
 export default function App() {
-  const [query, setQuery] = useState('')
-  const [until, setUntil] = useState(read)
-  const [now, setNow] = useState(Date.now())
-  const wait = Math.max(0, Math.ceil((until - now) / 1000))
-
-  useEffect(() => { const t = setInterval(() => setNow(Date.now()), 500); return () => clearInterval(t) }, [])
+  const releases = useReleases()
 
   useEffect(() => {
     const root = document.documentElement
@@ -54,65 +47,41 @@ export default function App() {
     return () => { io.disconnect(); removeEventListener('scroll', scroll); removeEventListener('pointermove', move) }
   }, [])
 
-  const download = (skill, file) => {
-    if (Date.now() < read()) return
-    const next = Date.now() + 60000
-    try { localStorage.setItem('nextDownload', next) } catch {}
-    setUntil(next); setNow(Date.now())
-    const a = document.createElement('a')
-    a.href = `${import.meta.env.BASE_URL}downloads/${skill}/${encodeURIComponent(file)}`
-    a.download = file; a.click()
-  }
-
-  const q = query.trim().toLowerCase()
-
   return <>
+    <a className="skip" href="#releases">Skip to releases</a>
     <header className="nav"><div className="wrap"><b>OMNI</b>
-      <nav aria-label="Main"><a href="#models">Models</a><a href="#how">How it works</a><a href="#news">News</a></nav>
+      <nav aria-label="Main"><a href="#releases">Releases</a><a href="#models">Models</a><a href="#faq">FAQ</a><a href="#news">News</a></nav>
     </div></header>
     <main>
       <section className="wrap hero">
         <div>
           <h1><span>Give your AI</span><span>sharper skills.</span></h1>
-          <p>Downloadable skill packs for coding and research. Pick a model, attach it to your AI chat, and get to work.</p>
+          <p>Downloadable skill packs for code, research and psychology. Pick a model, attach it to your AI agent, and get to work.</p>
           <div className="actions">
-            <a className="btn" href="#models">Browse all models <ArrowDown size={18} /></a>
+            <a className="btn" href="#releases">View releases <ArrowDown size={18} /></a>
             <a className="btn alt" href="#how">How it works</a>
           </div>
         </div>
         <Art />
       </section>
 
-      <section id="models" className="sec"><div className="wrap reveal">
-        <h2>All models</h2>
-        <input className="search" type="search" aria-label="Search models" placeholder="Search models" value={query} onChange={e => setQuery(e.target.value)} />
-        <p className="text-sm text-mute mt-3" role="status">{wait > 0 ? `Next download in ${wait}s` : 'One download per 60 seconds.'}</p>
-        {FAMILIES.map(([key, name, text]) => {
-          const list = catalog[key].filter(m => `${name} ${m.id}`.toLowerCase().includes(q))
-          return <div className="family" key={key}>
-            <header><h3>{name}</h3><p>{text}</p></header>
-            <ul className="models">
-              {list.map(m => <li key={m.id}>
-                <div><strong>{m.id}</strong><small>{m.file}</small><small>{m.version && `V${m.version} · `}{kb(m.size)}</small></div>
-                <button className="btn alt" disabled={wait > 0} onClick={() => download(key, m.file)} aria-label={`Download ${name} ${m.id}`}><Download size={18} />Download</button>
-              </li>)}
-              {!list.length && <li>{catalog[key].length ? 'No models match.' : 'No models yet.'}</li>}
-            </ul>
-          </div>
-        })}
-      </div></section>
+      <Releases {...releases} />
+      <Models />
 
       <section id="how" className="sec"><div className="wrap reveal">
         <h2>How it works</h2>
         <ol className="steps">
-          <li>Choose ULTRA for code or MAX for research, then download a model.</li>
-          <li>Attach the ZIP to your AI chat.</li>
-          <li>Ask it to read the skills before starting your task.</li>
+          <li>Choose your OMNI suite, then download a model with your chosen version.</li>
+          <li>Unzip your downloaded ZIP, get the model skill ZIP and attach it to your AI agent as a plugin or skill.</li>
+          <li>Ask your AI agent to do your next task.</li>
         </ol>
       </div></section>
 
+      <Compatibility />
+      <Faq />
       <section id="news" className="sec"><div className="wrap reveal grid gap-6"><Announcements /></div></section>
     </main>
+    <Footer />
     <InstallPrompt />
   </>
 }
