@@ -18,7 +18,7 @@ jobs:
           shopt -s nullglob
           for file in "OMNI QUICK DOWNLOAD"/*/*.zip; do
             name=$(basename "$file")
-            [[ $name =~ ^OMNI_(ULTRA|MAX|LURE)_(.+)_V([0-9]+(\.[0-9]+)*)\.zip$ ]] || continue
+            [[ $name =~ ^OMNI_(ULTRA|MAX|LURE|KATHA)_(.+)_V([0-9]+(\.[0-9]+)*)\.zip$ ]] || continue
             suite=${BASH_REMATCH[1]}
             model=${BASH_REMATCH[2]}
             version=${BASH_REMATCH[3]}

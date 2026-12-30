@@ -9,7 +9,9 @@ const SUITES = [
     ['BASE', 'Thesis, statistics and literature reviews'], ['ELITE', 'Full scope with fewer tokens'],
     ['ALPHA', 'Math, exams, grants, IP and all-in-one work']]],
   ['LURE', 'Psychology, persuasion, negotiation and defense.', [
-    ['PRO', 'Deep analysis, strategy and long-form writing'], ['FLASH', 'Fast replies with low token use']]]
+    ['PRO', 'Deep analysis, strategy and long-form writing'], ['FLASH', 'Fast replies with low token use']]],
+  ['KATHA', 'Pinoy animation: narrated story and mystery videos.', [
+    ['SPARK', 'Quick, light 2D story videos with low token use'], ['STUDIO', 'Narrated mystery videos with 2D characters in 3D worlds']]]
 ]
 
 const FAQS = [
