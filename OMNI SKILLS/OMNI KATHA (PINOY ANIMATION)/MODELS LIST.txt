@@ -1,0 +1,28 @@
+OMNI KATHA (PINOY ANIMATION) — MODELS LIST
+================================================================
+
+1. OMNI KATHA STUDIO (Full Production System)
+- Role: Comprehensive end-to-end production for narrated 2D-in-3D Pinoy animated mystery stories.
+- Best For: Beat/SFX locking, character alignment, asset management, storyboard generation, and final 30 fps FPV rendering.
+- Environment: Full technical setup required (Python 3 + FFmpeg on PATH).
+- Folder: OMNI SKILLS/OMNI KATHA (PINOY ANIMATION)/STUDIO
+- Prompt File: STUDIO/STUDIO PROMPT/PROMPT.txt
+- Setup File: STUDIO/STUDIO PROJECT SET UP/KATHA STUDIO SET UP INSTRUCTION.txt
+- Release Archive: OMNI QUICK DOWNLOAD/OMNI KATHA MODELS DOWNLOAD/OMNI_KATHA_STUDIO_V*.zip
+
+2. OMNI KATHA SPARK (Lightweight Pre-Production)
+- Role: Fast, text-only companion derived from STUDIO for rapid brainstorming and drafting.
+- Best For: Story pitching, voice-over (VO) script drafting, character/setting notes, and rough FPV camera outlines.
+- Environment: Text-only — zero local setup required (no Python or FFmpeg).
+- Folder: OMNI SKILLS/OMNI KATHA (PINOY ANIMATION)/SPARK
+- Prompt File: SPARK/SPARK PROMPT/SPARK PROMPT.txt
+- Setup File: SPARK/SPARK PROJECT SET UP/KATHA SPARK SET UP INSTRUCTION.txt
+- Release Archive: OMNI QUICK DOWNLOAD/OMNI KATHA MODELS DOWNLOAD/OMNI_KATHA_SPARK_V*.zip
+
+----------------------------------------------------------------
+WORKFLOW & ACTIVATION RULE
+----------------------------------------------------------------
+- Activate ONLY ONE model at a time (do NOT run STUDIO and SPARK together).
+- Standard Flow: Draft in SPARK -> lock the handoff package -> deactivate SPARK -> activate STUDIO -> produce & render at 30 fps.
+- Shared Template: PROMPT TEMPLATE/OMNI KATHA FULL PSYCHOLOGY PROMPT TEMPLATE.txt
+- Template Guide:  PROMPT TEMPLATE/OMNI KATHA PROMPT TEMPLATE GUIDE.md

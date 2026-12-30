@@ -1,0 +1,36 @@
+OMNI KATHA STUDIO — PROJECT SETUP INSTRUCTIONS
+================================================
+
+1. WHAT YOU NEED
+- A supported AI chat/project interface.
+- A working technical environment for video production:
+  - Python 3
+  - FFmpeg (available on PATH)
+- Latest release archive from:
+  OMNI QUICK DOWNLOAD/OMNI KATHA MODELS DOWNLOAD/OMNI_KATHA_STUDIO_V*.zip
+
+2. SETUP STEPS
+1) Extract the downloaded OMNI_KATHA_STUDIO_V*.zip archive.
+2) Locate the inner skill package inside `STUDIO VERSIONS/` (KATHA_STUDIO_V*.zip) and extract it, or upload the skill files directly to your project/skill workspace.
+3) Set the system/project prompt using:
+   `STUDIO PROMPT/PROMPT.txt`
+4) Verify Python and FFmpeg are installed in your terminal environment:
+   `python3 --version && ffmpeg -version`
+5) Confirm the LICENSE file is kept with the package if redistributing or archiving.
+
+3. ACTIVATION RULE (IMPORTANT)
+- Activate **OMNI KATHA STUDIO** BY ITSELF.
+- Do NOT enable **OMNI KATHA SPARK** at the same time—running both together can cause instruction and workflow conflicts.
+
+4. QUICK VERIFICATION TEST
+Send this test message after setup:
+  "Take a 2-scene Pinoy mystery handoff and output the character alignment notes, storyboard breakdown, and 30 fps FPV FFmpeg render command."
+
+Expected result:
+- Structured production output with alignment notes, storyboard specs, and a runnable 30 fps Python/FFmpeg render workflow.
+
+5. HANDOFF FROM OMNI KATHA SPARK
+If you drafted your story in SPARK first:
+1) Deactivate **OMNI KATHA SPARK**.
+2) Activate **OMNI KATHA STUDIO**.
+3) Paste the finalized SPARK handoff package (TITLE, LOGLINE & HOOK, CHARACTERS & SETTING, VOICE-OVER SCRIPT, FPV CAMERA OUTLINE) to move directly into asset management, character alignment, storyboarding, and 30 fps FPV rendering.

@@ -1,0 +1,63 @@
+OMNI KATHA — FULL PSYCHOLOGY PROMPT TEMPLATE
+================================================================
+Use with: OMNI KATHA SPARK (drafting/pitching) or OMNI KATHA STUDIO (full production)
+Rule: Replace everything inside [BRACKETS]. Keep headings intact for clean SPARK -> STUDIO handoff.
+
+----------------------------------------------------------------
+[MODE]
+Select ONE:
+- SPARK (Text-only: pitch, VO script, rough FPV camera outline)
+- STUDIO (Full production: beat lock, character alignment, storyboard, 30 fps FPV render)
+
+[WORKING TITLE]
+[e.g., Huling Biyahe sa Guadalupe / The Roommate Who Never Slept]
+
+[TARGET LENGTH & ASPECT RATIO]
+- Duration: [e.g., 60s / 90s / 3m]
+- Format: [e.g., 9:16 vertical / 16:9 widescreen]
+- Frame rate (STUDIO only): 30 fps
+
+[LANGUAGE & TONE]
+- Language: [Taglish / Filipino / English]
+- Tone: [e.g., grounded eerie, quiet psychological dread, slow-burn suspense]
+- Narrator voice: [e.g., calm first-person witness, cold documentary, late-night storyteller]
+
+----------------------------------------------------------------
+PSYCHOLOGICAL CORE
+----------------------------------------------------------------
+1. Surface Premise (What the viewer thinks is happening):
+   [1-2 sentences — ordinary Pinoy setting with one small detail slightly off]
+
+2. Underlying Psychological Concept / Trigger:
+   [e.g., gaslighting, hypervigilance, pareidolia, false memory, bystander effect, isolation, guilt projection]
+
+3. Emotional Arc (Beginning -> Turn -> Aftertaste):
+   - Hook (0–5s): [Line or visual that breaks normal expectations immediately]
+   - Escalation: [2–3 small behavioral or environmental details that get harder to ignore]
+   - Twist / Reveal: [The psychological realization that reframes Scene 1]
+   - Lingering End Note: [Final line that stays in the viewer's head without over-explaining]
+
+----------------------------------------------------------------
+CHARACTERS & SETTING
+----------------------------------------------------------------
+- Protagonist / POV: [Name, age vibe, ordinary clothing, key psychological flaw or blind spot]
+- Secondary Character(s): [Name, role, subtle visual or behavioral cue]
+- Local Setting: [e.g., dimly lit barangay alley, late-night jeepney, dorm hallway, provincial ancestral house]
+- Time & Atmosphere: [e.g., 1:30 AM after light rain, humid electric-fan hum, fluorescent flicker]
+- Recurring Motif / Prop: [1 object that shifts meaning after the reveal]
+
+----------------------------------------------------------------
+SCENE-BY-SCENE INPUT (OPTIONAL — leave blank to let SPARK draft)
+----------------------------------------------------------------
+- Scene 1 (Hook): [What happens + viewer assumption]
+- Scene 2 (Build): [First odd detail]
+- Scene 3 (Pressure): [Psychological crack / contradiction]
+- Scene 4 (Reveal): [Moment the truth reframes everything]
+- Scene 5 (Aftertaste): [Quiet closing image + final VO line]
+
+----------------------------------------------------------------
+OUTPUT REQUEST
+----------------------------------------------------------------
+Deliver strictly for the selected [MODE]:
+- If SPARK: TITLE, LOGLINE & HOOK, CHARACTERS & SETTING, VOICE-OVER SCRIPT (with pauses/tone cues), FPV CAMERA OUTLINE, and NEXT STEP handoff block. Do NOT output code, FFmpeg commands, or alignment specs.
+- If STUDIO: All of the above + Stage 1 (beat/SFX timing), Stage 2 (2D-in-3D character alignment & asset layers), Stage 3 (shot-by-shot storyboard specs), and Stage 4 (30 fps FPV Python/FFmpeg render config).
