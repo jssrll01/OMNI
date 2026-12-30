@@ -1,0 +1,67 @@
+OMNI PEAK — FULL VISUAL STAGING PROMPT TEMPLATE
+================================================================
+Use with: OMNI PEAK PRO (Visual Staging System)
+Rule: Replace everything inside [BRACKETS]. Keep headings intact for clean handoff and asset tracking.
+
+----------------------------------------------------------------
+[MODEL]
+- OMNI PEAK PRO (Visual Staging, Composition, Blocking, Lighting & Shot Specs)
+
+[PROJECT TITLE]
+[e.g., Night Alley Confrontation / Product Hero Showcase / Scene 03 Reveal]
+
+[FORMAT & ASPECT RATIO]
+- Format: [e.g., 9:16 vertical / 16:9 widescreen / 1:1 square]
+- Output Type: [e.g., Single keyframe / Multi-shot storyboard / Full scene staging]
+- Shot Count: [e.g., 1 hero frame / 5-shot sequence]
+
+[VISUAL STYLE & MOOD]
+- Aesthetic: [e.g., grounded cinematic, moody horror, clean commercial, stylized 2D-in-3D]
+- Color Palette: [e.g., cool slate shadows + warm sodium streetlight accent]
+- Mood / Energy: [e.g., tense stillness, high-impact reveal, quiet intimacy]
+
+----------------------------------------------------------------
+STAGING CORE
+----------------------------------------------------------------
+1. Scene Objective (What the viewer should notice first):
+   [1-2 sentences — the main focal point and emotional read]
+
+2. Environment & Depth Layers:
+   - Foreground: [Framing elements, debris, silhouettes, glass, foliage]
+   - Midground (Action Plane): [Main subject(s), props, interaction zone]
+   - Background: [Architecture, horizon, sky, distant lights, scale cues]
+
+3. Subject Blocking & Pose:
+   - Primary Subject: [Position in frame (left/center/right third), facing direction, posture, gaze]
+   - Secondary Subject(s) / Props: [Relative placement, distance, interaction line]
+
+4. Camera & Framing:
+   - Shot Size: [e.g., extreme wide / medium / close-up / over-the-shoulder]
+   - Camera Angle & Height: [e.g., eye-level, low-angle hero, high-angle vulnerability, Dutch tilt]
+   - Lens Feel: [e.g., 24mm wide depth / 50mm natural / 85mm compressed]
+   - Movement (if sequential): [e.g., static lock-off, slow push-in, lateral track, whip pan]
+
+5. Lighting & Atmosphere:
+   - Key Light: [Source, direction, hardness/softness]
+   - Fill / Rim / Practicals: [Backlight separation, neon/lamp practicals, shadow contrast]
+   - Atmosphere: [e.g., light fog, rain sheen, dust motes, haze, heat shimmer]
+
+----------------------------------------------------------------
+SHOT-BY-SHOT INPUT (OPTIONAL — leave blank to let PEAK PRO plan)
+----------------------------------------------------------------
+- Shot 1 (Establishing): [Scale, environment, opening focal point]
+- Shot 2 (Approach / Build): [Camera move, shift in tension or focus]
+- Shot 3 (Key Beat / Reveal): [Peak composition, lighting hit, subject reaction]
+- Shot 4 (Resolution / Exit): [Lingering frame, transition cue]
+
+----------------------------------------------------------------
+OUTPUT REQUEST
+----------------------------------------------------------------
+Deliver structured, production-ready visual staging specs using these exact headings:
+- ## TITLE & FORMAT
+- ## FOCAL POINT & MOOD
+- ## DEPTH LAYERS (FOREGROUND / MIDGROUND / BACKGROUND)
+- ## SUBJECT BLOCKING & PROPS
+- ## CAMERA & FRAMING SPECS
+- ## LIGHTING & ATMOSPHERE
+- ## SHOT-BY-SHOT STAGING BREAKDOWN (if multiple shots)

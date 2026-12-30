@@ -1,0 +1,17 @@
+OMNI PEAK (VISUAL STAGING) — MODELS LIST
+================================================================
+
+1. OMNI PEAK PRO (Visual Staging System)
+- Role: Primary visual staging model for scene composition, camera framing, depth layering, lighting direction, and staging specs.
+- Best For: Turning scripts or outlines into structured visual staging plans, shot lists, blocking, and layout references.
+- Environment: Project/skill workspace (use with your paired staging or production tools as needed).
+- Folder: OMNI SKILLS/OMNI PEAK (VISUAL STAGING)/PRO
+- Prompt File: PRO/PRO PROMPT/PROMPT.txt
+- Setup File: PRO/PRO PROJECT SET UP/PEAK PRO SET UP INSTRUCTION.txt
+- Release Archive: OMNI QUICK DOWNLOAD/OMNI PEAK (VISUAL STAGING)/OMNI_PEAK_PRO_V*.zip
+
+----------------------------------------------------------------
+WORKFLOW & ACTIVATION RULE
+----------------------------------------------------------------
+- Keep active model folders and naming consistent (`PEAK_PRO_V*.zip` inside `PRO VERSIONS/` and `OMNI_PEAK_PRO_V*.zip` inside `OMNI QUICK DOWNLOAD/OMNI PEAK (VISUAL STAGING)/`).
+- Put only raw skill zip files inside `PRO/VOID/UPDATE QUEUES/` before running the automation.

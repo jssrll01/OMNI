@@ -1,0 +1,29 @@
+OMNI PEAK PRO — PROJECT SETUP INSTRUCTIONS
+================================================
+
+1. WHAT YOU NEED
+- A supported AI chat/project interface.
+- Latest release archive from:
+  OMNI QUICK DOWNLOAD/OMNI PEAK (VISUAL STAGING)/OMNI_PEAK_PRO_V*.zip
+- Optional template:
+  PROMPT TEMPLATE/OMNI PEAK FULL VISUAL STAGING PROMPT TEMPLATE.txt
+
+2. SETUP STEPS
+1) Extract the downloaded OMNI_PEAK_PRO_V*.zip archive.
+2) Locate the inner skill package inside `PRO VERSIONS/` (PEAK_PRO_V*.zip) and extract it, or upload the skill files directly to your project/skill workspace.
+3) Set the system/project prompt using:
+   `PRO PROMPT/PROMPT.txt`
+4) Confirm the LICENSE file is kept with the package if redistributing or archiving.
+
+3. UPDATE & AUTOMATION RULE
+- Keep inner versioned archives named `PEAK_PRO_V*.zip` inside `PRO/PRO VERSIONS/`.
+- Keep outer release archives named `OMNI_PEAK_PRO_V*.zip` inside `OMNI QUICK DOWNLOAD/OMNI PEAK (VISUAL STAGING)/`.
+- When updating, place only the raw skill zip inside `PRO/VOID/UPDATE QUEUES/` (not a full download zip).
+
+4. QUICK VERIFICATION TEST
+Send this test message after setup:
+  "Stage a 9:16 keyframe of a lone figure standing under a flickering streetlight in a rainy alley at 2 AM."
+
+Expected result:
+- Structured response using the standard OMNI PEAK headings (TITLE & FORMAT, FOCAL POINT & MOOD, DEPTH LAYERS, SUBJECT BLOCKING & PROPS, CAMERA & FRAMING SPECS, LIGHTING & ATMOSPHERE).
+- Specific spatial placement, lens feel, and motivated lighting—no vague filler.
