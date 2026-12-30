@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 const API = 'https://api.github.com/repos/jssrll01/OMNI/releases?per_page=100'
 export const RELEASES_URL = 'https://github.com/jssrll01/OMNI/releases'
-const KEY = 'omni-releases-v2'
+const KEY = 'omni-releases-v3'
 const TTL = 60 * 1000
 const ZIP = /^OMNI_(ULTRA|MAX|LURE|KATHA)_(.+?)_V(\d+(?:\.\d+)*)\.zip$/i
 
