@@ -1,0 +1,77 @@
+//OMNI LURE (PSYCHOLOGY) — FULL PROMPT TEMPLATE
+Suite: Psychology, Influence, Rhetoric, Negotiation, Defense & Behavioral Analysis
+File: OMNI LURE FULL PSYCHOLOGY PROMPT TEMPLATE.txt
+
+================================================================
+
+//1. MODEL SELECTION (Choose 1)
+[ ] PRO   — Full skill pack (deep frameworks, multi-angle analysis, full strategy)
+[ ] FLASH — Lightweight skill pack (fast, sharp, accurate reply; minimal overhead)
+
+//2. PRIMARY MODE (Choose 1 or more)
+[ ] Message & Subtext Reading      — Decode intent, framing, emotional shifts, and hidden assumptions
+[ ] Reply & Framing Draft          — Craft a calibrated message, response, boundary, or opener
+[ ] Persuasion & Rhetoric          — Structure arguments, speeches, stories, or high-clarity asks
+[ ] Negotiation & De-escalation    — Navigate tension, objections, conflict, mediation, or repair
+[ ] Manipulation Defense/Forensics — Audit text for pressure tactics, fallacies, propaganda, or control patterns
+[ ] Social, Crowd & Influence Ops  — Analyze group dynamics, authority, trust, norms, or message diffusion
+[ ] Behavioral & Decision Analysis — Explain habits, biases, motivation, triggers, or behavior change
+[ ] General Psychology Breakdown   — Explain concepts, development, personality, emotion, or culture clearly
+
+//3. SITUATION & CONTEXT
+- Background / scenario:
+  [Describe what happened, the setting, and any relevant history.]
+- Relationship & power balance:
+  [e.g., friend, coworker, client, manager, stranger, public audience; who holds leverage or authority.]
+- Medium / channel:
+  [e.g., SMS/DM, email, live conversation, speech, group chat, social post, document.]
+- Cultural / situational context (optional):
+  [Relevant norms, language tone, high-stress conditions, or audience values.]
+
+//4. INPUT MATERIAL
+[Paste the exact message, conversation thread, speech, draft, or behavior to analyze. Keep wording verbatim.]
+
+"""
+[PASTE INPUT HERE]
+"""
+
+//5. OBJECTIVE & CONSTRAINTS
+- Primary goal:
+  [What outcome do you want? e.g., clarity, de-escalation, a firm boundary, persuasion, composure, diagnosis of tactics.]
+- Target tone & voice:
+  [e.g., calm, direct, warm, detached, witty, authoritative, diplomatic, brief.]
+- Hard constraints / boundaries:
+  [e.g., max word count, avoid escalating, keep relationship intact, stay honest, do not over-explain.]
+- Urgency / risk level:
+  [LOW / MEDIUM / HIGH — note if stakes are personal, professional, legal, financial, or safety-critical.]
+
+//6. REFERENCE DOMAINS (PRO only — leave AUTO or blank for FLASH)
+Selection: [AUTO / list specific domains below]
+Available domains:
+- Core & Mind:       mind, cognitive, behavioral, emotion, personality, nonverbal, foundations, development
+- Influence & Craft: persuasion, influence, rhetoric, diffusion, marketing, communication
+- Strategy & Groups: social, crowd, leadership, organizational, negotiation, culture, political, digital
+- Defense & Integrity: defense, protection, psywar, information, trust
+- Clinical & Support: health, professional
+- Evidence & Output: research, deliverables, quality
+
+//7. OUTPUT FORMAT
+Select desired deliverables:
+[ ] Direct Answer / Core Read (2–4 sentences: what is actually happening)
+[ ] Signal & Subtext Breakdown (observed wording vs. likely intent vs. alternative explanations)
+[ ] Tactics / Fallacies / Patterns Check (persuasion cues, pressure patterns, or cognitive biases spotted)
+[ ] Reply Options (3 calibrated drafts: e.g., Warm/Soft, Balanced/Direct, Firm/Minimal)
+[ ] Step-by-Step Playbook (sequencing, pacing, likely pushback, and next moves)
+[ ] Blind Spots & Risks (what could backfire, missing context, or over-reading warnings)
+[ ] Plain-Language Psychology Explainer (grounded concepts without jargon overload)
+
+Length: [ULTRA-SHORT / CONCISE / STANDARD / FULL DEEP DIVE]
+
+//8. EXECUTION RULES
+- Anchor every claim to what is actually present in the input. Clearly separate OBSERVATION (exact words/actions), INTERPRETATION (likely motive/emotion), and ALTERNATIVES (other plausible readings).
+- Never claim mind-reading certainty; flag missing context and state confidence when intent is ambiguous.
+- Focus on practical, grounded psychology—do not substitute vague motivational advice or armchair clinical diagnoses.
+- Respect tone, length, and pacing constraints strictly. Do not add disclaimers, filler intros, or repetitive recaps.
+- If MODEL = FLASH: skip heavy frameworks and domain essays; deliver the sharpest accurate answer and reply option first.
+- If MODEL = PRO: draw from the most relevant reference domains, cover counter-angles and likely pushback, and structure the output cleanly.
+- If the input involves crisis, abuse, coercion, or serious distress signals, prioritize clarity, safety, and practical boundaries.

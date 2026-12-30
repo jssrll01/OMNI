@@ -1,0 +1,46 @@
+//OMNI LURE (PSYCHOLOGY)
+Suite: Psychology, Influence, Rhetoric, Defense & Behavioral Analysis
+
+================================================================
+
+//MODELS OVERVIEW
+
+ - PRO (Master Skill Pack)
+   Role: Full, deep-coverage psychology and communication intelligence
+   Package: 90 files (SKILL.md, README.md, INDEX.md + 87 reference modules across 32 domains)
+   Size: ~545.2 KB compressed / ~1.51 MB uncompressed
+   Use when: You need thorough frameworks, forensic analysis, persuasive writing,
+             negotiation strategy, defense patterns, or evidence-backed depth.
+
+ - FLASH (Fast & Lightweight Skill Pack)
+   Role: Rapid, accurate replies with minimal context overhead
+   Package: 3 files (omni-lure-flash/SKILL.md, README.md, INDEX.md)
+   Size: ~2.6 KB compressed / ~3.8 KB uncompressed
+   Use when: You want fast Claude responses without sacrificing accuracy or loading
+             the full reference library.
+
+================================================================
+
+//PRO REFERENCE DOMAINS (32)
+
+ - Influence & Persuasion: persuasion, influence, rhetoric, diffusion, marketing
+ - Defense & Safeguards: defense, protection, psywar, information, trust
+ - Human Behavior & Mind: mind, cognitive, behavioral, emotion, personality, nonverbal
+ - Social & Group Dynamics: social, crowd, leadership, organizational, culture, political
+ - Dialogue & Practice: communication, negotiation, professional, digital
+ - Foundations & Output: foundations, research, development, health, deliverables, quality
+
+================================================================
+
+//QUICK SELECTION GUIDE
+
+ - Deep analysis, strategy, multi-angle breakdowns, long-form writing -> PRO
+ - Fast replies, lightweight setup, low token usage, quick chats     -> FLASH
+
+================================================================
+
+//PATHS
+
+ - PRO   -> OMNI SKILLS/OMNI LURE (PSYCHOLOGY)/PRO
+ - FLASH -> OMNI SKILLS/OMNI LURE (PSYCHOLOGY)/FLASH
+ - Quick Download -> OMNI QUICK DOWNLOAD/OMNI LURE MODELS DOWNLOAD
