@@ -11,7 +11,9 @@ const SUITES = [
   ['LURE', 'Psychology, persuasion, negotiation and defense.', [
     ['PRO', 'Deep analysis, strategy and long-form writing'], ['FLASH', 'Fast replies with low token use']]],
   ['KATHA', 'Pinoy animation: narrated story and mystery videos.', [
-    ['SPARK', 'Quick, light 2D story videos with low token use'], ['STUDIO', 'Narrated mystery videos with 2D characters in 3D worlds']]]
+    ['SPARK', 'Quick, light 2D story videos with low token use'], ['STUDIO', 'Narrated mystery videos with 2D characters in 3D worlds']]],
+  ['PEAK', 'Visual staging for screenshots and UI presentations.', [
+    ['PRO', 'Layered 3D screenshot layouts, isometric UI collages and hero shots']]]
 ]
 
 const FAQS = [

@@ -6,7 +6,8 @@ const FAMILIES = [
   ['ULTRA', 'Skills for code.'],
   ['MAX', 'Skills for research.'],
   ['LURE', 'Skills for psychology and communication.'],
-  ['KATHA', 'Skills for Pinoy animation.']
+  ['KATHA', 'Skills for Pinoy animation.'],
+  ['PEAK', 'Skills for visual staging.']
 ]
 const size = n => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.ceil(n / 1024) + ' KB'
 const day = d => new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
