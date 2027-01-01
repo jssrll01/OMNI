@@ -1,0 +1,6 @@
+OMNI EDU MAX — PROJECT SET UP INSTRUCTION
+=========================================
+1. Open your Claude Project or chat environment.
+2. Upload the latest OMNI_EDU_MAX_Vx.x.x.zip from MAX VERSIONS/.
+3. Paste the contents of MAX PROMPT/PROMPT.txt into your Project Instructions.
+4. Use for high-stakes problem sets, exams, and multi-discipline fact/logic verification.

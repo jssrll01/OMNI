@@ -1,0 +1,6 @@
+OMNI EDGE PRO — PROJECT SET UP INSTRUCTION
+==========================================
+1. Open your Claude Project or chat environment.
+2. Upload the latest OMNI_EDGE_PRO_Vx.x.x.zip from PRO VERSIONS/.
+3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
+4. Specify target audience, voice, and intensity level when submitting text.

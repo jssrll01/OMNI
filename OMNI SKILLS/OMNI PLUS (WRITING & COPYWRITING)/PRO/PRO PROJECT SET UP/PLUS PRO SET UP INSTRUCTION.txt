@@ -1,4 +1,6 @@
-OMNI PLUS PRO — PROJECT SET UP INSTRUCTIONS
-1. Unzip PLUS_PRO_V*.zip.
-2. Upload the skill files (SKILL.md, INDEX.md, references/, etc.) to your Claude Project knowledge.
-3. Paste the contents of PRO PROMPT/PROMPT.txt into the Project custom instructions.
+OMNI PLUS PRO — PROJECT SET UP INSTRUCTION
+==========================================
+1. Open your Claude Project or chat environment.
+2. Upload the latest OMNI_PLUS_PRO_Vx.x.x.zip from PRO VERSIONS/.
+3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
+4. Specify your audience, offer or topic, channel, and desired call to action.

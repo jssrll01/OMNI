@@ -1,0 +1,3 @@
+OMNI NEO (PROMPT, SKILL & AGENT ENGINEERING) — MODELS LIST
+==========================================================
+1. PRO — Prompt design, modular skill architecture, system directives, and agent workflow engineering.

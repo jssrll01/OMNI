@@ -1,0 +1,5 @@
+OMNI EDU (QUESTIONNAIRE & VERIFICATION) — MODELS LIST
+=====================================================
+1. PRO     — Structured question intake, step-by-step analysis, and verified answers.
+2. MAX     — Deep multi-discipline verification, misconception checks, and trap detection.
+3. PRO MAX — Full exam/questionnaire audit combining PRO clarity with MAX verification rigor.

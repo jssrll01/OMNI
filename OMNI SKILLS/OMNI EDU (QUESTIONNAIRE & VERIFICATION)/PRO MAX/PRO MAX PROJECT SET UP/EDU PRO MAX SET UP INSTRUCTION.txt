@@ -1,0 +1,6 @@
+OMNI EDU PRO MAX — PROJECT SET UP INSTRUCTION
+=============================================
+1. Open your Claude Project or chat environment.
+2. Upload the latest OMNI_EDU_PRO_MAX_Vx.x.x.zip from PRO MAX VERSIONS/.
+3. Paste the contents of PRO MAX PROMPT/PROMPT.txt into your Project Instructions.
+4. Submit single questions or full questionnaires for complete audit, trap detection, and final answer keys.

@@ -26,6 +26,8 @@ General-purpose prompts work for quick questions, but serious work requires stri
 - **OMNI PEAK (VISUAL STAGING)** — Visual staging, scene composition, camera framing, depth layering, subject blocking, lighting direction, and shot-by-shot staging specs (`PRO`).
 - **OMNI EDGE (HUMANIZER)** — Natural-voice rewriting, tone calibration, and human-like text refinement (`LITE`, `PRO`).
 - **OMNI EDU (QUESTIONNAIRE & VERIFICATION)** — Multi-discipline question intake, analysis, verification, trap detection, misconception checks, and structured answer delivery (`PRO`, `MAX`, `PRO MAX`).
+- **OMNI PLUS (WRITING & COPYWRITING)** — Writing, copywriting, and structured content creation (`PRO`).
+- **OMNI NEO (PROMPT, SKILL & AGENT ENGINEERING)** — Prompt design, modular skill architecture, and agent engineering (`PRO`).
 
 ---
 
@@ -34,49 +36,59 @@ General-purpose prompts work for quick questions, but serious work requires stri
 ```text
 OMNI/
 ├── OMNI SKILLS/
-│   ├── OMNI ULTRA (CODE)/                        # Programming & Software Engineering (Claude)
+│   ├── OMNI ULTRA (CODE)/                               # Programming & Software Engineering (Claude)
 │   │   ├── PRIME/
 │   │   ├── APEX/
 │   │   ├── CORE/
 │   │   ├── MINI/
 │   │   └── NANO/
-│   ├── OMNI MAX (RESEARCH)/                      # Research (Claude)
+│   ├── OMNI MAX (RESEARCH)/                             # Research (Claude)
 │   │   ├── ALPHA/
 │   │   ├── ELITE/
 │   │   ├── BASE/
 │   │   ├── LITE/
 │   │   └── MICRO/
-│   ├── OMNI LURE (PSYCHOLOGY)/                   # Psychology, Influence & Defense (Claude)
+│   ├── OMNI LURE (PSYCHOLOGY)/                          # Psychology, Influence & Defense (Claude)
 │   │   ├── PRO/
 │   │   ├── FLASH/
 │   │   └── MODELS LIST.txt
-│   ├── OMNI KATHA (PINOY ANIMATION)/             # Pinoy 2D-in-3D Animated Mystery Stories (Claude)
+│   ├── OMNI KATHA (PINOY ANIMATION)/                    # Pinoy 2D-in-3D Animated Mystery Stories (Claude)
 │   │   ├── STUDIO/
 │   │   ├── SPARK/
 │   │   ├── PROMPT TEMPLATE/
 │   │   └── MODELS LIST.txt
-│   ├── OMNI PEAK (VISUAL STAGING)/               # Visual Staging & Composition (Claude)
+│   ├── OMNI PEAK (VISUAL STAGING)/                      # Visual Staging & Composition (Claude)
 │   │   ├── PRO/
 │   │   ├── PROMPT TEMPLATE/
 │   │   └── MODELS LIST.txt
-│   ├── OMNI EDGE (HUMANIZER)/                    # Humanizer & Natural-Voice Rewriting (Claude)
+│   ├── OMNI EDGE (HUMANIZER)/                           # Humanizer & Natural-Voice Rewriting (Claude)
 │   │   ├── LITE/
 │   │   ├── PRO/
 │   │   ├── PROMPT TEMPLATE/
 │   │   └── MODELS LIST.txt
-│   ├── OMNI EDU (QUESTIONNAIRE & VERIFICATION)/  # Questionnaire Analysis & Verification (Claude)
+│   ├── OMNI EDU (QUESTIONNAIRE & VERIFICATION)/         # Questionnaire Analysis & Verification (Claude)
 │   │   ├── PRO/
 │   │   ├── MAX/
 │   │   ├── PRO MAX/
 │   │   ├── PROMPT TEMPLATE/
 │   │   └── MODELS LIST.txt
-│   ├── README.md                                 # Repository overview & quick commands
-│   └── INTRODUCTION.md                           # System philosophy
-└── OMNI QUICK DOWNLOAD/                          # Latest packaged download zips per suite
+│   ├── OMNI PLUS (WRITING & COPYWRITING)/               # Writing & Copywriting (Claude)
+│   │   ├── PRO/
+│   │   ├── PROMPT TEMPLATE/
+│   │   └── MODELS LIST.txt
+│   ├── OMNI NEO (PROMPT, SKILL & AGENT ENGINEERING)/    # Prompt, Skill & Agent Engineering (Claude)
+│   │   ├── PRO/
+│   │   ├── PROMPT TEMPLATE/
+│   │   └── MODELS LIST.txt
+│   ├── README.md                                        # Repository overview & quick commands
+│   └── INTRODUCTION.md                                  # System philosophy
+└── OMNI QUICK DOWNLOAD/                                 # Latest packaged download zips per suite
     ├── OMNI ULTRA MODELS DOWNLOAD/
     ├── OMNI MAX MODELS DOWNLOAD/
     ├── OMNI LURE MODELS DOWNLOAD/
     ├── OMNI KATHA MODELS DOWNLOAD/
     ├── OMNI PEAK (VISUAL STAGING)/
     ├── OMNI EDGE MODELS DOWNLOAD/
-    └── OMNI EDU MODELS DOWNLOAD/
+    ├── OMNI EDU MODELS DOWNLOAD/
+    ├── OMNI PLUS MODELS DOWNLOAD/
+    └── OMNI NEO MODELS DOWNLOAD/

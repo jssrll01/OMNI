@@ -1,0 +1,6 @@
+OMNI EDGE LITE — PROJECT SET UP INSTRUCTION
+===========================================
+1. Open your Claude Project or chat environment.
+2. Upload the latest OMNI_EDGE_LITE_Vx.x.x.zip from LITE VERSIONS/.
+3. Paste the contents of LITE PROMPT/PROMPT.txt into your Project Instructions.
+4. Confirm EDGE LITE rules are active before submitting text to humanize.

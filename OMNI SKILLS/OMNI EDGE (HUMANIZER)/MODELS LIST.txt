@@ -1,0 +1,4 @@
+OMNI EDGE (HUMANIZER) — MODELS LIST
+====================================
+1. LITE — Fast, lightweight natural-voice rewriting and de-AI polish.
+2. PRO  — Deep tone calibration, rhythm variation, and human-like text refinement.

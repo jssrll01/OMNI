@@ -1,0 +1,6 @@
+OMNI EDU PRO — PROJECT SET UP INSTRUCTION
+=========================================
+1. Open your Claude Project or chat environment.
+2. Upload the latest OMNI_EDU_PRO_Vx.x.x.zip from PRO VERSIONS/.
+3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
+4. Submit questions clearly (multiple choice, problem sets, or short answer) for verified breakdown.
