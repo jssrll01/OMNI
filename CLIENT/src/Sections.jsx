@@ -13,7 +13,14 @@ const SUITES = [
   ['KATHA', 'Pinoy animation: narrated story and mystery videos.', [
     ['SPARK', 'Quick, light 2D story videos with low token use'], ['STUDIO', 'Narrated mystery videos with 2D characters in 3D worlds']]],
   ['PEAK', 'Visual staging for screenshots and UI presentations.', [
-    ['PRO', 'Layered 3D screenshot layouts, isometric UI collages and hero shots']]]
+    ['PRO', 'Layered 3D screenshot layouts, isometric UI collages and hero shots']]],
+  ['EDGE', 'Humanizer: natural rewriting at your chosen writing level.', [
+    ['LITE', 'Fast, concise rewrites that strip obvious AI phrasing with low token use'],
+    ['PRO', 'Deep rewrites of structure, rhythm and tone that keep the exact meaning']]],
+  ['EDU', 'Questionnaire solving and verification.', [
+    ['PRO', 'Fast, direct answers with light checks and low token use'],
+    ['MAX', 'Full research, source cross-checks and step-by-step reasoning'],
+    ['PRO MAX', 'Deep research plus a second verification pass for traps and edge cases']]]
 ]
 
 const FAQS = [
