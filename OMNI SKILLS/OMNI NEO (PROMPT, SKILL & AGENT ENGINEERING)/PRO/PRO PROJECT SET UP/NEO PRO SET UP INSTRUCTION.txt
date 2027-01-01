@@ -1,0 +1,4 @@
+OMNI NEO PRO — PROJECT SET UP INSTRUCTIONS
+1. Unzip NEO_PRO_V*.zip.
+2. Upload the skill files (SKILL.md, INDEX.md, references/, etc.) to your Claude Project knowledge.
+3. Paste the contents of PRO PROMPT/PROMPT.txt into the Project custom instructions.

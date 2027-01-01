@@ -1,0 +1,25 @@
+# Multi-agent handoff
+
+The receiver must be able to act without the earlier chat.
+For small tasks delete unused fields; mark unknowns as assumptions.
+
+```
+TASK ID:
+PARENT TASK ID:
+FROM AGENT:
+TO AGENT:
+STATUS:
+OBJECTIVE:
+RELEVANT CONTEXT:
+INPUT ARTIFACTS:
+COMPLETED WORK:
+FACTS AND EVIDENCE:
+ASSUMPTIONS:
+UNRESOLVED QUESTIONS:
+CONSTRAINTS:
+REQUIRED NEXT ACTION:
+EXPECTED OUTPUT:
+VALIDATION REQUIREMENTS:
+ERRORS OR WARNINGS:
+HANDOFF NOTES:
+```
