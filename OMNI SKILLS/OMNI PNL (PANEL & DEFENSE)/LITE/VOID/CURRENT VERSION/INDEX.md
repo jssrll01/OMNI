@@ -1,0 +1,10 @@
+# Index
+- `INDEX.md`
+- `README.md`
+- `SKILL.md`
+- `evals/test-prompts.md`
+- `references/answers-and-holding-lines.md`
+- `references/guardrails.md`
+- `references/intake.md`
+- `references/output-contract.md`
+- `references/quick-outline.md`
