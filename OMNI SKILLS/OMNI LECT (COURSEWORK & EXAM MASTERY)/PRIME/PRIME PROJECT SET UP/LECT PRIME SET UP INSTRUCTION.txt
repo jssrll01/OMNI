@@ -1,0 +1,28 @@
+OMNI LECT PRIME — PROJECT SET UP INSTRUCTION
+============================================
+Suite: OMNI LECT (COURSEWORK & EXAM MASTERY)
+Model: PRIME
+Archive: omni-lect-prime.zip
+
+1. SETUP STEPS
+   a. Open your Claude Project (or start a dedicated chat session).
+   b. Upload the latest omni-lect-prime.zip from:
+      OMNI LECT (COURSEWORK & EXAM MASTERY)/PRIME/PRIME VERSIONS/
+   c. Copy the entire contents of PRIME PROMPT/PROMPT.txt and paste it into your Project Instructions.
+   d. Save the project and verify with: "Confirm OMNI LECT PRIME is active."
+
+2. ARCHIVE CONTENTS TO EXPECT
+   - SKILL.md
+   - references/intake.md, output-contracts.md, grounding.md, guardrails.md
+   - references/syllabus-mapping.md
+   - templates/prerequisite-map.md, templates/course-state.md
+   - scripts/prereq_order.py
+   - tests/test-prompts.md, README.md, INDEX.md
+
+3. HOW TO USE EFFECTIVELY
+   - Upload or paste your course syllabus, unit list, exam weights, and calendar dates.
+   - Use scripts/prereq_order.py when ordering topics with complex prerequisite dependencies.
+   - Maintain templates/course-state.md across the semester to track mastery status per unit.
+
+4. RULES
+   - Keep only one OMNI LECT tier zip uploaded per project.

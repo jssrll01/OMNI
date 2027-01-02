@@ -1,3 +1,8 @@
 OMNI NEO (PROMPT, SKILL & AGENT ENGINEERING) — MODELS LIST
 ==========================================================
-1. PRO — Prompt design, modular skill architecture, system directives, and agent workflow engineering.
+Suite Focus: System prompt design, modular AI skill pack architecture, versioned directive libraries, and multi-step agent workflow engineering.
+
+1. NEO PRO
+   - Tier: Flagship Engineering Architecture
+   - Best For: Designing Claude/Gemini system prompts, OMNI-grade modular skill packs, SKILL.md architectures, agent loops, tool-use contracts, and evaluation rubrics.
+   - Core Capabilities: Role boundary design, deterministic output schemas, conflict/ambiguity auditing, token-efficiency compression, edge-case guardrails, and testable prompt specifications.

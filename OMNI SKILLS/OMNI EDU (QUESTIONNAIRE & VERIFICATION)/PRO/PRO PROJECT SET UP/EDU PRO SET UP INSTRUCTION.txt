@@ -1,6 +1,20 @@
 OMNI EDU PRO — PROJECT SET UP INSTRUCTION
 =========================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_EDU_PRO_Vx.x.x.zip from PRO VERSIONS/.
-3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
-4. Submit questions clearly (multiple choice, problem sets, or short answer) for verified breakdown.
+Suite: OMNI EDU (QUESTIONNAIRE & VERIFICATION)
+Model: PRO
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI EDU (QUESTIONNAIRE & VERIFICATION)/PRO/PRO VERSIONS/OMNI_EDU_PRO_Vx.x.x.zip
+3. Copy the full contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
+4. Save and confirm with: "Confirm OMNI EDU PRO is active."
+
+HOW TO USE
+- Paste one or more questions (multiple choice, true/false, calculation, or short answer).
+- Optionally include your attempted answer if you want it checked step-by-step.
+- Specify subject or level if the wording is domain-specific.
+
+RULES
+- Use only one active EDU model tier per project.
+- Keep your uploaded zip synced to the latest semantic version.

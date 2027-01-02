@@ -1,4 +1,17 @@
 OMNI EDGE (HUMANIZER) — MODELS LIST
 ====================================
-1. LITE — Fast, lightweight natural-voice rewriting and de-AI polish.
-2. PRO  — Deep tone calibration, rhythm variation, and human-like text refinement.
+Suite Focus: Natural-voice rewriting, tone calibration, cadence repair, and human-like text refinement for Claude workflows.
+
+1. EDGE LITE
+   - Tier: Lightweight / Fast Pass
+   - Best For: Quick edits, short-form posts, emails, captions, and drafts that only need stiff or robotic phrasing stripped out.
+   - Core Capabilities: Cliché removal, filler-word trimming, active-voice tightening, and fast natural-flow cleanup while keeping original meaning locked.
+
+2. EDGE PRO
+   - Tier: Full-Depth / Precision Calibration
+   - Best For: Long-form articles, essays, landing pages, scripts, proposals, and high-visibility writing where authentic human voice matters most.
+   - Core Capabilities: Sentence-rhythm variation, structural pacing, register matching (conversational, editorial, academic, persuasive), burstiness balancing, and zero-fluff fidelity checks.
+
+Quick Selection Guide:
+- Need a fast cleanup in one pass? Use EDGE LITE.
+- Need indistinguishable human voice, strict tone matching, or full structural rewrite? Use EDGE PRO.

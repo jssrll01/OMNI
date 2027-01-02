@@ -1,0 +1,25 @@
+OMNI LECT LITE — PROJECT SET UP INSTRUCTION
+===========================================
+Suite: OMNI LECT (COURSEWORK & EXAM MASTERY)
+Model: LITE
+Archive: omni-lect-lite.zip
+
+1. SETUP STEPS
+   a. Open your Claude Project (or start a dedicated chat session).
+   b. Upload the latest omni-lect-lite.zip from:
+      OMNI LECT (COURSEWORK & EXAM MASTERY)/LITE/LITE VERSIONS/
+   c. Copy the entire contents of LITE PROMPT/PROMPT.txt and paste it into your Project Instructions.
+   d. Save the project and verify with: "Confirm OMNI LECT LITE is active."
+
+2. ARCHIVE CONTENTS TO EXPECT
+   - SKILL.md
+   - references/intake.md, output-contracts.md, grounding.md, guardrails.md
+   - references/digest.md
+   - templates/review-sheet.md
+   - tests/test-prompts.md, README.md, INDEX.md
+
+3. HOW TO USE EFFECTIVELY
+   - Paste a chapter, article, or lecture handout to receive a compact, grounded digest and review/formula sheet.
+
+4. RULES
+   - Keep only one OMNI LECT tier zip uploaded per project.

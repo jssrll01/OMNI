@@ -1,0 +1,38 @@
+OMNI LECT (COURSEWORK & EXAM MASTERY) — FULL PROMPT TEMPLATES
+=============================================================
+
+// 1. LECT PRIME — SYLLABUS & PREREQUISITE MAP
+[COURSE NAME]:
+[SYLLABUS / UNIT LIST]:
+[Paste syllabus or unit breakdown here]
+[GRADING WEIGHTS & EXAM DATES]:
+[REQUIRED OUTPUT]: Map the full course ROI, order topics by prerequisite dependency, and initialize a course-state tracker.
+
+// 2. LECT CORE — LECTURE-TO-NOTES CONVERSION
+[COURSE & LECTURE TITLE]:
+[RAW TRANSCRIPT / SLIDES / NOTES]:
+[Paste raw material here]
+[REQUIRED OUTPUT]: Convert into clean hierarchical notes with core ideas, exact source definitions, mechanisms, and active-recall synthesis cues.
+
+// 3. LECT CORE — FEYNMAN MENTAL MODEL CHECK
+[CONCEPT]:
+[SOURCE EXCERPT]:
+[MY CURRENT UNDERSTANDING]:
+[REQUIRED OUTPUT]: Break down from first principles, pinpoint hidden knowledge gaps, and prompt me to teach it back clearly.
+
+// 4. LECT DRILL — SM-2 SPACED-REPETITION DECK
+[UNIT / TOPIC]:
+[SOURCE NOTES]:
+[Paste notes here]
+[REQUIRED OUTPUT]: Generate atomic retrieval prompts formatted for SM-2 scheduling with initial interval, ease factor, and repetition tracking.
+
+// 5. LECT DRILL — TIMED MOCK EXAM & ERROR DIAGNOSTIC
+[UNIT / SYLLABUS COVERAGE]:
+[TIME LIMIT & QUESTION FORMAT]:
+[REQUIRED OUTPUT]: Generate a syllabus-matched timed mock exam with a separated answer key. After I submit my answers, separate conceptual gaps from careless execution errors and log them in a mock-exam error log.
+
+// 6. LECT LITE — FAST CHAPTER DIGEST & FORMULA SHEET
+[CHAPTER / HANDOUT TITLE]:
+[SOURCE TEXT]:
+[Paste chapter text here]
+[REQUIRED OUTPUT]: Produce a compact, strictly source-grounded chapter digest, key-term list, and formula/review sheet.

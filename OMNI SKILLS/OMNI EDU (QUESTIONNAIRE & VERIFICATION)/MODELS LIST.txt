@@ -1,5 +1,23 @@
 OMNI EDU (QUESTIONNAIRE & VERIFICATION) — MODELS LIST
 =====================================================
-1. PRO     — Structured question intake, step-by-step analysis, and verified answers.
-2. MAX     — Deep multi-discipline verification, misconception checks, and trap detection.
-3. PRO MAX — Full exam/questionnaire audit combining PRO clarity with MAX verification rigor.
+Suite Focus: Multi-discipline question intake, independent solving, trap detection, misconception checks, and verified answer delivery.
+
+1. EDU PRO
+   - Tier: Standard Verification & Clear Breakdown
+   - Best For: Daily homework, study guides, quizzes, short-answer items, and single-problem walkthroughs.
+   - Core Capabilities: Question parsing, step-by-step solving, independent final check, and clean final answer formatting.
+
+2. EDU MAX
+   - Tier: Deep Rigor & Trap Detection
+   - Best For: High-stakes exams, tricky multiple-choice sets, logic/math problems, and misconception-heavy subjects.
+   - Core Capabilities: Distractor elimination, premise/edge-case auditing, misconception exposure, and multi-method cross-verification.
+
+3. EDU PRO MAX
+   - Tier: Full Audit & Answer-Key Engine
+   - Best For: Complete questionnaires, full practice exams, bulk review sheets, and critical accuracy checks where both speed and depth matter.
+   - Core Capabilities: Full batch intake, independent verification per item, distractor reasoning, trap flags, confidence checks, and a consolidated final answer key.
+
+Quick Selection Guide:
+- Single question or fast study walkthrough? Use EDU PRO.
+- Tricky item or high-stakes verification? Use EDU MAX.
+- Entire questionnaire or exam requiring full audit + answer key? Use EDU PRO MAX.

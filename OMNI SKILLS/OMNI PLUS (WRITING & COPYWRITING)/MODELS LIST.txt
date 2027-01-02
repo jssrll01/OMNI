@@ -1,3 +1,8 @@
 OMNI PLUS (WRITING & COPYWRITING) — MODELS LIST
 ===============================================
-1. PRO — Structured long-form writing, high-converting copywriting, hooks, and content creation.
+Suite Focus: Structured long-form writing, conversion-driven copywriting, hooks, landing pages, product descriptions, email sequences, and brand-aligned content.
+
+1. PLUS PRO
+   - Tier: Flagship Writing & Copywriting Engine
+   - Best For: Sales pages, ad copy, product listings, email funnels, video/social scripts, newsletters, thought-leadership posts, and long-form guides.
+   - Core Capabilities: Hook engineering, value-proposition clarity, objection handling, scannable formatting, brand-voice consistency, and high-clarity CTA design.

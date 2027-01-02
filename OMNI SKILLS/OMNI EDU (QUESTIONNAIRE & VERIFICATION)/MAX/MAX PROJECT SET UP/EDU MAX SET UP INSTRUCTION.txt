@@ -1,6 +1,19 @@
 OMNI EDU MAX — PROJECT SET UP INSTRUCTION
 =========================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_EDU_MAX_Vx.x.x.zip from MAX VERSIONS/.
-3. Paste the contents of MAX PROMPT/PROMPT.txt into your Project Instructions.
-4. Use for high-stakes problem sets, exams, and multi-discipline fact/logic verification.
+Suite: OMNI EDU (QUESTIONNAIRE & VERIFICATION)
+Model: MAX
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI EDU (QUESTIONNAIRE & VERIFICATION)/MAX/MAX VERSIONS/OMNI_EDU_MAX_Vx.x.x.zip
+3. Copy the full contents of MAX PROMPT/PROMPT.txt into your Project Instructions.
+4. Save and confirm with: "Confirm OMNI EDU MAX is active."
+
+HOW TO USE
+- Submit exam-style questions, dense multiple-choice items, proofs, or conceptual checks.
+- Request explicit distractor analysis or misconception warnings whenever needed.
+
+RULES
+- Keep only EDU MAX loaded in this project.
+- Replace older version zips when upgrading.

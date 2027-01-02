@@ -1,6 +1,21 @@
 OMNI NEO PRO — PROJECT SET UP INSTRUCTION
 =========================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_NEO_PRO_Vx.x.x.zip from PRO VERSIONS/.
-3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
-4. Provide your target model, task scope, and constraints when designing prompts, skills, or agents.
+Suite: OMNI NEO (PROMPT, SKILL & AGENT ENGINEERING)
+Model: PRO
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI NEO (PROMPT, SKILL & AGENT ENGINEERING)/PRO/PRO VERSIONS/OMNI_NEO_PRO_Vx.x.x.zip
+3. Copy the full contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
+4. Save and confirm with: "Confirm OMNI NEO PRO is active."
+
+HOW TO USE
+When requesting a prompt, skill, or agent, specify:
+- Target Model / Platform: (e.g., Claude Projects, Claude Code, Gemini, API agent)
+- Deliverable Type: (single prompt / multi-file skill pack / agent spec / prompt audit)
+- Core Goal & Inputs: what it receives and what it must output
+- Hard Constraints: tone, formatting, forbidden behaviors, token limits, or tool rules
+
+RULES
+- Keep only the latest OMNI_NEO_PRO_Vx.x.x.zip uploaded.

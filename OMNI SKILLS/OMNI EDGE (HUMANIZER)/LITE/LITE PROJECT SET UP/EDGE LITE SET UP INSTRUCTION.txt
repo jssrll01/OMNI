@@ -1,6 +1,22 @@
 OMNI EDGE LITE — PROJECT SET UP INSTRUCTION
 ===========================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_EDGE_LITE_Vx.x.x.zip from LITE VERSIONS/.
-3. Paste the contents of LITE PROMPT/PROMPT.txt into your Project Instructions.
-4. Confirm EDGE LITE rules are active before submitting text to humanize.
+Suite: OMNI EDGE (HUMANIZER)
+Model: LITE
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI EDGE (HUMANIZER)/LITE/LITE VERSIONS/OMNI_EDGE_LITE_Vx.x.x.zip
+3. Copy the full contents of LITE PROMPT/PROMPT.txt and paste it into your Project Instructions (or first system message).
+4. Save the project and confirm the setup with: "Confirm OMNI EDGE LITE is active."
+
+HOW TO USE
+- Paste your draft directly and optionally add:
+  * Tone: (e.g., casual, clear professional, warm, direct)
+  * Length: (keep same / tighten / expand slightly)
+  * Keep exact terms: (list any names, stats, or phrases not to alter)
+
+RULES
+- Never mix EDGE LITE and EDGE PRO archives inside the same project.
+- Keep only one active skill zip uploaded per project.
+- When updating, replace the old zip and refresh Project Instructions from the latest PROMPT.txt.

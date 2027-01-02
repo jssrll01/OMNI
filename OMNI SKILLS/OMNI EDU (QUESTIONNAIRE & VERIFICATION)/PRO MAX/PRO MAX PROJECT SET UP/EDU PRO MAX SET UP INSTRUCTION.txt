@@ -1,6 +1,20 @@
 OMNI EDU PRO MAX — PROJECT SET UP INSTRUCTION
 =============================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_EDU_PRO_MAX_Vx.x.x.zip from PRO MAX VERSIONS/.
-3. Paste the contents of PRO MAX PROMPT/PROMPT.txt into your Project Instructions.
-4. Submit single questions or full questionnaires for complete audit, trap detection, and final answer keys.
+Suite: OMNI EDU (QUESTIONNAIRE & VERIFICATION)
+Model: PRO MAX
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI EDU (QUESTIONNAIRE & VERIFICATION)/PRO MAX/PRO MAX VERSIONS/OMNI_EDU_PRO_MAX_Vx.x.x.zip
+3. Copy the full contents of PRO MAX PROMPT/PROMPT.txt into your Project Instructions.
+4. Save and confirm with: "Confirm OMNI EDU PRO MAX is active."
+
+HOW TO USE
+- Upload or paste full questionnaires, multi-part exams, or mixed-discipline review sets.
+- Specify output mode if desired:
+  * Full Audit (step-by-step + traps + distractors + answer key)
+  * Compact Key (verified answer key + brief rationale + trap flags only)
+
+RULES
+- Keep only EDU PRO MAX loaded in this project.

@@ -1,0 +1,53 @@
+OMNI TURBO (STUDENT ASSISTANT) — MODELS LIST
+============================================
+Suite Focus: Fast, practical, everyday academic survival and momentum — homework walkthroughs, independent answer checking, exam reviewers, chapter compression, plain-language concept simplification, active-recall flashcards, study triage/timetables, last-minute cram sheets, and early thesis/project outlines.
+
+Out of Scope:
+- Full-semester syllabus architecture, prerequisite chains, SM-2 spaced repetition, and longitudinal course mastery -> Route to OMNI LECT.
+- Live thesis defense, hostile panel simulation, and oral rebuttal prep -> Route to OMNI PNL.
+- High-level non-academic systems strategy and decision matrices -> Route to OMNI ASTRA.
+
+----------------------------------------------------------------------
+1. TURBO BOOST
+   - Archive: omni-turbo-boost.zip
+   - Tier: Deep Review, Problem Solving & Outlines
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, guardrails.md
+     * references/homework-solver.md
+     * references/reviewer-compression.md
+     * references/writing-and-outlines.md
+     * templates/reviewer.md, templates/outline.md
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Full exam reviewers, complete chapter summaries, step-by-step math/science solutions, and early thesis/project outlines.
+
+2. TURBO PACE
+   - Archive: omni-turbo-pace.zip
+   - Tier: Daily Study, Checks, Flashcards & Triage
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, guardrails.md
+     * references/answer-checker.md
+     * references/concept-simplifier.md
+     * references/flashcards.md
+     * references/study-triage.md
+     * templates/flashcard-table.md, templates/exam-week-timetable.md
+     * scripts/triage.py, scripts/check_cards.py
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Quick homework checks (independent solve first), plain-language concept simplification, active-recall flashcards, and exam-week study timetables.
+
+3. TURBO CRAM
+   - Archive: omni-turbo-cram.zip
+   - Tier: Rapid Last-Minute Prep
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, guardrails.md
+     * references/cram-sheets.md
+     * references/rapid-quiz.md
+     * references/cram-plan.md
+     * templates/cram-sheet.md
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Last-minute 1-page cram cheat sheets, key-term highlights, rapid-fire practice quizzes, and emergency time-boxed cram plans.
+
+----------------------------------------------------------------------
+QUICK SELECTION GUIDE
+- Need full reviewers, step-by-step math/science solutions, or project outlines? -> TURBO BOOST
+- Need homework answer checks, flashcards, simplified explanations, or study timetables? -> TURBO PACE
+- Exam is soon and you need a 1-page cheat sheet, rapid quiz, or cram plan? -> TURBO CRAM

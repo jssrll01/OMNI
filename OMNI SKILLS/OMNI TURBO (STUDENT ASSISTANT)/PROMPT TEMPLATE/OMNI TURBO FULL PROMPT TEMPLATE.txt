@@ -1,0 +1,53 @@
+OMNI TURBO (STUDENT ASSISTANT) — FULL PROMPT TEMPLATES
+======================================================
+
+// 1. TURBO BOOST — STEP-BY-STEP HOMEWORK SOLVER
+[SUBJECT / COURSE]:
+[PROBLEM STATEMENT]:
+[GIVEN VALUES & UNITS]:
+[REQUIRED OUTPUT]: Solve step by step, track units/sig figs, and verify the final answer independently before concluding.
+
+// 2. TURBO BOOST — FULL EXAM REVIEWER / CHAPTER COMPRESSION
+[SUBJECT & CHAPTER]:
+[EXAM FORMAT]: (MCQ / Problem Solving / Essay / Mixed)
+[SOURCE NOTES OR TEXT]:
+[Paste chapter text or handout here]
+[REQUIRED OUTPUT]: Build a structured exam reviewer covering key definitions, formulas, comparisons, core mechanisms, and likely exam traps.
+
+// 3. TURBO BOOST — THESIS / PROJECT OUTLINE
+[TOPIC / TITLE]:
+[REQUIRED SECTIONS]:
+[PAGE / WORD TARGET]:
+[DEADLINE]:
+[REQUIRED OUTPUT]: Create a logical outline with actionable sub-points and evidence placeholders for each section.
+
+// 4. TURBO PACE — INDEPENDENT ANSWER CHECK
+[QUESTION]:
+[MY ATTEMPTED SOLUTION]:
+[REQUIRED OUTPUT]: Solve independently step by step first, then compare with my attempt. Identify whether any error is conceptual or careless, and show the clean fix.
+
+// 5. TURBO PACE — CONCEPT SIMPLIFICATION
+[TOPIC / CONCEPT]:
+[MY LEVEL]: (High School / 1st Year College / Beginner)
+[WHAT CONFUSES ME MOST]:
+[REQUIRED OUTPUT]: Explain in plain language with one concrete analogy and one short worked example.
+
+// 6. TURBO PACE — ACTIVE-RECALL FLASHCARDS
+[SUBJECT / UNIT]:
+[TARGET CARD COUNT]:
+[NOTES]:
+[Paste notes here]
+[REQUIRED OUTPUT]: Generate an atomic Q&A flashcard table focused strictly on testable retrieval.
+
+// 7. TURBO PACE — EXAM-WEEK STUDY TIMETABLE
+[SUBJECTS & EXAM DATES]:
+[CONFIDENCE LEVEL PER SUBJECT (1-5)]:
+[DAILY AVAILABLE HOURS]:
+[REQUIRED OUTPUT]: Build a prioritized exam-week study timetable allocating more time to high-weight, low-confidence topics.
+
+// 8. TURBO CRAM — 1-PAGE CHEAT SHEET + RAPID QUIZ
+[SUBJECT / TOPICS]:
+[TIME LEFT BEFORE EXAM]:
+[SOURCE MATERIAL]:
+[Paste notes here]
+[REQUIRED OUTPUT]: Produce (1) a dense 1-page cram cheat sheet, (2) a rapid-fire practice quiz with a separated answer key, and (3) a time-boxed cram plan.

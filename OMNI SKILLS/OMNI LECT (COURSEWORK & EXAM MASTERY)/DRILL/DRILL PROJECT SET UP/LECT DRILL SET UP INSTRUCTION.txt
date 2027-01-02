@@ -1,0 +1,30 @@
+OMNI LECT DRILL — PROJECT SET UP INSTRUCTION
+============================================
+Suite: OMNI LECT (COURSEWORK & EXAM MASTERY)
+Model: DRILL
+Archive: omni-lect-drill.zip
+
+1. SETUP STEPS
+   a. Open your Claude Project (or start a dedicated chat session).
+   b. Upload the latest omni-lect-drill.zip from:
+      OMNI LECT (COURSEWORK & EXAM MASTERY)/DRILL/DRILL VERSIONS/
+   c. Copy the entire contents of DRILL PROMPT/PROMPT.txt and paste it into your Project Instructions.
+   d. Save the project and verify with: "Confirm OMNI LECT DRILL is active."
+
+2. ARCHIVE CONTENTS TO EXPECT
+   - SKILL.md
+   - references/intake.md, output-contracts.md, grounding.md, guardrails.md
+   - references/spaced-repetition.md
+   - references/mock-exams.md
+   - references/diagnostics.md
+   - templates/mock-exam-error-log.md, templates/course-state.md
+   - scripts/sm2.py
+   - tests/test-prompts.md, README.md, INDEX.md
+
+3. HOW TO USE EFFECTIVELY
+   - Submit completed notes or units for SM-2 spaced-repetition flashcards (backed by scripts/sm2.py).
+   - Request timed mock exams matched to your course rubric/difficulty.
+   - Paste your graded answers to log errors in templates/mock-exam-error-log.md and diagnose weak spots.
+
+4. RULES
+   - Keep only one OMNI LECT tier zip uploaded per project.

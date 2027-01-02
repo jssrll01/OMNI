@@ -1,0 +1,60 @@
+OMNI LECT (COURSEWORK & EXAM MASTERY) — MODELS LIST
+===================================================
+Suite Focus: Structured coursework mastery and long-term retention — transforming raw lectures, dense textbooks, PDFs, and messy class notes into a cohesive learning system with prerequisite chains, mental models, Feynman breakdowns, SM-2 spaced repetition, timed mock exams, and weak-spot diagnostics.
+
+Out of Scope:
+- Quick one-off homework shortcuts and emergency cram sheets -> Route to OMNI TURBO.
+- Live thesis defense, hostile panel simulation, and oral rebuttal prep -> Route to OMNI PNL.
+
+----------------------------------------------------------------------
+1. LECT PRIME
+   - Archive: omni-lect-prime.zip
+   - Tier: Full-Semester Mastery Architecture
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, grounding.md, guardrails.md
+     * references/syllabus-mapping.md
+     * templates/prerequisite-map.md, templates/course-state.md
+     * scripts/prereq_order.py
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Full-semester course planning, syllabus mapping, prerequisite dependency ordering, cross-topic synthesis, and course-state tracking.
+
+2. LECT CORE
+   - Archive: omni-lect-core.zip
+   - Tier: Lecture-to-Notes & Mental Models
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, grounding.md, guardrails.md
+     * references/notes.md
+     * references/feynman.md
+     * templates/lecture-note.md
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Converting raw transcripts, slides, and messy notes into structured hierarchical notes, concept maps, and Feynman mental models.
+
+3. LECT DRILL
+   - Archive: omni-lect-drill.zip
+   - Tier: Active Recall, SM-2 & Mock-Exam Diagnostics
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, grounding.md, guardrails.md
+     * references/spaced-repetition.md
+     * references/mock-exams.md
+     * references/diagnostics.md
+     * templates/mock-exam-error-log.md, templates/course-state.md
+     * scripts/sm2.py
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Spaced-repetition (SM-2) scheduling and flashcards, syllabus-matched timed mock exams, and weak-spot diagnostics (conceptual gap vs. careless error).
+
+4. LECT LITE
+   - Archive: omni-lect-lite.zip
+   - Tier: Fast Chapter Digests
+   - Included Core Modules:
+     * references/intake.md, output-contracts.md, grounding.md, guardrails.md
+     * references/digest.md
+     * templates/review-sheet.md
+     * tests/test-prompts.md, README.md, INDEX.md
+   - Best For: Fast chapter digests, key-term highlights, and compact review/formula sheets grounded strictly in source text.
+
+----------------------------------------------------------------------
+QUICK SELECTION GUIDE
+- Mapping an entire syllabus & prerequisite dependency order? -> LECT PRIME
+- Turning raw lectures/slides into structured notes & Feynman models? -> LECT CORE
+- Drilling retention with SM-2, timed mock exams & error logs? -> LECT DRILL
+- Need a fast grounded chapter digest or compact review sheet? -> LECT LITE

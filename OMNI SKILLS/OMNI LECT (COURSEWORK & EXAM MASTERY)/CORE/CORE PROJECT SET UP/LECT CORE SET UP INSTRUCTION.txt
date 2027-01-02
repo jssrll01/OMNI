@@ -1,0 +1,27 @@
+OMNI LECT CORE — PROJECT SET UP INSTRUCTION
+===========================================
+Suite: OMNI LECT (COURSEWORK & EXAM MASTERY)
+Model: CORE
+Archive: omni-lect-core.zip
+
+1. SETUP STEPS
+   a. Open your Claude Project (or start a dedicated chat session).
+   b. Upload the latest omni-lect-core.zip from:
+      OMNI LECT (COURSEWORK & EXAM MASTERY)/CORE/CORE VERSIONS/
+   c. Copy the entire contents of CORE PROMPT/PROMPT.txt and paste it into your Project Instructions.
+   d. Save the project and verify with: "Confirm OMNI LECT CORE is active."
+
+2. ARCHIVE CONTENTS TO EXPECT
+   - SKILL.md
+   - references/intake.md, output-contracts.md, grounding.md, guardrails.md
+   - references/notes.md
+   - references/feynman.md
+   - templates/lecture-note.md
+   - tests/test-prompts.md, README.md, INDEX.md
+
+3. HOW TO USE EFFECTIVELY
+   - Paste raw lecture transcripts, slide text, PDF excerpts, or messy class notes.
+   - Ask for structured notes (templates/lecture-note.md), concept maps, or Feynman mental-model checks on hard topics.
+
+4. RULES
+   - Keep only one OMNI LECT tier zip uploaded per project.

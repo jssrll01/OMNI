@@ -1,6 +1,25 @@
 OMNI EDGE PRO — PROJECT SET UP INSTRUCTION
 ==========================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_EDGE_PRO_Vx.x.x.zip from PRO VERSIONS/.
-3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
-4. Specify target audience, voice, and intensity level when submitting text.
+Suite: OMNI EDGE (HUMANIZER)
+Model: PRO
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI EDGE (HUMANIZER)/PRO/PRO VERSIONS/OMNI_EDGE_PRO_Vx.x.x.zip
+3. Copy the full contents of PRO PROMPT/PROMPT.txt and paste it into your Project Instructions.
+4. Save the project and verify with: "Confirm OMNI EDGE PRO is active."
+
+HOW TO USE
+Provide your source draft along with any target parameters:
+- Audience: (e.g., founders, students, general readers, technical peers)
+- Voice/Register: (e.g., conversational, editorial, sharp persuasive, academic-clear)
+- Rewrite Intensity:
+  * Light — polish wording and rhythm, keep structure
+  * Medium — rework transitions, phrasing, and cadence
+  * Deep — full natural-voice reconstruction while preserving every fact
+- Locked Terms/Facts: (names, dates, figures, citations, or legal wording that must stay intact)
+
+RULES
+- Never stack multiple OMNI EDGE tiers inside the same project.
+- Keep only the latest .zip snapshot loaded.

@@ -1,6 +1,22 @@
 OMNI PLUS PRO — PROJECT SET UP INSTRUCTION
 ==========================================
-1. Open your Claude Project or chat environment.
-2. Upload the latest OMNI_PLUS_PRO_Vx.x.x.zip from PRO VERSIONS/.
-3. Paste the contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
-4. Specify your audience, offer or topic, channel, and desired call to action.
+Suite: OMNI PLUS (WRITING & COPYWRITING)
+Model: PRO
+
+SETUP STEPS
+1. Open your Claude Project (or start a dedicated chat session).
+2. Upload the latest version archive from:
+   OMNI PLUS (WRITING & COPYWRITING)/PRO/PRO VERSIONS/OMNI_PLUS_PRO_Vx.x.x.zip
+3. Copy the full contents of PRO PROMPT/PROMPT.txt into your Project Instructions.
+4. Save and confirm with: "Confirm OMNI PLUS PRO is active."
+
+HOW TO USE
+Include these brief inputs for strongest results:
+- Format / Channel: (e.g., landing page, TikTok script, email, product listing, article)
+- Audience: who is reading and what problem they care about
+- Core Offer / Message: the single main takeaway or offer
+- Brand Voice: (e.g., bold, minimalist, warm, authoritative, witty)
+- CTA: the exact next step the reader should take
+
+RULES
+- Keep only the latest OMNI_PLUS_PRO_Vx.x.x.zip uploaded.
