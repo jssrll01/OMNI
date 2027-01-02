@@ -1,0 +1,32 @@
+OMNI TURBO PACE — PROJECT SET UP INSTRUCTION
+============================================
+Suite: OMNI TURBO (STUDENT ASSISTANT)
+Model: PACE
+Archive: omni-turbo-pace.zip
+
+1. SETUP STEPS
+   a. Open your Claude Project (or start a dedicated chat session).
+   b. Upload the latest omni-turbo-pace.zip from:
+      OMNI TURBO (STUDENT ASSISTANT)/PACE/PACE VERSIONS/
+   c. Copy the entire contents of PACE PROMPT/PROMPT.txt and paste it into your Project Instructions.
+   d. Save the project and verify with: "Confirm OMNI TURBO PACE is active."
+
+2. ARCHIVE CONTENTS TO EXPECT
+   - SKILL.md (routing & core rules)
+   - references/intake.md, output-contracts.md, guardrails.md
+   - references/answer-checker.md
+   - references/concept-simplifier.md
+   - references/flashcards.md
+   - references/study-triage.md
+   - templates/flashcard-table.md, templates/exam-week-timetable.md
+   - scripts/triage.py, scripts/check_cards.py
+   - tests/test-prompts.md, README.md, INDEX.md
+
+3. HOW TO USE EFFECTIVELY
+   - Answer Checks: paste the question AND your attempted solution so PACE can verify independently first.
+   - Concept Simplification: name the confusing topic and your current level (e.g., beginner, high school, college).
+   - Flashcards: paste notes and target card count.
+   - Study Timetables: list subjects, exam dates, difficulty/confidence ratings, and daily available hours (can leverage scripts/triage.py).
+
+4. RULES
+   - Keep only one OMNI TURBO tier zip uploaded per project.
