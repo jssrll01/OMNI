@@ -1,4 +1,4 @@
-const CACHE = 'omni-v5'
+const CACHE = 'omni-v6'
 const BASE = self.registration.scope
 
 self.addEventListener('install', e => e.waitUntil((async () => {
