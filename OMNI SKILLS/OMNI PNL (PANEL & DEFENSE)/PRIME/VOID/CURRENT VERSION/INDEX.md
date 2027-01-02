@@ -1,0 +1,16 @@
+# Index
+- `INDEX.md`
+- `README.md`
+- `SKILL.md`
+- `evals/test-prompts.md`
+- `references/anti-sycophancy.md`
+- `references/claim-defense.md`
+- `references/hostile-simulation.md`
+- `references/intake.md`
+- `references/output-contract.md`
+- `references/revision-logging.md`
+- `references/slide-narrative.md`
+- `references/weak-point-prediction.md`
+- `scripts/check_matrix.py`
+- `templates/qa-prep-matrix.md`
+- `templates/revision-log.md`

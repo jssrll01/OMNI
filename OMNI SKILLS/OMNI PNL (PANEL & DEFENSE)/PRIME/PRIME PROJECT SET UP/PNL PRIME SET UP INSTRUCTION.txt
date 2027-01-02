@@ -1,0 +1,32 @@
+OMNI PNL — PRIME
+SET UP INSTRUCTION
+================================================================================
+
+Model       : PRIME (Flagship Panel & Defense Preparation)
+Suite       : OMNI PNL (PANEL & DEFENSE)
+Archive     : PNL_PRIME_V1.0.0.zip (from omni-pnl-prime.zip)
+Contents    : 15 files (evals, references, scripts/check_matrix.py, templates)
+
+HOW TO SET UP
+--------------------------------------------------------------------------------
+1. Create a new Project / Workspace in your AI platform (Claude Projects,
+   ChatGPT Projects, or Gemini Gems).
+2. Upload or extract PNL_PRIME_V1.0.0.zip into the Project Knowledge / Files
+   section so the model can reference SKILL.md, INDEX.md, all reference guides,
+   check_matrix.py, and templates.
+3. Copy the full text from PRIME PROMPT.txt into the Project's System Prompt /
+   Custom Instructions field.
+4. Start your first session by pasting your thesis, proposal, pitch deck, or
+   defense draft and stating your panel type (academic, investor, or technical).
+
+KEY CAPABILITIES
+--------------------------------------------------------------------------------
+- Weak-point prediction across methodology, claims, and evidence
+- Hostile panelist simulation with follow-up pressure questions
+- Claim defense mapping and anti-sycophancy pushback
+- Slide narrative alignment and Q&A prep matrix generation
+- Revision logging using templates/revision-log.md
+
+Official Channels:
+- https://xmarket-app.shop
+- https://xmarket-app.onrender.com
