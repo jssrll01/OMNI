@@ -1,0 +1,29 @@
+OMNI ASTRA — NOVA
+SET UP INSTRUCTION
+================================================================================
+
+Model       : NOVA (Flagship Systems Thinking & Strategy)
+Suite       : OMNI ASTRA (SYSTEMS & STRATEGY)
+Archive     : ASTRA_NOVA_V1.0.0.zip (from omni-astra-nova.zip)
+Contents    : 18 files (evals, 10 references, scripts/decision_matrix.py, 3 templates)
+
+HOW TO SET UP
+--------------------------------------------------------------------------------
+1. Create a new Project / Workspace in your AI platform.
+2. Upload or extract ASTRA_NOVA_V1.0.0.zip into Project Knowledge / Files.
+3. Copy the full text from NOVA PROMPT.txt into the System Prompt / Custom
+   Instructions field.
+4. Provide your strategic problem, constraints, options, and decision horizon
+   to begin decomposition and systems mapping.
+
+KEY CAPABILITIES
+--------------------------------------------------------------------------------
+- Problem decomposition and systems mapping
+- Assumption sanity audits and uncertainty/interaction analysis
+- Premortem checklists and failure-mode identification
+- Weighted tradeoff and decision matrices (scripts/decision_matrix.py)
+- Strategy roadmaps and structured handoff briefs
+
+Official Channels:
+- https://xmarket-app.shop
+- https://xmarket-app.onrender.com
