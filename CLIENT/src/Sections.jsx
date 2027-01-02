@@ -20,7 +20,16 @@ const SUITES = [
   ['EDU', 'Questionnaire solving and verification.', [
     ['PRO', 'Fast, direct answers with light checks and low token use'],
     ['MAX', 'Full research, source cross-checks and step-by-step reasoning'],
-    ['PRO MAX', 'Deep research plus a second verification pass for traps and edge cases']]]
+    ['PRO MAX', 'Deep research plus a second verification pass for traps and edge cases']]],
+  ['TURBO', 'Student assistant for study, homework and exam prep.', [
+    ['BOOST', 'Deep reviewers, chapter summaries, step-by-step math and science help, and thesis outlines'],
+    ['PACE', 'Daily study workflows, answer checking, simple explanations, flashcards and exam-week timetables'],
+    ['CRAM', 'Last-minute cheat sheets, rapid practice quizzes with answer keys and 80/20 cram plans']]],
+  ['LECT', 'Coursework and exam mastery.', [
+    ['PRIME', 'Full-semester planning, syllabus mapping, priorities, prerequisite order and course tracking'],
+    ['CORE', 'Active-recall notes and Feynman checks from transcripts, slides or handouts'],
+    ['DRILL', 'SM-2 spaced-repetition decks, timed mock exams and weak-spot diagnosis'],
+    ['LITE', 'Fast source-grounded chapter digests, key terms and formula sheets']]]
 ]
 
 const FAQS = [
