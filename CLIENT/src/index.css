@@ -100,3 +100,8 @@ input, textarea { -webkit-user-select:text; user-select:text; }
 .panel > div { overflow:hidden; min-height:0; }
 .tag { margin-left:10px; padding:3px 10px; border-radius:999px; background:#e8effc; color:var(--color-accent); font:500 .75rem var(--font-sans); vertical-align:middle; }
 .versions { margin-top:20px; animation:up .35s var(--ease) both; }
+
+/* suite filter: one row, swipe sideways */
+.suites { flex-wrap:nowrap; overflow-x:auto; padding-block:4px; scrollbar-width:none; overscroll-behavior-x:contain; }
+.suites::-webkit-scrollbar { display:none; }
+.suites .chip { flex:none; }

@@ -89,7 +89,7 @@ export default function Releases({ status, items, stale, limited, retry }) {
     <h2>Releases</h2>
     <input className="search" type="search" aria-label="Search releases" placeholder="Search models" value={query}
       onChange={e => { setQuery(e.target.value); setOpenId(null) }} />
-    <div className="filters" role="group" aria-label="Filter by suite">
+    <div className="filters suites" role="group" aria-label="Filter by suite">
       {['ALL', ...FAMILIES.map(f => f[0])].map(f =>
         <button key={f} type="button" className="chip" aria-pressed={family === f} onClick={() => chooseFamily(f)}>{f === 'ALL' ? 'All' : f}</button>)}
     </div>
