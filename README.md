@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="CLIENT/public/omni_icon.jpg" alt="OMNI icon" width="160">
-
 # OMNI
 
 **Modular AI skill packs for coding, research, study, writing and creative work**
@@ -2109,7 +2107,5 @@ OMNI is not affiliated with or endorsed by any AI provider named here.
 <div align="center">
 
 **OMNI** · Maintained by Jessrell Molon Custodio · [Website](https://jssrll01.github.io/OMNI/) · [Releases](https://github.com/jssrll01/OMNI/releases)
-
-[Back to top](#omni)
 
 </div>
