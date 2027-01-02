@@ -2,8 +2,9 @@ OMNI KATHA SPARK — PROJECT SETUP INSTRUCTIONS
 ================================================
 
 1. WHAT YOU NEED
-- A supported AI chat/project interface (no local coding environment required).
-- No Python, FFmpeg, or video rendering tools are needed for SPARK.
+- A supported AI chat/project interface.
+- For storyboard and video: an environment that can run code, with Python,
+  Playwright (Chromium), Pillow, numpy and FFmpeg. Drafting alone needs none.
 - Latest release archive from:
   OMNI QUICK DOWNLOAD/OMNI KATHA MODELS DOWNLOAD/OMNI_KATHA_SPARK_V*.zip
 
@@ -12,22 +13,19 @@ OMNI KATHA SPARK — PROJECT SETUP INSTRUCTIONS
 2) Locate the inner skill package inside `SPARK VERSIONS/` (KATHA_SPARK_V*.zip) and extract it, or upload the skill files directly to your project/skill workspace.
 3) Set the system/project prompt using:
    `SPARK PROMPT/SPARK PROMPT.txt`
-4) Confirm the LICENSE file is kept with the package if redistributing or archiving.
+4) Keep the LICENSE file with the package.
 
 3. ACTIVATION RULE (IMPORTANT)
-- Activate **OMNI KATHA SPARK** BY ITSELF.
-- Do NOT enable **OMNI KATHA STUDIO** at the same time—running both together can cause instruction and workflow conflicts.
+- Activate OMNI KATHA SPARK BY ITSELF.
+- Do NOT enable OMNI KATHA STUDIO at the same time.
 
 4. QUICK VERIFICATION TEST
 Send this test message after setup:
-  "Pitch a 60-second Pinoy mystery short about a jeepney route that disappears after midnight."
+  "Pitch a 30-second Pinoy mystery short about a jeepney route that disappears after midnight."
 
 Expected result:
-- Fast, text-only response containing a logline/hook, mood, and pacing (or VO script / camera outline if requested).
-- NO Python code, FFmpeg commands, character-alignment specs, or rendering steps.
+- Short ideas or a one-line-per-scene script, then a request for your approval.
 
-5. HANDOFF TO OMNI KATHA STUDIO
-When your pitch, VO script, character/setting notes, and rough FPV camera outline are locked:
-1) Ask SPARK for the finalized handoff package (using the standard STUDIO headings).
-2) Deactivate **OMNI KATHA SPARK**.
-3) Activate **OMNI KATHA STUDIO** and paste the handoff package to start asset management, character alignment, storyboarding, and 30 fps FPV rendering.
+5. MOVING TO OMNI KATHA STUDIO
+For 3D worlds or FPV drone camera work, save your approved script,
+deactivate SPARK, activate STUDIO and paste the script.

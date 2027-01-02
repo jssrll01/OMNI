@@ -645,7 +645,7 @@ Make this pitch opener stronger and stay honest.
 
 *Narrated Pinoy animated mystery stories*
 
-KATHA helps produce narrated Pinoy mystery stories in a 2D cartoon character style, in Tagalog, English or another language. SPARK is for drafting and STUDIO is for production.
+KATHA helps produce narrated Pinoy mystery stories in a 2D cartoon character style, in Tagalog, English or another language. SPARK makes quick 2D videos and STUDIO is the full production system.
 
 [Browse the suite folder](OMNI%20SKILLS/OMNI%20KATHA%20%28PINOY%20ANIMATION%29)
 
@@ -653,13 +653,13 @@ KATHA helps produce narrated Pinoy mystery stories in a 2D cartoon character sty
 
 | Situation | Model |
 | --- | --- |
-| Brainstorming and scripting | SPARK |
-| Storyboard and final video | STUDIO |
+| Quick 2D story video | SPARK |
+| 3D worlds and FPV camera work | STUDIO |
 
 **Tips for this suite**
 
 - Activate only one KATHA model at a time.
-- Draft in SPARK, lock the handoff package, deactivate SPARK, then activate STUDIO.
+- For 3D worlds or FPV work, save your approved SPARK script, deactivate SPARK, then activate STUDIO.
 - For STUDIO, check `python3 --version && ffmpeg -version` first.
 - The shared prompt template and guide are in the suite's `PROMPT TEMPLATE` folder.
 
@@ -698,9 +698,9 @@ Draft the voice-over in Tagalog for this mystery.
 
 **Tier:** Fast, lightweight
 
-**Best for:** Pitches, voice-over drafts, character and setting notes, rough camera outlines. Its setup file describes it as text-only with no installs. The shipped package also contains Python scripts for quick 2D cartoon video, which need an environment that can run Python.
+**Best for:** Quick, token-saving 2D cartoon story videos. Drafting works in any chat; storyboard and video need Python, Playwright, Pillow, numpy and FFmpeg.
 
-**Not meant for:** Full production renders; use STUDIO.
+**Not meant for:** 3D worlds or FPV drone camera work; use STUDIO.
 
 **Package:** `KATHA_SPARK_V1.0.0.zip`, 5 files
 - Top level: `SKILL.md`

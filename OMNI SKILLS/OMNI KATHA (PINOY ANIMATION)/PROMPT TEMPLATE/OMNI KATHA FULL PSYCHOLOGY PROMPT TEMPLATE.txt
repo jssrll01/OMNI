@@ -6,7 +6,7 @@ Rule: Replace everything inside [BRACKETS]. Keep headings intact for clean SPARK
 ----------------------------------------------------------------
 [MODE]
 Select ONE:
-- SPARK (Text-only: pitch, VO script, rough FPV camera outline)
+- SPARK (Fast 2D: pitch, VO script, storyboard, 2D video)
 - STUDIO (Full production: beat lock, character alignment, storyboard, 30 fps FPV render)
 
 [WORKING TITLE]
@@ -59,5 +59,5 @@ SCENE-BY-SCENE INPUT (OPTIONAL — leave blank to let SPARK draft)
 OUTPUT REQUEST
 ----------------------------------------------------------------
 Deliver strictly for the selected [MODE]:
-- If SPARK: TITLE, LOGLINE & HOOK, CHARACTERS & SETTING, VOICE-OVER SCRIPT (with pauses/tone cues), FPV CAMERA OUTLINE, and NEXT STEP handoff block. Do NOT output code, FFmpeg commands, or alignment specs.
+- If SPARK: TITLE, LOGLINE & HOOK, CHARACTERS & SETTING and VOICE-OVER SCRIPT first; after approval, storyboard and 2D video as described in SKILL.md.
 - If STUDIO: All of the above + Stage 1 (beat/SFX timing), Stage 2 (2D-in-3D character alignment & asset layers), Stage 3 (shot-by-shot storyboard specs), and Stage 4 (30 fps FPV Python/FFmpeg render config).

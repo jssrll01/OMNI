@@ -29,5 +29,5 @@ Before switching to **STUDIO**, make sure your **SPARK** output includes:
 
 ## 4. Environment reminder
 
-* **SPARK:** Text-only. Works in any chat with zero setup.
+* **SPARK:** Drafting works in any chat. Storyboard and 2D video need Python, Playwright, Pillow, numpy and FFmpeg.
 * **STUDIO:** Requires **Python 3** and **FFmpeg** on PATH for storyboard automation and 30 fps FPV rendering.
