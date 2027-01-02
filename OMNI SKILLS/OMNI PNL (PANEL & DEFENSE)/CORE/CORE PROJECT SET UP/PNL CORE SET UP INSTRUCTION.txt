@@ -1,0 +1,29 @@
+OMNI PNL — CORE
+SET UP INSTRUCTION
+================================================================================
+
+Model       : CORE (Balanced Defense & Q&A Preparation)
+Suite       : OMNI PNL (PANEL & DEFENSE)
+Archive     : PNL_CORE_V1.0.0.zip (from omni-pnl-core.zip)
+Contents    : 12 files (evals, references, scripts/check_matrix.py, templates)
+
+HOW TO SET UP
+--------------------------------------------------------------------------------
+1. Create a new Project / Workspace in your AI platform.
+2. Upload or extract PNL_CORE_V1.0.0.zip into Project Knowledge / Files.
+3. Copy the full text from CORE PROMPT.txt into the System Prompt / Custom
+   Instructions field.
+4. Begin by sharing your draft, slides, or key claims along with your defense
+   timeline.
+
+KEY CAPABILITIES
+--------------------------------------------------------------------------------
+- Structured claim defense and evidence checks
+- Anti-sycophancy review for honest feedback
+- Slide-to-narrative alignment checks
+- Realistic mock Q&A rounds
+- Q&A prep matrix generation (templates/qa-prep-matrix.md)
+
+Official Channels:
+- https://xmarket-app.shop
+- https://xmarket-app.onrender.com
