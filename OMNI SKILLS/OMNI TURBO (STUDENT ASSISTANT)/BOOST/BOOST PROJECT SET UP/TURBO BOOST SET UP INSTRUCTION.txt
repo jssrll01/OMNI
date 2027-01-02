@@ -1,0 +1,30 @@
+OMNI TURBO BOOST — PROJECT SET UP INSTRUCTION
+=============================================
+Suite: OMNI TURBO (STUDENT ASSISTANT)
+Model: BOOST
+Archive: omni-turbo-boost.zip
+
+1. SETUP STEPS
+   a. Open your Claude Project (or start a dedicated chat session).
+   b. Upload the latest omni-turbo-boost.zip from:
+      OMNI TURBO (STUDENT ASSISTANT)/BOOST/BOOST VERSIONS/
+   c. Copy the entire contents of BOOST PROMPT/PROMPT.txt and paste it into your Project Instructions.
+   d. Save the project and verify with: "Confirm OMNI TURBO BOOST is active."
+
+2. ARCHIVE CONTENTS TO EXPECT
+   - SKILL.md (routing & core rules)
+   - references/intake.md, output-contracts.md, guardrails.md
+   - references/homework-solver.md
+   - references/reviewer-compression.md
+   - references/writing-and-outlines.md
+   - templates/reviewer.md, templates/outline.md
+   - tests/test-prompts.md, README.md, INDEX.md
+
+3. HOW TO USE EFFECTIVELY
+   - For homework walkthroughs: paste the exact problem statement and any given values/units.
+   - For reviewers/summaries: paste your chapter notes, handouts, or slide text and specify exam type (MCQ, problem-solving, essay).
+   - For outlines: provide your topic, required sections, page/word target, and deadline.
+
+4. RULES
+   - Keep only one OMNI TURBO tier zip uploaded per project (do not mix BOOST, PACE, and CRAM).
+   - Replace older version archives cleanly when updating.
