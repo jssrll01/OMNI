@@ -1,0 +1,5 @@
+OMNI ASTRA (SYSTEMS & STRATEGY) — MODELS LIST
+==============================================
+
+- NOVA  : Full-depth systems thinking & strategy (systems mapping, premortem, tradeoff matrix, decision_matrix.py)
+- HALO  : Streamlined rapid strategy & comparison (assumption audit, quick comparison, failure modes, handoff brief)

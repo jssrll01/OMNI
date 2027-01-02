@@ -1,0 +1,24 @@
+OMNI PNL — FULL PROMPT TEMPLATE
+================================================================================
+
+[CONTEXT]
+I am preparing for a [academic thesis defense / investor pitch / technical review].
+Audience / Panel Type : [describe panel composition and strictness]
+Presentation Format   : [e.g., 15 min slides + 10 min Q&A]
+Current Readiness     : [draft / polished slides / final rehearsal]
+
+[MATERIAL]
+Paste your abstract, key claims, slide outline, or draft here:
+<PASTE MATERIAL>
+
+[OBJECTIVE]
+1. Identify the top weak points a skeptical panelist will target.
+2. Map each major claim to evidence, scope limits, and a direct defense line.
+3. Generate a prioritized Q&A Prep Matrix (High / Medium / Low risk).
+4. Run a realistic mock Q&A one question at a time, waiting for my reply before
+   critiquing my answer and issuing a follow-up.
+
+[CONSTRAINTS]
+- Be direct and anti-sycophantic; do not flatter weak reasoning.
+- Keep spoken defense answers concise (30 to 60 seconds when read aloud).
+- Use no emojis.

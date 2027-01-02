@@ -1,0 +1,24 @@
+OMNI ASTRA — FULL PROMPT TEMPLATE
+================================================================================
+
+[DECISION CONTEXT]
+Decision to Make : [state the choice or strategic question]
+Time Horizon     : [e.g., 30 days / 6 months / 2 years]
+Hard Constraints : [budget, team size, deadlines, technical limits]
+
+[OPTIONS UNDER CONSIDERATION]
+- Option A: [describe]
+- Option B: [describe]
+- Option C: [describe or write "help me generate options"]
+
+[OBJECTIVE]
+1. Decompose the core problem and map key dependencies / feedback loops.
+2. Audit the critical assumptions behind each option (log risk level).
+3. Run a concise premortem listing top failure modes and mitigations.
+4. Build a weighted tradeoff/decision matrix and recommend a clear path.
+5. Finish with a clean Handoff Brief outlining immediate next steps.
+
+[CONSTRAINTS]
+- Call out uncertainty and second-order effects explicitly.
+- Do not fabricate metrics; mark estimates clearly.
+- Use no emojis.

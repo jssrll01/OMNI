@@ -1,0 +1,6 @@
+OMNI PNL (PANEL & DEFENSE) — MODELS LIST
+==========================================
+
+- PRIME : Full-depth panel & defense preparation (hostile simulation, weak-point prediction, revision logging)
+- CORE  : Standard balanced defense & Q&A preparation (claim defense, anti-sycophancy, mock Q&A)
+- LITE  : Streamlined quick defense & holding lines (quick outline, guardrails, holding lines)
