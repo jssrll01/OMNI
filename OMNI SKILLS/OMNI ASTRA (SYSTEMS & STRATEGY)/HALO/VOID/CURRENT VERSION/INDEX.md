@@ -1,0 +1,11 @@
+# Index
+- `INDEX.md`
+- `README.md`
+- `SKILL.md`
+- `evals/test-prompts.md`
+- `references/assumption-sanity-audit.md`
+- `references/failure-modes.md`
+- `references/intake.md`
+- `references/output-contract.md`
+- `references/quick-comparison.md`
+- `templates/handoff-brief.md`

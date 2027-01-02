@@ -1,0 +1,28 @@
+OMNI ASTRA — HALO
+SET UP INSTRUCTION
+================================================================================
+
+Model       : HALO (Streamlined Strategy & Quick Comparison)
+Suite       : OMNI ASTRA (SYSTEMS & STRATEGY)
+Archive     : ASTRA_HALO_V1.0.0.zip (from omni-astra-halo.zip)
+Contents    : 10 files (evals, references, templates/handoff-brief.md)
+
+HOW TO SET UP
+--------------------------------------------------------------------------------
+1. Create a new Project / Workspace in your AI platform.
+2. Upload or extract ASTRA_HALO_V1.0.0.zip into Project Knowledge / Files.
+3. Copy the full text from HALO PROMPT.txt into the System Prompt / Custom
+   Instructions field.
+4. Share the options you are weighing and your primary constraints for a fast
+   comparison, assumption check, and handoff brief.
+
+KEY CAPABILITIES
+--------------------------------------------------------------------------------
+- Fast side-by-side option comparison
+- Quick assumption sanity checks
+- High-level failure mode warnings
+- Clean decision handoff brief (templates/handoff-brief.md)
+
+Official Channels:
+- https://xmarket-app.shop
+- https://xmarket-app.onrender.com
