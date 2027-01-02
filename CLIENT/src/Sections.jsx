@@ -29,7 +29,18 @@ const SUITES = [
     ['PRIME', 'Full-semester planning, syllabus mapping, priorities, prerequisite order and course tracking'],
     ['CORE', 'Active-recall notes and Feynman checks from transcripts, slides or handouts'],
     ['DRILL', 'SM-2 spaced-repetition decks, timed mock exams and weak-spot diagnosis'],
-    ['LITE', 'Fast source-grounded chapter digests, key terms and formula sheets']]]
+    ['LITE', 'Fast source-grounded chapter digests, key terms and formula sheets']]],
+  ['PNL', 'Panel and defense preparation.', [
+    ['PRIME', 'Hostile panel simulation, weak-point prediction, claim defense, slide narrative, Q&A matrix checks and revision log'],
+    ['CORE', 'Claim defense, mock Q&A, slide narrative, anti-sycophancy checks and Q&A matrix checks'],
+    ['LITE', 'Quick outlines, prepared answers, holding lines and core guardrails']]],
+  ['ASTRA', 'Systems thinking and strategy.', [
+    ['NOVA', 'Problem decomposition, systems maps, premortems, decision matrices, roadmaps and handoff briefs'],
+    ['HALO', 'Quick comparisons, assumption checks, failure modes and handoff briefs']]],
+  ['NEO', 'Prompt, skill and agent engineering.', [
+    ['PRO', 'System prompts, modular skill packs, agent workflows, output schemas and evaluation rubrics']]],
+  ['PLUS', 'Writing and copywriting.', [
+    ['PRO', 'Sales pages, ad copy, product listings, email funnels, scripts and long-form guides']]]
 ]
 
 const FAQS = [

@@ -11,7 +11,11 @@ const FAMILIES = [
   ['EDGE', 'Skills for humanizing text.'],
   ['EDU', 'Skills for questionnaires and verification.'],
   ['TURBO', 'Skills for student assistance.'],
-  ['LECT', 'Skills for coursework and exams.']
+  ['LECT', 'Skills for coursework and exams.'],
+  ['PNL', 'Skills for panel defense.'],
+  ['ASTRA', 'Skills for systems and strategy.'],
+  ['NEO', 'Skills for prompts, skills and agents.'],
+  ['PLUS', 'Skills for writing and copywriting.']
 ]
 const size = n => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.ceil(n / 1024) + ' KB'
 const day = d => new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })

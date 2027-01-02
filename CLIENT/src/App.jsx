@@ -56,7 +56,7 @@ export default function App() {
       <section className="wrap hero">
         <div>
           <h1><span>Give your AI</span><span>sharper skills.</span></h1>
-          <p>Downloadable skill packs for code, research, psychology, Pinoy animation, visual staging, humanizing, questionnaires, studying and coursework. Pick a model, attach it to your AI agent, and get to work.</p>
+          <p>Downloadable skill packs for code, research, psychology, Pinoy animation, visual staging, humanizing, questionnaires, studying, coursework, panel defense, strategy, prompt engineering and writing. Pick a model, attach it to your AI agent, and get to work.</p>
           <div className="actions">
             <a className="btn" href="#releases">View releases <ArrowDown size={18} /></a>
             <a className="btn alt" href="#how">How it works</a>
